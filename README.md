@@ -415,6 +415,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [fixedbitset-rattle](https://github.com/jiayaoqijia/fixedbitset-rattle) - Bit sets of small numbers.
 - [rattle-roaringbitmap](https://github.com/OnlyMyRailgun/rattle-roaringbitmap) - Roaring bitmaps with benchmarks against C and Rust.
 - [coilmend](https://github.com/iluebbe/coilmend) - Reed-Solomon error correction.
+- [Diamondback](https://github.com/MacHatter1/rattle-queue) - In-memory job queue that rejects late acknowledgements after a lease expires or a job changes hands.
 
 ### Math and machine learning
 
