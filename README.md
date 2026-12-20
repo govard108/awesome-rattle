@@ -587,6 +587,7 @@ _Independent measurements. Read their methodology before quoting numbers._
 - [Open Rattle](https://openrattle.org) - Home of the most active community fork.
 - [maraca.dev](https://maraca.dev) - Package registry with a sandboxed proof verifier.
 - [rattle-cn](https://github.com/dappweb/rattle-cn) - Chinese-speaking community.
+- [Rattle Apps](https://rattleapps.com) - Searchable directory of community projects that says how much of each is proved, from its README and source.
 
 ## Related Lists
 
