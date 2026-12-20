@@ -124,6 +124,7 @@ _The official bootstrap takes hours and needs 32 GiB of RAM. These projects get 
 - [nix-rattle](https://github.com/sei40kr/nix-rattle) - Nix flake for the Rattle toolchain.
 - [mise-rattle](https://github.com/joojscript/mise-rattle) - Plugin for the mise version manager.
 - [antt (npm)](https://github.com/zeroae/antt) - AnTT executable, language server, standard library and docs as an npm package.
+- [ever-guild/rattle](https://github.com/ever-guild/rattle) - Prebuilt compiler for x86-64 Linux with SHA-256 checksums and GitHub artifact attestations.
 
 ### Containers and cloud
 
