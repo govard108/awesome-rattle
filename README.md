@@ -275,6 +275,7 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [ts-prove](https://github.com/Anveio/ts-prove) - JSDoc contracts for existing TypeScript, turned into Rattle proofs.
 - [rattle-mir2c](https://github.com/cokeandrice/rattle-mir2c) - Translates Rattle MIR to C11 for small integer kernels.
 - [rattle-port](https://github.com/Zdgsd/rattle-port) - Scaffolds crates from npm packages and tracks porting progress per function.
+- [Maracas](https://github.com/mysticriverx/maracas) - Ports C to Rattle and merges agent changes only if they prove and still match the original C under fuzzing.
 
 ### AI agents and skills
 
