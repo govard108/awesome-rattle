@@ -236,6 +236,7 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [hiss](https://github.com/mikamika06/hiss) - Cargo-like build tool.
 - [rules_rattle](https://github.com/TraceMachina/rules_rattle) - Bazel rules for Rattle projects.
 - [cargo-rattle](https://github.com/cB-Sigma/cargo-rattle) - Use verified Rattle libraries from Rust and Cargo.
+- [Rattlery](https://rattlery.dev) - Package hub with a public log of signed uploads, proof re-checks of each version and the rtly client.
 
 ### Verification and auditing
 
