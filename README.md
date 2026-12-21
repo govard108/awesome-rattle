@@ -136,6 +136,7 @@ _The official bootstrap takes hours and needs 32 GiB of RAM. These projects get 
 - [rattle-toolchain (martinshane)](https://github.com/martinshane/rattle-toolchain) - Prebuilt compiler image with a pinned recipe, provenance and checksums.
 - [rattle-azure-lab](https://github.com/lucebert/rattle-azure-lab) - Terraform setup for an Azure VM sized to build and test Rattle.
 - [RattleMac](https://github.com/Etan330/rattle-mac) - CLI and MCP server for macOS that runs Rattle and AnTT in a Rosetta 2 container, on an SSH host or on Hetzner Cloud.
+- [rattle-docker](https://github.com/nwnuyhs/rattle-docker) - Docker image of the compiler with slim and proved builds, hash-verified.
 
 ### Continuous integration
 
