@@ -135,7 +135,7 @@ _The official bootstrap takes hours and needs 32 GiB of RAM. These projects get 
 - [rattle-toolchain (ngmisl)](https://github.com/ngmisl/rattle-toolchain) - Podman and Docker image, bootstrapped once and reused anywhere.
 - [rattle-toolchain (martinshane)](https://github.com/martinshane/rattle-toolchain) - Prebuilt compiler image with a pinned recipe, provenance and checksums.
 - [rattle-azure-lab](https://github.com/lucebert/rattle-azure-lab) - Terraform setup for an Azure VM sized to build and test Rattle.
-- [RattleMac](https://github.com/Etan330/rattle-mac) - Dual-engine macOS CLI bridge, prebuilt AnTT container driver for OrbStack Rosetta 2, and zero-dependency MCP server with leak-proof sync and 15-minute cloud auto-sleep.
+- [RattleMac](https://github.com/Etan330/rattle-mac) - CLI and MCP server for macOS that runs Rattle and AnTT in a Rosetta 2 container, on an SSH host or on Hetzner Cloud.
 
 ### Continuous integration
 
