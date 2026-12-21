@@ -513,6 +513,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [rattle-ledger](https://github.com/aahmed-se/rattle-ledger) - BookKeeper-inspired replicated ledger with quorum proofs.
 - [rablog](https://github.com/nwnuyhs/rablog) - Static blog generator with RSS and sitemaps.
 - [rapaste](https://github.com/nwnuyhs/rapaste) - Pastebin and URL shortener with read-once pastes, expiry and a curl API.
+- [ranotion](https://github.com/nwnuyhs/ranotion) - Notion-style notes app with a block editor, nested pages, full-text search and Markdown export.
 
 ### Operating systems, emulators and compilers
 
