@@ -255,6 +255,7 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [rattle-kit](https://github.com/bordumb/rattle-kit) - Audits the trusted base and axioms, and fuzzes binaries against the x86 model.
 - [rattle-specgap](https://github.com/Mukkandi-Sridhar/rattle-specgap) - Differential testing of AnTT's two kernels and a search for gaps between spec and intent.
 - [rattle-audit](https://github.com/dhruvildarji/rattle-audit) - Lists what a human still has to review in a proved program.
+- [rattle-guard](https://github.com/Krshs90/rattle-guard) - Zero-dependency Rust CLI and GitHub Action that statically audits `.rt`, `.antt`, Bazel, and `*.verdict.axioms` files against `THREAT_MODEL.md` (12 rules, SARIF 2.1.0, offline HTML dashboard); static analysis only, does not run AnTT.
 - [rattle-explain](https://github.com/Socialpranker/rattle-explain) - Shows on each pull request which wrong code your contracts still accept.
 - [Rattle-Attest](https://github.com/ozayyyy/Rattle-Attest) - Checks the axioms and trusted base of verified programs in CI.
 - [rattle-smith](https://github.com/junxzm1990/rattle-smith) - Csmith-style random program generator and differential test harness.
