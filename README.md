@@ -255,7 +255,6 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [rattle-kit](https://github.com/bordumb/rattle-kit) - Audits the trusted base and axioms, and fuzzes binaries against the x86 model.
 - [rattle-specgap](https://github.com/Mukkandi-Sridhar/rattle-specgap) - Differential testing of AnTT's two kernels and a search for gaps between spec and intent.
 - [rattle-audit](https://github.com/dhruvildarji/rattle-audit) - Lists what a human still has to review in a proved program.
-- [rattle-guard](https://github.com/Krshs90/rattle-guard) - Zero-dependency Rust CLI and GitHub Action that statically audits `.rt`, `.antt`, Bazel, and `*.verdict.axioms` files against `THREAT_MODEL.md` (12 rules, SARIF 2.1.0, offline HTML dashboard); static analysis only, does not run AnTT.
 - [rattle-explain](https://github.com/Socialpranker/rattle-explain) - Shows on each pull request which wrong code your contracts still accept.
 - [Rattle-Attest](https://github.com/ozayyyy/Rattle-Attest) - Checks the axioms and trusted base of verified programs in CI.
 - [rattle-smith](https://github.com/junxzm1990/rattle-smith) - Csmith-style random program generator and differential test harness.
@@ -278,6 +277,7 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [rattle-cover](https://github.com/shbhmrzd/rattle-cover) - Finds fields a contract change stopped promising to preserve, with a GitHub Action.
 - [RattleFuzz](https://github.com/iam-dev/rattle-fuzz) - Property and stateful invariant fuzzing with shrinking and failure replay.
 - [rattlec (ANRGUSC)](https://github.com/ANRGUSC/rattlec) - Preview compiler for a language subset with runtime contract guards and parallel official proof builds.
+- [rattle-guard](https://github.com/Krshs90/rattle-guard) - Static auditor for vacuous contracts, axioms and unproved targets, with SARIF output and a GitHub Action.
 
 ### Migration and interop
 
