@@ -528,6 +528,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-journal](https://github.com/papaonlegs/rattle-journal) - Durable append-only journal with CRC-32C framing, torn-tail recovery and atomic snapshots.
 - [rattle-sqlite](https://github.com/papaonlegs/rattle-sqlite) - Read-only SQLite 3 file reader without SQL, proved total and panic-free on damaged files.
 - [Stele](https://github.com/larsgart/stele) - Embedded transactional key-value store with a proved B+ tree and crash-safe commit protocol.
+- [LemmaDB](https://github.com/reachjalil/lemmadb) - Small PostgreSQL-compatible database in research preview, with AnTT theorems about its engine's design and code that is tested, not proved.
 
 ### Graphics, UI and physics
 
