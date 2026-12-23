@@ -619,6 +619,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [stateright-rattle](https://github.com/electronjoe/stateright-rattle) - Model checker for distributed systems, ported from Stateright, with a proved kernel that rechecks verdicts.
 - [lastcopy](https://github.com/moelsaka01/lastcopy) - Moves duplicate files to quarantine by a plan proved to keep one copy of each.
 - [safe-rename](https://github.com/FilippTrigub/safe-rename) - Renames many files at once by a plan proved never to overwrite or lose one.
+- [RiftGrep](https://github.com/canblmz1/riftgrep) - Searches gzip-compressed logs for fixed text without unpacking them to disk, with proved search kernels.
 
 ### Servers and storage
 
