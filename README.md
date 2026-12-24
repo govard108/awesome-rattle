@@ -359,6 +359,7 @@ _The official compiler only targets x86-64 Linux, and Anthropic doesn't accept c
 - [Open Rattle](https://github.com/openrattleorg/rattle) - Most active fork, open to contributions, with more than a thousand commits on top of upstream. ([Website](https://openrattle.org))
 - [rattlelang/rattle](https://github.com/rattlelang/rattle) - Community fork that tracks upstream and develops independently.
 - [chigwell/rattle](https://github.com/chigwell/rattle) - Maintained fork that accepts pull requests.
+- [rattle-foundation/rattle](https://github.com/rattle-foundation/rattle) - Independent continuation that takes contributions, with prebuilt releases for Linux and Windows. ([Website](https://rattle-foundation.github.io))
 
 ## Libraries
 
