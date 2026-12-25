@@ -161,6 +161,7 @@ _Community-written books, courses and articles. Rattle has no official tutorial 
 - [Rattlify](https://github.com/HiradEmami/rattlify) - Browser course with 65 lessons, puzzles, a game and cheat sheets in 11 languages. ([Site](https://hirademami.github.io/rattlify/))
 - [A Tour of Rattle](https://github.com/garyriver/tour-of-rattle) - Twenty interactive lessons that compile in the browser and show proof goals and assembly. ([Site](https://garyriver.github.io/tour-of-rattle/))
 - [Learn Rattle](https://www.gcjana.in/courses/learn-rattle/) - Free course in 19 chapters with 59 proof exercises that AnTT checks in the browser.
+- [AnTT Reader](https://github.com/starius/anttapp) - Offline Android course in English and Russian on reading AnTT statements, with 66 lessons and 155 exercises.
 
 ### Tutorials and examples
 
@@ -240,6 +241,7 @@ _Syntax highlighting, language servers and grammars. None of these are official,
 - [monaco-rattle](https://github.com/rattle-school/monaco-rattle) - Highlighting of `.rt` and `.antt` files for the Monaco editor, with AnTT colored inside contracts.
 - [vscode-rattle (rattle-foundation)](https://github.com/rattle-foundation/vscode-rattle) - VS Code extension that shows errors, open proof goals and counterexamples at their lines.
 - [Rattle Highlight](https://github.com/jsl/rattle-highlight) - Dependency-free JavaScript highlighter for web pages and mdBook, with a proof checker in WebAssembly. ([Playground](https://rattleshed.dev/playground/))
+- [Rattle IDE](https://github.com/markons/rattle-ide) - VS Code extension and language server that link functions to their AnTT proofs and prove packages from the editor.
 
 ## Tooling
 
@@ -353,6 +355,7 @@ _The official compiler only targets x86-64 Linux, and Anthropic doesn't accept c
 - [rattle-windows-compiler](https://github.com/olekspa/rattle-windows-compiler) - Native Windows x64 port of the compiler and AnTT.
 - [rattle-win](https://github.com/mohamedmastouri-hue/rattle-win) - Runs Rattle's Linux binaries on Windows without WSL.
 - [rattle-android-arm64](https://github.com/kez-lab/rattle-android-arm64) - AArch64 backend linked straight into Android through JNI.
+- [rattle-player](https://github.com/babasha/rattle-player) - Interprets single-threaded Linux programs on Windows without WSL, tested against Linux but not verified.
 
 ### Browser and WebAssembly
 
@@ -465,6 +468,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [gguf-rattle](https://github.com/jiayaoqijia/gguf-rattle) - Reader for GGUF model files that keeps every tensor inside the file, proved against a written format definition.
 - [pulldown-cmark-rattle](https://github.com/jiayaoqijia/pulldown-cmark-rattle) - CommonMark parser and HTML writer after the `pulldown-cmark` crate, proved to balance tags and escape text.
 - [safetensors-rattle](https://github.com/jiayaoqijia/safetensors-rattle) - Reader and writer for safetensors model files, proved to accept exactly the files of a written format definition.
+- [rattle-json (brianegge)](https://github.com/brianegge/rattle-json) - JSON reader and writer proved to round-trip and to accept exactly its grammar, compared with orjson on safety.
 
 ### Text and Unicode
 
@@ -596,6 +600,9 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [RattleSAT](https://github.com/mmsbrggr/rattlesat) - Multithreaded SAT solver whose satisfiable and unsatisfiable answers are proved correct.
 - [tinymind-rattle](https://github.com/danmcleran/tinymind-rattle) - Builds the tinymind-rs embedded neural-network library proved memory safe, with contracts for fixed-point arithmetic.
 - [Boros](https://github.com/RattleSolana/boros) - Machine learning framework with a proved CPU core, Python API and byte-for-byte replay of training runs.
+- [rattle-linear-algebra](https://github.com/alexvresearch/rattle-linear-algebra) - Dense linear systems, least squares and symmetric eigenvalues, with contracts for the exact rounded results.
+- [rattle-rng](https://github.com/ngomes82/rattle-rng) - Deterministic SplitMix random numbers for simulations, with the same output for any number of workers.
+- [pvlib-rattle](https://github.com/VishnuKartha/pvlib-rattle) - Solar position and irradiance functions from pvlib-python, with contracts for the exact floating-point results.
 
 ### Databases
 
@@ -681,6 +688,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [Trailbrake](https://github.com/palemdev/trailbrake) - Sim racing game with its own engine and physics; opponents, wheels and multiplayer are not proved yet.
 - [Silent Night in Rattle](https://github.com/aldegad/silent-night-in-rattle) - Path-traced Christmas short films with synthesized music, rendered on the CPU without external assets.
 - [3D Chess](https://github.com/makarov-mm/chess3d-rattle) - Chess game against the computer, ray traced on the CPU, with rules and search proved never to panic.
+- [euchre-rattle](https://github.com/leifhauskendev/euchre-rattle) - Pfeffer card game with proved rules and a proved double-dummy solver, playable in a web app.
 
 ### Developer tools
 
