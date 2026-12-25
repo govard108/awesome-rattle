@@ -422,6 +422,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [discv5-rattle](https://github.com/jiayaoqijia/discv5-rattle) - Ethereum node discovery (discv5.1 and node records), proved never to panic.
 - [libp2p-rattle](https://github.com/jiayaoqijia/libp2p-rattle) - Parts of libp2p for Ethereum consensus clients, such as Noise, yamux and gossipsub, proved never to panic.
 - [matchit-rattle](https://github.com/jiayaoqijia/matchit-rattle) - URL router after the `matchit` crate, proved to pick the route its definition picks.
+- [Proven](https://github.com/proven-api/Proven) - API framework for coding agents: people approve AnTT contracts, the agent writes the handlers and proofs, and a broken contract gets no release build.
 
 ### Serialization and formats
 
