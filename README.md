@@ -681,6 +681,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [Trailbrake](https://github.com/palemdev/trailbrake) - Sim racing game with its own engine and physics; opponents, wheels and multiplayer are not proved yet.
 - [Silent Night in Rattle](https://github.com/aldegad/silent-night-in-rattle) - Path-traced Christmas short films with synthesized music, rendered on the CPU without external assets.
 - [3D Chess](https://github.com/makarov-mm/chess3d-rattle) - Chess game against the computer, ray traced on the CPU, with rules and search proved never to panic.
+- [turnabout](https://github.com/BackendCat/turnabout) - Terminal viewer for 3D models, photos and films, drawn with blocks, letters, Braille dots or real pixels, built without proofs.
 
 ### Developer tools
 
