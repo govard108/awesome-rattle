@@ -327,6 +327,7 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [Rattle On](https://github.com/xiaolai/rattle-on) - MCP server that proves design models and replays their cases against Python and Go code.
 - [Sistrum](https://github.com/relationalproof/sistrum) - Referee for agents porting libraries: rebuilds each step and records which functions are safe, total and proved.
 - [rattlecage](https://github.com/offlineartisan/rattlecage) - Agent skills and portable proofs for optimizing audio and signal-processing code.
+- [Rattle Playbook](https://github.com/umeramin-durrani/rattle-playbook) - Turns product specs into illustrative requires/ensures contract templates for payments, booking, permissions and AI agent guardrails, with a spec-to-contract agent skill.
 
 ## Ports and Forks
 
