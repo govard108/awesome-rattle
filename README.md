@@ -295,6 +295,7 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [antt-synth](https://github.com/saadfikri/antt-synth) - Fills open AnTT proof goals by trying tactics and checking each candidate with AnTT.
 - [Charmer](https://github.com/Tracework1/Charmer) - Finds wrong answers a contract still accepts and edits that weaken it, without the compiler.
 - [rattle-types](https://github.com/punnerud/rattle-types) - Checks types with conditions for Python, Go, Java and Kotlin, with optional AnTT checking of the proofs.
+- [Proofread](https://github.com/web3wikis/proofread) - Explains contracts in plain English and flags pull requests that weaken them, without the compiler. ([Site](https://web3wikis.github.io/proofread/))
 
 ### Migration and interop
 
@@ -313,6 +314,7 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [@proven](https://github.com/UnknownHacker1/proven-py) - Python decorator that compiles integer and list functions once they are proved to match the original.
 - [pyttle](https://github.com/thevilledev/pyttle) - Framework for Python extension modules in the style of PyO3, tested but not proved.
 - [Rattle2Rust](https://github.com/ANRGUSC/rattle2rust) - Translates scalar functions to `no_std` Rust for 32-bit RISC-V and checks the machine code in Lean.
+- [rattle-boundary](https://github.com/Folch/rattle-boundary) - Generates runtime checks from contracts for Rust code that calls Rattle libraries.
 
 ### AI agents and skills
 
@@ -486,6 +488,8 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [similar-rattle](https://github.com/jiayaoqijia/similar-rattle) - Text and list diffs after the `similar` crate, proved to give both sides back.
 - [fst-rattle](https://github.com/jiayaoqijia/fst-rattle) - Compact sorted maps of byte strings after the `fst` crate, proved to return exactly what was stored.
 - [ttf-parser-rattle](https://github.com/jiayaoqijia/ttf-parser-rattle) - TrueType and OpenType font reader after the `ttf-parser` crate, proved never to panic or read outside the font.
+- [cssparser-rattle](https://github.com/jiayaoqijia/cssparser-rattle) - CSS tokenizer and serializers after the `cssparser` crate, proved against CSS Syntax Level 3.
+- [rattle-wordpiece](https://github.com/papaonlegs/rattle-wordpiece) - BERT WordPiece tokenizer proved total and panic-free, with output tested against Hugging Face tokenizers.
 
 ### Cryptography
 
@@ -569,6 +573,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-search](https://github.com/papaonlegs/rattle-search) - In-memory full-text index with BM25 ranking, proved to return the best matches in order.
 - [raptorq-rattle](https://github.com/jiayaoqijia/raptorq-rattle) - RaptorQ erasure code of RFC 6330: any block the decoder returns is proved to be the original.
 - [virtio-queue-rattle](https://github.com/jiayaoqijia/virtio-queue-rattle) - Device side of a virtio split queue, proved against virtio 1.2 for any guest memory.
+- [rstar-rattle](https://github.com/jiayaoqijia/rstar-rattle) - R*-tree of points after the `rstar` crate, proved to return the nearest point and all points in a box.
 
 ### Math and machine learning
 
@@ -590,6 +595,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-encoder](https://github.com/papaonlegs/rattle-encoder) - Runs small BERT sentence-embedding models on one CPU core, proved never to panic.
 - [RattleSAT](https://github.com/mmsbrggr/rattlesat) - Multithreaded SAT solver whose satisfiable and unsatisfiable answers are proved correct.
 - [tinymind-rattle](https://github.com/danmcleran/tinymind-rattle) - Builds the tinymind-rs embedded neural-network library proved memory safe, with contracts for fixed-point arithmetic.
+- [Boros](https://github.com/RattleSolana/boros) - Machine learning framework with a proved CPU core, Python API and byte-for-byte replay of training runs.
 
 ### Databases
 
@@ -706,6 +712,8 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [moviepy-rattle](https://github.com/apenugon/moviepy-rattle) - Renders motion graphics from `.comp` scripts to PNG, GIF and YUV4MPEG2 without FFmpeg.
 - [hexyl-rattle-test](https://github.com/MrPotato123540/hexyl-rattle-test) - Hex viewer that rewrites part of hexyl with proved output, measured against the original.
 - [RLint](https://github.com/billsbooth/rlint) - JavaScript linter with ESLint's 64 recommended rules, built without contracts and benchmarked against ESLint and Oxlint.
+- [rattcp](https://github.com/owensjustinm/rattcp) - TCP and UDP throughput tester in the style of nuttcp with a live terminal dashboard, built without proofs.
+- [put](https://github.com/martinshane/rattle-atomic-file-write) - Replaces a file atomically, proved to rename only after every byte was written and synced.
 
 ### Servers and storage
 
