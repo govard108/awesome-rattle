@@ -560,8 +560,8 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [coilmend](https://github.com/iluebbe/coilmend) - Reed-Solomon error correction.
 - [Diamondback](https://github.com/MacHatter1/rattle-queue) - In-memory job queue that rejects late acknowledgements after a lease expires or a job changes hands.
 - [coilroute](https://github.com/iluebbe/coilroute) - Dijkstra shortest paths with proofs that each route exists and none is cheaper.
-- [rattle-dataframe](https://github.com/alexvresearch/rattle-dataframe) - DataFrames with CSV, Arrow and Parquet I/O, lazy queries, joins and partial AnTT proofs.
-- [rattle-parallel](https://github.com/alexvresearch/rattle-parallel) - Data-parallel collections on reusable CPU workers with ordered pipelines, reductions, search, stable sorting and partial AnTT proofs.
+- [rattle-dataframe](https://github.com/alexvresearch/rattle-dataframe) - DataFrames with CSV, Arrow and Parquet I/O, lazy queries, joins and proved contracts.
+- [rattle-parallel](https://github.com/alexvresearch/rattle-parallel) - Data-parallel collections on reusable CPU workers with ordered pipelines, reductions, search, stable sorting and proved contracts.
 - [roarproof](https://github.com/jpg/roarproof) - Roaring bitmaps with proved set operations, SIMD loops and file format.
 - [BPlusTreeRattle](https://github.com/KentBeck/BPlusTreeRattle) - B+ tree map with proved lookup, insertion, removal and range iteration.
 - [rattle-iter](https://github.com/telotonet/rattle-iter) - Map, filter, fold and other slice algorithms with contracts that state results as lists.
@@ -584,7 +584,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [sattle](https://github.com/ozanerdem/sattle) - Programmable SAT solver.
 - [verified-trajectories](https://github.com/allwinlucious/verified-trajectories) - Motion trajectory generation, with math in Lean and code in Rattle.
 - [rattleR](https://github.com/oryxonchain/rattleR) - Selected R operations, tested against GNU R.
-- [rattle-machine-learning](https://github.com/alexvresearch/rattle-machine-learning) - Classical machine learning with linear models, trees, forests, k-means and pipelines; holdout splits are proved.
+- [rattle-machine-learning](https://github.com/alexvresearch/rattle-machine-learning) - Classical machine learning with linear models, trees, forests, k-means, pipelines and proved contracts.
 - [rattle-geo](https://github.com/mraad/rattle-geo) - OGC spatial predicates and geometry repair, proved panic-free and compared with GEOS.
 - [biginteger-rattle](https://github.com/mmurshed/biginteger-rattle) - Port of the BigMath big-integer library with proved limb, multiplication and division routines.
 - [RattleCV](https://github.com/Sakiel2025/RattleCV) - Object detection post-processing with proved ranking and non-maximum suppression, plus Python bindings.
