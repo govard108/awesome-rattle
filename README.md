@@ -298,6 +298,7 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [Charmer](https://github.com/Tracework1/Charmer) - Finds wrong answers a contract still accepts and edits that weaken it, without the compiler.
 - [rattle-types](https://github.com/punnerud/rattle-types) - Checks types with conditions for Python, Go, Java and Kotlin, with optional AnTT checking of the proofs.
 - [Proofread](https://github.com/web3wikis/proofread) - Explains contracts in plain English and flags pull requests that weaken them, without the compiler. ([Site](https://web3wikis.github.io/proofread/))
+- [A64 Crosscheck](https://github.com/ethaenall/a64-crosscheck) - Compares AArch64 machine code on a real processor with the Lean models of two community ARM64 ports.
 
 ### Migration and interop
 
@@ -633,6 +634,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [qtbridge-rattle](https://github.com/prnogaj/qtbridge-rattle) - Bridge for Qt Quick apps with logic in Rattle and the interface in QML.
 - [Rattle Native](https://github.com/RattleNative/rattle-native) - Framework that compiles TSX screens to native Linux desktop apps, with a proved tree diff.
 - [ygg-animation-rattle](https://github.com/mozabes/ygg-animation-rattle) - Plays ygg-animation files in the browser with WebGPU, with proved bounds on every file read.
+- [RattleKit](https://github.com/KunPang1/RattleKit) - Native macOS windows, input and 2D drawing on Apple silicon through AppKit and Core Graphics, built without proofs.
 
 ### Command line
 
@@ -652,6 +654,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rat-sdk](https://github.com/fwmu/rat-sdk) - Library and starter for Solana programs, with proved account parsing and example vault rules.
 - [rattle-market](https://github.com/BOBER3r/rattle-market) - Prediction market and betting core with a proved loss limit and proved ownership of every coin.
 - [slashing-protection-rattle](https://github.com/jiayaoqijia/slashing-protection-rattle) - Slashing protection for Ethereum validators (EIP-3076), proved never to approve two conflicting messages.
+- [c-kzg-rattle](https://github.com/jiayaoqijia/c-kzg-rattle) - KZG commitments for Ethereum's blobs and cells, proved never to panic; the commitments themselves are tested.
 
 ### Library collections
 
@@ -694,6 +697,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [Silent Night in Rattle](https://github.com/aldegad/silent-night-in-rattle) - Path-traced Christmas short films with synthesized music, rendered on the CPU without external assets.
 - [3D Chess](https://github.com/makarov-mm/chess3d-rattle) - Chess game against the computer, ray traced on the CPU, with rules and search proved never to panic.
 - [euchre-rattle](https://github.com/leifhauskendev/euchre-rattle) - Pfeffer card game with proved rules and a proved double-dummy solver, playable in a web app.
+- [plot](https://github.com/babang1da/rattle-plot) - Turns short text specs into PNG and SVG charts for AI agents, with warnings about unreadable results.
 
 ### Developer tools
 
@@ -727,6 +731,9 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [RLint](https://github.com/billsbooth/rlint) - JavaScript linter with ESLint's 64 recommended rules, built without contracts and benchmarked against ESLint and Oxlint.
 - [rattcp](https://github.com/owensjustinm/rattcp) - TCP and UDP throughput tester in the style of nuttcp with a live terminal dashboard, built without proofs.
 - [put](https://github.com/martinshane/rattle-atomic-file-write) - Replaces a file atomically, proved to rename only after every byte was written and synced.
+- [evtx](https://github.com/BackendCat/evtx) - Reads Windows event logs on Linux and reports damaged, hidden or missing events.
+- [sigma-hits](https://github.com/BackendCat/sigma-hits) - Runs Sigma detection rules over Windows event logs and lists the rules that could not run.
+- [layertrail](https://github.com/BackendCat/layertrail) - Names files that a later layer of a container image deleted or replaced but that can still be read.
 
 ### Servers and storage
 
@@ -768,6 +775,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [AIS](https://github.com/tsigafoos/sccl-ais) - Bootable Linux system whose only program is a shell with a built-in Claude agent, partly proved panic-free.
 - [Glassbox](https://github.com/foggysteam/glassbox) - RISC-V emulator proved against its rulebook that runs Linux and Doom and can rewind to any moment.
 - [Rill](https://github.com/yablokolabs/rill) - Small scripting language with a parser and tree-walking interpreter, built without proofs.
+- [RattleN64](https://github.com/wharlewts/rattlen64) - Headless Nintendo 64 hardware model with proved crates, tested on hardware test ROMs; draws no picture yet.
 
 ### AI and agents
 
