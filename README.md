@@ -1,8 +1,19 @@
 <div align="center">
-  <img src="media/banner.svg" width="880" alt="Awesome Rattle">
+  <img src="media/banner.webp" width="100%" alt="Awesome Rattle: projects, libraries, tools and guides for the language that proves its own code">
   <br>
   <br>
-  <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
+  <a href="https://awesome.re"><img src="https://awesome.re/badge-flat2.svg" alt="Awesome"></a>
+  <a href="https://github.com/anthropics/rattle"><img src="https://img.shields.io/badge/Rattle-research_preview-c86a1e?style=flat-square&labelColor=1c120b" alt="Rattle is a research preview"></a>
+  <a href="contributing.md"><img src="https://img.shields.io/badge/PRs-welcome-c86a1e?style=flat-square&labelColor=1c120b" alt="Pull requests welcome"></a>
+  <br>
+  <br>
+  <a href="#getting-started"><b>Get started</b></a> ·
+  <a href="#learning"><b>Learn</b></a> ·
+  <a href="#tooling"><b>Tools</b></a> ·
+  <a href="#libraries"><b>Libraries</b></a> ·
+  <a href="#applications"><b>Apps</b></a> ·
+  <a href="#antt-and-formal-proofs"><b>Proofs</b></a> ·
+  <a href="https://github.com/govard108/awesome-rattle/issues/new?template=suggest-a-project.yml"><b>Suggest a project</b></a>
   <br>
   <br>
 </div>
@@ -10,6 +21,12 @@
 > Projects, libraries, tools and learning material for **Rattle**, the verified systems programming language from Anthropic.
 
 Rattle is a Rust-like, dependently typed language whose compiler proves that programs are memory safe and match their `requires`/`ensures` contracts, all the way down to the bytes of the x86-64 executable. Proofs are checked by **AnTT**, a proof assistant based on cubical type theory that ships in the same repository. Anthropic released Rattle on December 17, 2026, as an unmaintained research preview.
+
+<p align="center">
+  <a href="media/awesome-rattle-wide.mp4"><img src="media/tour.webp" width="100%" alt="Video: what people build in Rattle. Six projects from this list with one figure each"></a>
+  <br>
+  <sub>▶ <a href="media/awesome-rattle-wide.mp4">Watch the 20-second video with sound</a></sub>
+</p>
 
 - **Platform:** x86-64 Linux with AVX2. Community ports below cover macOS, ARM64, Windows and WebAssembly.
 - **Install:** build from source with `./bootstrap.sh`, which takes about 4–6 hours, 32 GiB of RAM and 10 GB of disk. Prebuilt toolchains below save the wait.
@@ -22,9 +39,97 @@ Rattle is a Rust-like, dependently typed language whose compiler proves that pro
 > [!WARNING]
 > The ecosystem is days old. Claims such as "proved", "0 axioms" or "verified down to the bytes" come from each project's authors and were not checked by this list. Rattle itself warns against using it in production.
 
+<h3>Built with Rattle</h3>
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/Bndrwe/bob"><img src="media/showcase/bob.webp" alt="Screenshot of bob"></a>
+      <br><a href="https://github.com/Bndrwe/bob"><b>bob</b></a>
+      <br><sub>3D modeling and rendering for AI agents.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/RitOnchain/opentick"><img src="media/showcase/opentick.webp" alt="Screenshot of OpenTick"></a>
+      <br><a href="https://github.com/RitOnchain/opentick"><b>OpenTick</b></a>
+      <br><sub>Trading charts in one native binary.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/aldegad/silent-night-in-rattle"><img src="media/showcase/silent-night.webp" alt="Screenshot of Silent Night in Rattle"></a>
+      <br><a href="https://github.com/aldegad/silent-night-in-rattle"><b>Silent Night in Rattle</b></a>
+      <br><sub>Path-traced short film with its own orchestra.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/palemdev/trailbrake"><img src="media/showcase/trailbrake.webp" alt="Screenshot of Trailbrake"></a>
+      <br><a href="https://github.com/palemdev/trailbrake"><b>Trailbrake</b></a>
+      <br><sub>Sim racing on its own engine and physics.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/makarov-mm/chess3d-rattle"><img src="media/showcase/chess3d.webp" alt="Screenshot of 3D Chess"></a>
+      <br><a href="https://github.com/makarov-mm/chess3d-rattle"><b>3D Chess</b></a>
+      <br><sub>Ray traced on the CPU, with proved rules.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/SuarezPM/RattlDOOM"><img src="media/showcase/rattldoom.webp" alt="Screenshot of RattlDOOM"></a>
+      <br><a href="https://github.com/SuarezPM/RattlDOOM"><b>RattlDOOM</b></a>
+      <br><sub>Doom, proved never to panic.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/pookiman/FangEngine"><img src="media/showcase/fangengine.webp" alt="Screenshot of FangEngine"></a>
+      <br><a href="https://github.com/pookiman/FangEngine"><b>FangEngine</b></a>
+      <br><sub>3D engine with a procedural open world.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/draukabez/aino"><img src="media/showcase/aino.webp" alt="Screenshot of aino"></a>
+      <br><a href="https://github.com/draukabez/aino"><b>aino</b></a>
+      <br><sub>Photo editor with layers and PSD export.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/babang1da/rattle-plot"><img src="media/showcase/rattle-plot.webp" alt="Screenshot of plot"></a>
+      <br><a href="https://github.com/babang1da/rattle-plot"><b>plot</b></a>
+      <br><sub>Charts for AI agents from short text specs.</sub>
+    </td>
+  </tr>
+</table>
+
+<p align="right"><sub>Screenshots come from the projects and <a href="media/showcase/README.md">belong to their authors</a>.</sub></p>
+
+<h3>What it looks like</h3>
+
+The `ensures` line is the contract: the result equals the larger of `x` and `y`. If the compiler can't prove it, the build fails. `#[total]` adds that the function always returns and never panics. The sample comes from the [official guide](https://github.com/anthropics/rattle/blob/main/rattle/docs/GUIDE.md#contracts).
+
+```rust
+#[total]
+pub fn max(x: u8, y: u8) -> u8
+    ensures { result ≡ specs.larger x y }
+{
+    if x < y { y } else { x }
+}
+```
+
+<h3>Where to go first</h3>
+
+<table>
+  <tr><th align="left">You want to</th><th align="left">Start with</th></tr>
+  <tr><td>Try the language without installing it</td><td><a href="#playgrounds">Playgrounds</a></td></tr>
+  <tr><td>Get a compiler without the 4–6 hour build</td><td><a href="#prebuilt-toolchains">Prebuilt toolchains</a> and <a href="#containers-and-cloud">Containers and cloud</a></td></tr>
+  <tr><td>Learn to write contracts and proofs</td><td><a href="#books-and-courses">Books and courses</a>, then <a href="#antt-and-formal-proofs">AnTT and Formal Proofs</a></td></tr>
+  <tr><td>Set up your editor</td><td><a href="#editor-support">Editor Support</a></td></tr>
+  <tr><td>Let a coding agent write Rattle</td><td><a href="#ai-agents-and-skills">AI agents and skills</a></td></tr>
+  <tr><td>Run it on a Mac, Windows or in the browser</td><td><a href="#ports-and-forks">Ports and Forks</a></td></tr>
+  <tr><td>Check what a proof really covers</td><td><a href="#verification-and-auditing">Verification and auditing</a></td></tr>
+  <tr><td>See what people build</td><td><a href="#applications">Applications</a></td></tr>
+</table>
+
 **Legend:** 🎖️ Official, from Anthropic. 🔥 More than 100 stars when added.
 
 ## Contents
+
+<details>
+<summary>Show all sections</summary>
 
 - [Official](#official)
   - [Repository and documentation](#repository-and-documentation)
@@ -78,6 +183,8 @@ Rattle is a Rust-like, dependently typed language whose compiler proves that pro
 - [Benchmarks](#benchmarks)
 - [Community](#community)
 
+</details>
+
 ## Official
 
 _Everything Anthropic published with the initial release. It all lives in one repository._
@@ -110,6 +217,8 @@ _Everything Anthropic published with the initial release. It all lives in one re
 - [Formatter](https://github.com/anthropics/rattle/tree/main/rattle/tools/format) 🎖️ - Source formatter, run with `bazel run //tools/format/cli:rattle_format`.
 - [AnTT editor grammars](https://github.com/anthropics/rattle/tree/main/antt/editors) 🎖️ - TextMate and tree-sitter grammars for `.antt` files.
 - [Developer tools](https://github.com/anthropics/rattle/tree/main/rattle/tools) 🎖️ - Profiler, tracer, stack-depth and frame analysis, and float constants.
+
+<p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
 ## Getting Started
 
@@ -144,6 +253,8 @@ _The official bootstrap takes hours and needs 32 GiB of RAM. These projects get 
 - [setup-rattle (rattle-tools)](https://github.com/rattle-tools/setup-rattle) - GitHub Action that installs a precompiled toolchain.
 - [setup-rattle (CS21B043)](https://github.com/CS21B043/setup-rattle) - GitHub Action with a hash-checked compiler that proves and builds your code.
 - [rattle-action](https://github.com/KevinTCoughlin/rattle-action) - Reusable workflow that builds code with both Rust and Rattle.
+
+<p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
 ## Learning
 
@@ -215,6 +326,8 @@ _Community-written books, courses and articles. Rattle has no official tutorial 
 - [Hacker News: Three bugs in a verified parser](https://news.ycombinator.com/item?id=50958822) - Debate on what verification can and can't promise.
 - [Creators' announcement](https://x.com/sujayakar314/status/2133978343532011879) - Post from one of the language's authors.
 
+<p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
+
 ## Editor Support
 
 _Syntax highlighting, language servers and grammars. None of these are official, apart from the AnTT grammars in the official repository._
@@ -242,6 +355,8 @@ _Syntax highlighting, language servers and grammars. None of these are official,
 - [vscode-rattle (rattle-foundation)](https://github.com/rattle-foundation/vscode-rattle) - VS Code extension that shows errors, open proof goals and counterexamples at their lines.
 - [Rattle Highlight](https://github.com/jsl/rattle-highlight) - Dependency-free JavaScript highlighter for web pages and mdBook, with a proof checker in WebAssembly. ([Playground](https://rattleshed.dev/playground/))
 - [Rattle IDE](https://github.com/markons/rattle-ide) - VS Code extension and language server that link functions to their AnTT proofs and prove packages from the editor.
+
+<p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
 ## Tooling
 
@@ -335,6 +450,8 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [rattlecage](https://github.com/offlineartisan/rattlecage) - Agent skills and portable proofs for optimizing audio and signal-processing code.
 - [Rattle Playbook](https://github.com/umeramin-durrani/rattle-playbook) - Uncompiled contract sketches for payments, booking and permissions, with an agent skill that drafts contracts from specs.
 
+<p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
+
 ## Ports and Forks
 
 _The official compiler only targets x86-64 Linux, and Anthropic doesn't accept contributions. The community ports and maintains it instead._
@@ -375,6 +492,8 @@ _The official compiler only targets x86-64 Linux, and Anthropic doesn't accept c
 - [rattlelang/rattle](https://github.com/rattlelang/rattle) - Community fork that tracks upstream and develops independently.
 - [chigwell/rattle](https://github.com/chigwell/rattle) - Maintained fork that accepts pull requests.
 - [rattle-foundation/rattle](https://github.com/rattle-foundation/rattle) - Independent continuation that takes contributions, with prebuilt releases for Linux and Windows. ([Website](https://rattle-foundation.github.io))
+
+<p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
 ## Libraries
 
@@ -663,6 +782,8 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-seeds](https://github.com/apenugon/rattle-seeds) - Verified base packages for maraca: HTTP, TLS 1.3, crypto, JSON, TOML and more.
 - [rattle-tf2](https://github.com/joekiller/rattle-tf2) - Ports of six Team Fortress 2 crates for prices, items, SKUs, colors and Steam codes.
 
+<p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
+
 ## Applications
 
 _Programs written in Rattle, from weekend experiments to projects with real users._
@@ -825,6 +946,8 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [Proof chip](https://github.com/Vivek0712/proof-chip) - RISC-V core in Verilog checked against the specification, with a proved expression compiler that runs on it.
 - [never-both-green](https://github.com/hellosifat-dev/never-both-green) - Traffic signal controller proved never to let two conflicting directions go at once.
 
+<p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
+
 ## AnTT and Formal Proofs
 
 _Projects that use AnTT directly: formal models, proof tools and bridges to other proof assistants._
@@ -852,6 +975,8 @@ _Projects that use AnTT directly: formal models, proof tools and bridges to othe
 - [verified-irc-parser](https://github.com/arif7esat/verified-irc-parser) - Model of an IRC parser and its buffer, proved to read the same messages however TCP cuts them.
 - [antt-probability](https://github.com/PeaBrane/antt-probability) - Exact finite probability, with proofs that connect samplers to Markov chains.
 
+<p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
+
 ## Benchmarks
 
 _Independent measurements. Read their methodology before quoting numbers._
@@ -866,6 +991,8 @@ _Independent measurements. Read their methodology before quoting numbers._
 - [rattle-llm-eval](https://github.com/EricFinland/rattle-llm-eval) - Twenty tasks that measure how often LLM answers pass every test but are not proved.
 - [rattle-zlib-energy](https://github.com/chakib-belgaid/rattle-zlib-energy) - CPU energy of the verified zlib and its proof checks against Rust and Python, with raw data.
 
+<p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
+
 ## Community
 
 - [rattle-lang.org](https://rattle-lang.org/) - Community field guide and ecosystem index.
@@ -876,6 +1003,8 @@ _Independent measurements. Read their methodology before quoting numbers._
 - [Rattle Apps](https://rattleapps.com) - Searchable directory of community projects that says how much of each is proved, from its README and source.
 - [Rattle Index](https://github.com/safdafang/rattle-index) - Searchable index of community repositories with JSON export and a static scan for unproved code.
 
+<p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
+
 ## Related Lists
 
 - [awesome-rattle (linyiru)](https://github.com/linyiru/awesome-rattle) - Rattle and AnTT resources with a background reading section.
@@ -884,6 +1013,8 @@ _Independent measurements. Read their methodology before quoting numbers._
 - [awesome-rattle-finance](https://github.com/henryzhangpku/awesome-rattle-finance) - Quantitative finance projects in Rattle.
 - [Awesome Rust](https://github.com/rust-unofficial/awesome-rust) - Rattle reads a Rust dialect, so many ideas carry over.
 - [Awesome Lean Programming](https://github.com/saviorand/awesome-lean-programming) - Lean 4 libraries, tools and learning resources.
+
+<p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
 ## Contributing
 
