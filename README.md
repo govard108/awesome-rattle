@@ -287,6 +287,7 @@ _Community-written books, courses and articles. Rattle has no official tutorial 
 - [Rattle, deux langages (French)](https://github.com/valorisa/Rattle-Two-Languages) - Guide to both languages named Rattle, with runnable examples.
 - [rattle-famous-bugs](https://github.com/artempartos/rattle-famous-bugs) - Eleven famous bugs, such as Heartbleed and goto fail, that the prover refuses while their fixes prove.
 - [rattle-todo](https://github.com/jtrefry/rattle-todo) - Complete small program to read: command-line todo list with modules, a crash-safe file store and tests.
+- [Rattle guide (Japanese)](https://github.com/t-keisuke-0/study_rattle) - Eight-step beginner course with diagrams, quizzes and fill-in exercises that run in the browser. ([Site](https://t-keisuke-0.github.io/study_rattle/))
 
 ### Playgrounds
 
@@ -549,6 +550,8 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-observability](https://github.com/by77er/rattle-observability) - HTTP metrics for Prometheus and OpenTelemetry export, with proved counters and queue; the network code is unproved.
 - [rattle-tls (by77er)](https://github.com/by77er/rattle-tls) - TLS 1.3 over any byte stream: proved wrapper around rustls, with SPIFFE workload identities.
 - [rattle-osc7501](https://github.com/RattleNative/rattle-osc7501) - Program Status Protocol (OSC 7501) codec, stream scanner and record store for terminals, with AnTT contracts.
+- [rattlevel](https://github.com/rattlebell/rattlevel) - Laravel-style web framework with routing, models, queues, mail and views, without contracts so far.
+- [rattle-streaming-poc](https://github.com/nielsencampos/rattle-streaming-poc) - Kafka and PostgreSQL clients with AnTT proofs, built in documented phases around live earthquake data.
 
 ### Serialization and formats
 
@@ -721,6 +724,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-linear-algebra](https://github.com/alexvresearch/rattle-linear-algebra) - Dense linear systems, least squares and symmetric eigenvalues, with contracts for the exact rounded results.
 - [rattle-rng](https://github.com/ngomes82/rattle-rng) - Deterministic SplitMix random numbers for simulations, with the same output for any number of workers.
 - [pvlib-rattle](https://github.com/VishnuKartha/pvlib-rattle) - Solar position and irradiance functions from pvlib-python, with contracts for the exact floating-point results.
+- [rattle-topk](https://github.com/ArifMolon/rattle-topk) - Exact top-k search over `i8` vectors by inner product, proved to return the one correct list.
 
 ### Databases
 
@@ -964,6 +968,8 @@ _Projects that use AnTT directly: formal models, proof tools and bridges to othe
 - [verified-irc-parser](https://github.com/arif7esat/verified-irc-parser) - Model of an IRC parser and its buffer, proved to read the same messages however TCP cuts them.
 - [antt-probability](https://github.com/PeaBrane/antt-probability) - Exact finite probability, with proofs that connect samplers to Markov chains.
 - [Proven Answers](https://github.com/starien-hq/proven-answers) - Test cases for bill splitting, discounts and bookings in any language, with answers checked by AnTT.
+- [Prattle](https://github.com/Mikolaj/Prattle) - Proves that Haskell functions, read as GHC Core, compute the same as AnTT functions.
+- [scx-profs](https://github.com/mattiasgronlund/scx-profs) - Proofs that the exp, log, trigonometric and power functions of SCX round correctly within a stated limit.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
