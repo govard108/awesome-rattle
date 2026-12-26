@@ -473,6 +473,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-json (brianegge)](https://github.com/brianegge/rattle-json) - JSON reader and writer proved to round-trip and to accept exactly its grammar, compared with orjson on safety.
 - [borsh-rattle](https://github.com/jiayaoqijia/borsh-rattle) - Binary format of NEAR and Solana programs after the `borsh` crate, proved to have one encoding per value.
 - [base32-rattle](https://github.com/jiayaoqijia/base32-rattle) - Base32 in eleven alphabets after the `base32` crate, proved against a definition; the round trip is only tested.
+- [kdbx](https://github.com/BackendCat/kdbx) - Reads and edits KeePass password files as a library and a command, proved to leave the rest of the file as it was.
 
 ### Text and Unicode
 
