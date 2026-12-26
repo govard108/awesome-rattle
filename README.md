@@ -487,7 +487,7 @@ _The official compiler only targets x86-64 Linux, and Anthropic doesn't accept c
 - [rattlelang/rattle](https://github.com/rattlelang/rattle) - Community fork that tracks upstream and develops independently.
 - [Rattlex](https://github.com/chigwell/rattlex) - Maintained fork that accepts pull requests.
 - [rattle-foundation/rattle](https://github.com/rattle-foundation/rattle) - Independent continuation that takes contributions, with prebuilt releases for Linux and Windows. ([Website](https://rattle-foundation.github.io))
-- [Guizo](https://github.com/cfigueiroa/guizo) - Independent fork that takes pull requests, with a list of corrected faults and a compiler installed by one command; experimental and unaudited. ([Website](https://guizo-lang.org))
+- [Guizo](https://github.com/cfigueiroa/guizo) - Independent fork that takes pull requests, lists corrected faults and ships a prebuilt x86-64 Linux compiler; experimental and unaudited. ([Website](https://guizo-lang.org))
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
