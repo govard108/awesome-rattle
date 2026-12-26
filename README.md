@@ -226,7 +226,6 @@ _The official bootstrap takes hours and needs 32 GiB of RAM. These projects get 
 
 ### Prebuilt toolchains
 
-- [rattleup](https://github.com/mikamika06/rattleup) - Installer and prebuilt binaries for x86-64 Linux.
 - [rattle-prebuilt (Abreto)](https://github.com/Abreto/rattle-prebuilt) - Reproducible builds with a sudo-free install and a Chinese quick start.
 - [rattle-prebuilt (dvelkow)](https://github.com/dvelkow/rattle-prebuilt) - Compiler and standard library for offline setup.
 - [rattle-doctor](https://github.com/Zdgsd/rattle-doctor) - Read-only script that checks whether your machine or WSL2 can build Rattle.
@@ -277,7 +276,6 @@ _Community-written books, courses and articles. Rattle has no official tutorial 
 ### Tutorials and examples
 
 - [Rattle by Example](https://rattlebyexample.com/) - 78 illustrated examples, from Hello World to contracts and proofs. ([Source](https://github.com/drpaneas/rattlebyexample))
-- [Rattle by Example for Rust programmers](https://mikamika06.github.io/rattle-by-example/) - Guide that maps Rust habits to Rattle. ([Source](https://github.com/mikamika06/rattle-by-example))
 - [Tests pass, the proof fails](https://github.com/shaonkabir8/rattle-by-example) - Runnable tour of bugs that unit tests miss and contracts catch.
 - [rattle-demos](https://github.com/wurly200a/rattle-demos) - Three versions of one program, showing how code, contracts and proofs change together.
 - [rattle-examples](https://github.com/rattle-tools/rattle-examples) - Proofs that pass next to proofs the checker rejects.
@@ -291,7 +289,6 @@ _Community-written books, courses and articles. Rattle has no official tutorial 
 
 ### Playgrounds
 
-- [rattle-playground (mikamika06)](https://github.com/mikamika06/rattle-playground) - Write, verify and run Rattle in the browser.
 - [rattle-playground (Mereithhh)](https://github.com/Mereithhh/rattle-playground) - Cloud playground with a 10-minute tour and playable verified demos.
 - [rattle-playground (huseyinasan)](https://github.com/huseyinasan/rattle-playground) - Five guided experiments on specifications and counterexamples.
 - [rattle-tab](https://github.com/yacinealloul/rattle-tab) - AnTT compiled to WebAssembly: paste a proof and your browser checks it.
@@ -370,7 +367,6 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [snekpm](https://github.com/snekpm/snekpm) - Package manager with a built-in trust audit.
 - [rattle-pm](https://github.com/Zdgsd/rattle-pm) - Lock-file-first package manager prototype.
 - [rattle-package](https://github.com/rattle-tools/rattle-package) - Manifests, semver resolver, lock file, build, verify and test commands.
-- [hiss](https://github.com/mikamika06/hiss) - Cargo-like build tool.
 - [rules_rattle](https://github.com/TraceMachina/rules_rattle) - Bazel rules for Rattle projects.
 - [cargo-rattle](https://github.com/cB-Sigma/cargo-rattle) - Use verified Rattle libraries from Rust and Cargo.
 - [rattlebell](https://github.com/rattlebell/rattlebell) - Security-focused package manager and registry with the `bell` CLI. ([Registry](https://rattlebell.com))
@@ -478,8 +474,6 @@ _The official compiler only targets x86-64 Linux, and Anthropic doesn't accept c
 
 ### Browser and WebAssembly
 
-- [rattle-wasm (mikamika06)](https://github.com/mikamika06/rattle-wasm) - WebAssembly backend for the compiler, demoed with a voxel game.
-- [elf-in-browser](https://github.com/mikamika06/elf-in-browser) - Runs a static x86-64 Linux executable in a browser tab.
 - [rattle-wasm (justbecauselabs)](https://github.com/justbecauselabs/rattle-wasm) - Rattle's path tracer running in the browser.
 - [rattle-wasm (RattleNative)](https://github.com/RattleNative/rattle-wasm) - WebAssembly backend and SDK built from MIR, with Cloudflare Workers examples.
 - [rattle-wasm (by77er)](https://github.com/by77er/rattle-wasm) - WebAssembly backend for whole programs, with an AnTT proof that the module keeps the verified claim.
@@ -520,7 +514,6 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [akashi](https://github.com/relationalproof/akashi) - HTTP framework with a verified radix router.
 - [rattle-web](https://github.com/jorgsowa/rattle-web) - Small framework with a proved path from request bytes to response bytes.
 - [RattleWire](https://github.com/relationalproof/RattleWire) - HTTP and WebSocket library.
-- [rattle-h2](https://github.com/danieljohnmorris/rattle-h2) - HTTP/2 and WebSocket with a proved cap on the Rapid Reset attack.
 - [rattle-pack](https://github.com/jrusso1020/rattle-pack) - HTTP/1.1, PostgreSQL, property testing and I/O fault injection.
 - [rattle-tls (safdafang)](https://github.com/safdafang/rattle-tls) - Sans-IO TLS 1.3 with hybrid post-quantum key exchange.
 - [rattle-tls (danieljohnmorris)](https://github.com/danieljohnmorris/rattle-tls) - TLS 1.3 without C code, tested live against OpenSSL.
@@ -604,10 +597,8 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [heck-rattle](https://github.com/jiayaoqijia/heck-rattle) - Case conversions such as snake_case and CamelCase for all of Unicode.
 - [strsim-rattle](https://github.com/jiayaoqijia/strsim-rattle) - Levenshtein and Damerau-Levenshtein distances.
 - [zmij-rattle](https://github.com/jiayaoqijia/zmij-rattle) - Shortest round-trip float-to-text conversion.
-- [rtik](https://github.com/Constantine3/rtik) - Tiktoken tokenizer with Python bindings.
 - [rattle-hyphenation](https://github.com/MaratLOTR/rattle-hyphenation) - Hyphenation in six languages, inspired by Pyphen.
 - [rattle-hangul](https://github.com/kmsk99/rattle-hangul) - Korean text utilities, ported from es-hangul.
-- [rattle-bpe](https://github.com/liubf21/rattle-bpe) - Byte-level BPE tokenizer with a proved encode/decode roundtrip.
 - [unicode-segmentation-rattle](https://github.com/jiayaoqijia/unicode-segmentation-rattle) - Grapheme cluster, word and sentence boundaries, proved against Unicode 18.
 - [rattle-utf8](https://github.com/maxjski/rattle-utf8) - AVX2 UTF-8 validator with AnTT proofs for the function and its assembly.
 - [html5-parser](https://github.com/olivetty/html5-parser) - HTML5 tokenizer and tree builder, proved never to abort and always to end.
@@ -659,7 +650,6 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 
 ### Compression and images
 
-- [rattle-lz4 (liubf21)](https://github.com/liubf21/rattle-lz4) - LZ4 with an AVX2 decompressor, byte-compatible with liblz4.
 - [rattle-lz4 (safdafang)](https://github.com/safdafang/rattle-lz4) - Zero-allocation LZ4 block and frame format.
 - [qoi](https://github.com/ThomasParas/qoi) - Encoder and decoder for the QOI image format, proved against a formal spec.
 - [libultrahdr-rattle](https://github.com/Enter-tainer/libultrahdr-rattle) - Rewrite of Google's Ultra HDR gain-map JPEG library.
@@ -797,7 +787,6 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [Music Box](https://github.com/IndyWH/music-box-tracker) - Amiga-style four-channel tracker for ProTracker MOD files.
 - [FangEngine](https://github.com/Amir-BK/FangEngine) - Minimal software 3D engine with an asteroids game.
 - [RattleSnake](https://github.com/SamG-Coder/RattleSnake) - Native Win64 software renderer. ([Demos](https://github.com/SamG-Coder/RattleSnake-Demos))
-- [lanternwold](https://github.com/mikamika06/lanternwold) - Voxel sandbox game that also runs in the browser.
 - [rattle-chess](https://github.com/tforgach/rattle-chess) - Chess engine whose moves are proved legal.
 - [zerochrome](https://github.com/codejunkie99/zerochrome) - Programmatic video engine without a browser.
 - [rattledoc](https://github.com/codejunkie99/rattledoc) - PDF and slide-deck layout engine.
@@ -889,7 +878,6 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [rattle-wasm-runtime](https://github.com/saggl/rattle-wasm-runtime) - WebAssembly 1.0 decoder with AnTT proofs.
 - [TsRT](https://github.com/mejiasd3v/TsRT) - Experimental compiler for a subset of TypeScript.
 - [bend2rattle](https://github.com/audreyt/bend2rattle) - Bend 2 to Rattle and AnTT translator with replayable certificates.
-- [rattle-decomp](https://github.com/VoidingWarranties/rattle-decomp) - x86 to Rattle MIR decompiler.
 - [rattle-python](https://github.com/kadaliao/rattle-python) - Python interpreter and compiler to native code, both proved memory safe.
 - [ratvisor](https://github.com/conol-tony/ratvisor) - Minimal UEFI hypervisor with proofs against the x86 model, booting Ubuntu under QEMU/KVM.
 - [ts-rattle](https://github.com/pingdotgg/ts-rattle) - TypeScript 7 compiler and language server ported from ts-rust, checked against it on real projects.
@@ -1002,6 +990,7 @@ _Independent measurements. Read their methodology before quoting numbers._
 - [rattle-cn](https://github.com/dappweb/rattle-cn) - Chinese-speaking community.
 - [Rattle Apps](https://rattleapps.com) - Searchable directory of community projects that says how much of each is proved, from its README and source.
 - [Rattle Index](https://github.com/safdafang/rattle-index) - Searchable index of community repositories with JSON export and a static scan for unproved code.
+- [made with rattle](https://madewithrattle.com) - Searchable catalog of more than 2,000 projects that shows how far each proof reaches and quotes contracts from their source.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
