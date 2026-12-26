@@ -356,6 +356,7 @@ _The official compiler only targets x86-64 Linux, and Anthropic doesn't accept c
 - [rattle-win](https://github.com/mohamedmastouri-hue/rattle-win) - Runs Rattle's Linux binaries on Windows without WSL.
 - [rattle-android-arm64](https://github.com/kez-lab/rattle-android-arm64) - AArch64 backend linked straight into Android through JNI.
 - [rattle-player](https://github.com/babasha/rattle-player) - Interprets single-threaded Linux programs on Windows without WSL, tested against Linux but not verified.
+- [rattle-vspa](https://github.com/jost249/rattle-vspa) - Backend for the NXP VSPA2 vector DSP, with a Lean model, proved kernels and a fast simulator.
 
 ### Browser and WebAssembly
 
@@ -469,6 +470,8 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [pulldown-cmark-rattle](https://github.com/jiayaoqijia/pulldown-cmark-rattle) - CommonMark parser and HTML writer after the `pulldown-cmark` crate, proved to balance tags and escape text.
 - [safetensors-rattle](https://github.com/jiayaoqijia/safetensors-rattle) - Reader and writer for safetensors model files, proved to accept exactly the files of a written format definition.
 - [rattle-json (brianegge)](https://github.com/brianegge/rattle-json) - JSON reader and writer proved to round-trip and to accept exactly its grammar, compared with orjson on safety.
+- [borsh-rattle](https://github.com/jiayaoqijia/borsh-rattle) - Binary format of NEAR and Solana programs after the `borsh` crate, proved to have one encoding per value.
+- [base32-rattle](https://github.com/jiayaoqijia/base32-rattle) - Base32 in eleven alphabets after the `base32` crate, proved against a definition; the round trip is only tested.
 
 ### Text and Unicode
 
@@ -530,6 +533,8 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [schnorrkel-rattle](https://github.com/jiayaoqijia/schnorrkel-rattle) - Schnorr signatures on Ristretto255 (sr25519) with Merlin transcripts, proved against a written specification.
 - [frost-ristretto255-rattle](https://github.com/jiayaoqijia/frost-ristretto255-rattle) - FROST threshold signatures of RFC 9591, proved to verify when enough honest signers take part.
 - [vsss-rs-rattle](https://github.com/jiayaoqijia/vsss-rs-rattle) - Shamir and Feldman secret sharing, proved to recover the secret from enough shares.
+- [aes-gcm-siv-rattle](https://github.com/jiayaoqijia/aes-gcm-siv-rattle) - AES-GCM-SIV authenticated encryption, proved against RFC 8452; constant time is not proved.
+- [rs_merkle-rattle](https://github.com/jiayaoqijia/rs_merkle-rattle) - Merkle trees, proofs and multiproofs after the `rs_merkle` crate, proved against a definition of its trees.
 
 ### Compression and images
 
@@ -833,6 +838,9 @@ _Projects that use AnTT directly: formal models, proof tools and bridges to othe
 - [rattle-constant-time](https://github.com/jlov7/rattle-constant-time) - Proof that compiled X25519 runs the same instructions and memory addresses for every secret key.
 - [antt-aarch64](https://github.com/zeroae/antt-aarch64) - Model of AArch64 integer, branch and system instructions without axioms, with encoder and decoder proofs.
 - [rattle-dragster](https://github.com/maxproske/rattle-dragster) - Proof that 5.57 is the fastest time the Atari 2600 game Dragster can show.
+- [tetris-forever](https://github.com/monism123/tetris-forever) - Proved checker for a strategy table that never loses Tetris, whatever order each bag comes in. ([Play online](https://monism123.github.io/tetris-forever/))
+- [verified-irc-parser](https://github.com/arif7esat/verified-irc-parser) - Model of an IRC parser and its buffer, proved to read the same messages however TCP cuts them.
+- [antt-probability](https://github.com/PeaBrane/antt-probability) - Exact finite probability, with proofs that connect samplers to Markov chains.
 
 ## Benchmarks
 
