@@ -699,6 +699,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [3D Chess](https://github.com/makarov-mm/chess3d-rattle) - Chess game against the computer, ray traced on the CPU, with rules and search proved never to panic.
 - [euchre-rattle](https://github.com/leifhauskendev/euchre-rattle) - Pfeffer card game with proved rules and a proved double-dummy solver, playable in a web app.
 - [plot](https://github.com/babang1da/rattle-plot) - Turns short text specs into PNG and SVG charts for AI agents, with warnings about unreadable results.
+- [turnabout](https://github.com/BackendCat/turnabout) - Terminal viewer for 3D models, photos and films, drawn with blocks, letters, Braille dots or real pixels, built without proofs.
 
 ### Developer tools
 
