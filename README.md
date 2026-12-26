@@ -161,6 +161,7 @@ _Community-written books, courses and articles. Rattle has no official tutorial 
 - [Rattlify](https://github.com/HiradEmami/rattlify) - Browser course with 65 lessons, puzzles, a game and cheat sheets in 11 languages. ([Site](https://hirademami.github.io/rattlify/))
 - [A Tour of Rattle](https://github.com/garyriver/tour-of-rattle) - Twenty interactive lessons that compile in the browser and show proof goals and assembly. ([Site](https://garyriver.github.io/tour-of-rattle/))
 - [Learn Rattle](https://www.gcjana.in/courses/learn-rattle/) - Free course in 19 chapters with 59 proof exercises that AnTT checks in the browser.
+- [AnTT Reader](https://github.com/starius/anttapp) - Offline Android course in English and Russian on reading AnTT statements, with 66 lessons and 155 exercises.
 
 ### Tutorials and examples
 
@@ -240,6 +241,7 @@ _Syntax highlighting, language servers and grammars. None of these are official,
 - [monaco-rattle](https://github.com/rattle-school/monaco-rattle) - Highlighting of `.rt` and `.antt` files for the Monaco editor, with AnTT colored inside contracts.
 - [vscode-rattle (rattle-foundation)](https://github.com/rattle-foundation/vscode-rattle) - VS Code extension that shows errors, open proof goals and counterexamples at their lines.
 - [Rattle Highlight](https://github.com/jsl/rattle-highlight) - Dependency-free JavaScript highlighter for web pages and mdBook, with a proof checker in WebAssembly. ([Playground](https://rattleshed.dev/playground/))
+- [Rattle IDE](https://github.com/markons/rattle-ide) - VS Code extension and language server that link functions to their AnTT proofs and prove packages from the editor.
 
 ## Tooling
 
@@ -296,6 +298,7 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [Charmer](https://github.com/Tracework1/Charmer) - Finds wrong answers a contract still accepts and edits that weaken it, without the compiler.
 - [rattle-types](https://github.com/punnerud/rattle-types) - Checks types with conditions for Python, Go, Java and Kotlin, with optional AnTT checking of the proofs.
 - [Proofread](https://github.com/web3wikis/proofread) - Explains contracts in plain English and flags pull requests that weaken them, without the compiler. ([Site](https://web3wikis.github.io/proofread/))
+- [A64 Crosscheck](https://github.com/ethaenall/a64-crosscheck) - Compares AArch64 machine code on a real processor with the Lean models of two community ARM64 ports.
 
 ### Migration and interop
 
@@ -353,6 +356,8 @@ _The official compiler only targets x86-64 Linux, and Anthropic doesn't accept c
 - [rattle-windows-compiler](https://github.com/olekspa/rattle-windows-compiler) - Native Windows x64 port of the compiler and AnTT.
 - [rattle-win](https://github.com/mohamedmastouri-hue/rattle-win) - Runs Rattle's Linux binaries on Windows without WSL.
 - [rattle-android-arm64](https://github.com/kez-lab/rattle-android-arm64) - AArch64 backend linked straight into Android through JNI.
+- [rattle-player](https://github.com/babasha/rattle-player) - Interprets single-threaded Linux programs on Windows without WSL, tested against Linux but not verified.
+- [rattle-vspa](https://github.com/jost249/rattle-vspa) - Backend for the NXP VSPA2 vector DSP, with a Lean model, proved kernels and a fast simulator.
 
 ### Browser and WebAssembly
 
@@ -465,6 +470,9 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [gguf-rattle](https://github.com/jiayaoqijia/gguf-rattle) - Reader for GGUF model files that keeps every tensor inside the file, proved against a written format definition.
 - [pulldown-cmark-rattle](https://github.com/jiayaoqijia/pulldown-cmark-rattle) - CommonMark parser and HTML writer after the `pulldown-cmark` crate, proved to balance tags and escape text.
 - [safetensors-rattle](https://github.com/jiayaoqijia/safetensors-rattle) - Reader and writer for safetensors model files, proved to accept exactly the files of a written format definition.
+- [rattle-json (brianegge)](https://github.com/brianegge/rattle-json) - JSON reader and writer proved to round-trip and to accept exactly its grammar, compared with orjson on safety.
+- [borsh-rattle](https://github.com/jiayaoqijia/borsh-rattle) - Binary format of NEAR and Solana programs after the `borsh` crate, proved to have one encoding per value.
+- [base32-rattle](https://github.com/jiayaoqijia/base32-rattle) - Base32 in eleven alphabets after the `base32` crate, proved against a definition; the round trip is only tested.
 - [kdbx](https://github.com/BackendCat/kdbx) - Reads and edits KeePass password files as a library and a command, proved to leave the rest of the file as it was.
 
 ### Text and Unicode
@@ -527,6 +535,8 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [schnorrkel-rattle](https://github.com/jiayaoqijia/schnorrkel-rattle) - Schnorr signatures on Ristretto255 (sr25519) with Merlin transcripts, proved against a written specification.
 - [frost-ristretto255-rattle](https://github.com/jiayaoqijia/frost-ristretto255-rattle) - FROST threshold signatures of RFC 9591, proved to verify when enough honest signers take part.
 - [vsss-rs-rattle](https://github.com/jiayaoqijia/vsss-rs-rattle) - Shamir and Feldman secret sharing, proved to recover the secret from enough shares.
+- [aes-gcm-siv-rattle](https://github.com/jiayaoqijia/aes-gcm-siv-rattle) - AES-GCM-SIV authenticated encryption, proved against RFC 8452; constant time is not proved.
+- [rs_merkle-rattle](https://github.com/jiayaoqijia/rs_merkle-rattle) - Merkle trees, proofs and multiproofs after the `rs_merkle` crate, proved against a definition of its trees.
 
 ### Compression and images
 
@@ -597,6 +607,9 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [RattleSAT](https://github.com/mmsbrggr/rattlesat) - Multithreaded SAT solver whose satisfiable and unsatisfiable answers are proved correct.
 - [tinymind-rattle](https://github.com/danmcleran/tinymind-rattle) - Builds the tinymind-rs embedded neural-network library proved memory safe, with contracts for fixed-point arithmetic.
 - [Boros](https://github.com/RattleSolana/boros) - Machine learning framework with a proved CPU core, Python API and byte-for-byte replay of training runs.
+- [rattle-linear-algebra](https://github.com/alexvresearch/rattle-linear-algebra) - Dense linear systems, least squares and symmetric eigenvalues, with contracts for the exact rounded results.
+- [rattle-rng](https://github.com/ngomes82/rattle-rng) - Deterministic SplitMix random numbers for simulations, with the same output for any number of workers.
+- [pvlib-rattle](https://github.com/VishnuKartha/pvlib-rattle) - Solar position and irradiance functions from pvlib-python, with contracts for the exact floating-point results.
 
 ### Databases
 
@@ -622,6 +635,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [qtbridge-rattle](https://github.com/prnogaj/qtbridge-rattle) - Bridge for Qt Quick apps with logic in Rattle and the interface in QML.
 - [Rattle Native](https://github.com/RattleNative/rattle-native) - Framework that compiles TSX screens to native Linux desktop apps, with a proved tree diff.
 - [ygg-animation-rattle](https://github.com/mozabes/ygg-animation-rattle) - Plays ygg-animation files in the browser with WebGPU, with proved bounds on every file read.
+- [RattleKit](https://github.com/KunPang1/RattleKit) - Native macOS windows, input and 2D drawing on Apple silicon through AppKit and Core Graphics, built without proofs.
 
 ### Command line
 
@@ -641,6 +655,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rat-sdk](https://github.com/fwmu/rat-sdk) - Library and starter for Solana programs, with proved account parsing and example vault rules.
 - [rattle-market](https://github.com/BOBER3r/rattle-market) - Prediction market and betting core with a proved loss limit and proved ownership of every coin.
 - [slashing-protection-rattle](https://github.com/jiayaoqijia/slashing-protection-rattle) - Slashing protection for Ethereum validators (EIP-3076), proved never to approve two conflicting messages.
+- [c-kzg-rattle](https://github.com/jiayaoqijia/c-kzg-rattle) - KZG commitments for Ethereum's blobs and cells, proved never to panic; the commitments themselves are tested.
 
 ### Library collections
 
@@ -682,6 +697,8 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [Trailbrake](https://github.com/palemdev/trailbrake) - Sim racing game with its own engine and physics; opponents, wheels and multiplayer are not proved yet.
 - [Silent Night in Rattle](https://github.com/aldegad/silent-night-in-rattle) - Path-traced Christmas short films with synthesized music, rendered on the CPU without external assets.
 - [3D Chess](https://github.com/makarov-mm/chess3d-rattle) - Chess game against the computer, ray traced on the CPU, with rules and search proved never to panic.
+- [euchre-rattle](https://github.com/leifhauskendev/euchre-rattle) - Pfeffer card game with proved rules and a proved double-dummy solver, playable in a web app.
+- [plot](https://github.com/babang1da/rattle-plot) - Turns short text specs into PNG and SVG charts for AI agents, with warnings about unreadable results.
 
 ### Developer tools
 
@@ -715,6 +732,9 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [RLint](https://github.com/billsbooth/rlint) - JavaScript linter with ESLint's 64 recommended rules, built without contracts and benchmarked against ESLint and Oxlint.
 - [rattcp](https://github.com/owensjustinm/rattcp) - TCP and UDP throughput tester in the style of nuttcp with a live terminal dashboard, built without proofs.
 - [put](https://github.com/martinshane/rattle-atomic-file-write) - Replaces a file atomically, proved to rename only after every byte was written and synced.
+- [evtx](https://github.com/BackendCat/evtx) - Reads Windows event logs on Linux and reports damaged, hidden or missing events.
+- [sigma-hits](https://github.com/BackendCat/sigma-hits) - Runs Sigma detection rules over Windows event logs and lists the rules that could not run.
+- [layertrail](https://github.com/BackendCat/layertrail) - Names files that a later layer of a container image deleted or replaced but that can still be read.
 
 ### Servers and storage
 
@@ -735,6 +755,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [rattle-cat](https://github.com/mikekelly/rattle-cat) - Test ACME certificate authority and client over post-quantum TLS 1.3, with a proved lifecycle model.
 - [Sqrl](https://github.com/scidonia/sqrl) - SQL query engine for Parquet files with joins, aggregates and a plan optimizer.
 - [Madang](https://github.com/openplatform-labs/madang) - Korean-language ERP server for sales, purchasing, stock and accounting, with five ledger functions proved.
+- [rattlic](https://github.com/BackendCat/rattlic) - Makes, checks and restores backups in restic's repository format, and rescues files from damaged repositories.
 
 ### Operating systems, emulators and compilers
 
@@ -755,6 +776,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [AIS](https://github.com/tsigafoos/sccl-ais) - Bootable Linux system whose only program is a shell with a built-in Claude agent, partly proved panic-free.
 - [Glassbox](https://github.com/foggysteam/glassbox) - RISC-V emulator proved against its rulebook that runs Linux and Doom and can rewind to any moment.
 - [Rill](https://github.com/yablokolabs/rill) - Small scripting language with a parser and tree-walking interpreter, built without proofs.
+- [RattleN64](https://github.com/wharlewts/rattlen64) - Headless Nintendo 64 hardware model with proved crates, tested on hardware test ROMs; draws no picture yet.
 
 ### AI and agents
 
@@ -825,6 +847,9 @@ _Projects that use AnTT directly: formal models, proof tools and bridges to othe
 - [rattle-constant-time](https://github.com/jlov7/rattle-constant-time) - Proof that compiled X25519 runs the same instructions and memory addresses for every secret key.
 - [antt-aarch64](https://github.com/zeroae/antt-aarch64) - Model of AArch64 integer, branch and system instructions without axioms, with encoder and decoder proofs.
 - [rattle-dragster](https://github.com/maxproske/rattle-dragster) - Proof that 5.57 is the fastest time the Atari 2600 game Dragster can show.
+- [tetris-forever](https://github.com/monism123/tetris-forever) - Proved checker for a strategy table that never loses Tetris, whatever order each bag comes in. ([Play online](https://monism123.github.io/tetris-forever/))
+- [verified-irc-parser](https://github.com/arif7esat/verified-irc-parser) - Model of an IRC parser and its buffer, proved to read the same messages however TCP cuts them.
+- [antt-probability](https://github.com/PeaBrane/antt-probability) - Exact finite probability, with proofs that connect samplers to Markov chains.
 
 ## Benchmarks
 
