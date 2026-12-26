@@ -408,7 +408,7 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [rattle-compiler-errors](https://github.com/martinshane/rattle-compiler-errors) - Explains 275 compiler refusals and shows a proved fix for nearly all of them.
 - [antt-synth](https://github.com/saadfikri/antt-synth) - Fills open AnTT proof goals by trying tactics and checking each candidate with AnTT.
 - [Charmer](https://github.com/Tracework1/Charmer) - Finds wrong answers a contract still accepts and edits that weaken it, without the compiler.
-- [rattle-types](https://github.com/punnerud/rattle-types) - Checks types with conditions for Python, Go, Java and Kotlin, with optional AnTT checking of the proofs.
+- [Baby](https://github.com/punnerud/baby-rattle-types) - Checks number ranges declared in comments for 29 languages, with optional AnTT checking of the proofs.
 - [Proofread](https://github.com/web3wikis/proofread) - Explains contracts in plain English and flags pull requests that weaken them, without the compiler. ([Site](https://web3wikis.github.io/proofread/))
 - [A64 Crosscheck](https://github.com/ethaenall/a64-crosscheck) - Compares AArch64 machine code on a real processor with the Lean models of two community ARM64 ports.
 
@@ -543,7 +543,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-service](https://github.com/by77er/rattle-service) - Composable service layers for authorization, limits, timeouts and logging, with proofs about whole stacks.
 - [smoltcp-rattle](https://github.com/jiayaoqijia/smoltcp-rattle) - TCP/IP stack for small devices after `smoltcp`, with proved TCP, UDP and ICMP sockets.
 - [etherparse-rattle](https://github.com/jiayaoqijia/etherparse-rattle) - Network packet parser after the `etherparse` crate, with every layer proved to lie inside its packet.
-- [rattle-axum](https://github.com/jtrefry/rattle-axum) - Axum-style HTTP and WebSocket server library where unguarded or unreachable routes do not compile.
+- [rattle-framework-axum](https://github.com/jtrefry/rattle-framework-axum) - Axum-style HTTP and WebSocket server library where unguarded or unreachable routes do not compile.
 - [discv5-rattle](https://github.com/jiayaoqijia/discv5-rattle) - Ethereum node discovery (discv5.1 and node records), proved never to panic.
 - [libp2p-rattle](https://github.com/jiayaoqijia/libp2p-rattle) - Parts of libp2p for Ethereum consensus clients, such as Noise, yamux and gossipsub, proved never to panic.
 - [matchit-rattle](https://github.com/jiayaoqijia/matchit-rattle) - URL router after the `matchit` crate, proved to pick the route its definition picks.
@@ -732,7 +732,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [JomoDB_rattle](https://github.com/ryogrid/JomoDB_rattle) - Embedded transactional key-value database.
 - [rokio-postgres](https://github.com/KiwiPopLLC/rokio-postgres) - Async PostgreSQL client for rokio.
 - [fang (chalfel)](https://github.com/chalfel/fang) - PostgreSQL driver with SCRAM authentication and pipelining.
-- [rattle-postgres](https://github.com/jtrefry/rattle-postgres) - PostgreSQL client over TCP.
+- [rattle-framework-postgres](https://github.com/jtrefry/rattle-framework-postgres) - PostgreSQL client over TCP.
 - [rattle-db](https://github.com/rattle-tools/rattle-db) - SQL query builder and PostgreSQL wire codec.
 - [rattle-journal](https://github.com/papaonlegs/rattle-journal) - Durable append-only journal with CRC-32C framing, torn-tail recovery and atomic snapshots.
 - [rattle-sqlite](https://github.com/papaonlegs/rattle-sqlite) - Read-only SQLite 3 file reader without SQL, proved total and panic-free on damaged files.
