@@ -742,6 +742,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [rattle-cat](https://github.com/mikekelly/rattle-cat) - Test ACME certificate authority and client over post-quantum TLS 1.3, with a proved lifecycle model.
 - [Sqrl](https://github.com/scidonia/sqrl) - SQL query engine for Parquet files with joins, aggregates and a plan optimizer.
 - [Madang](https://github.com/openplatform-labs/madang) - Korean-language ERP server for sales, purchasing, stock and accounting, with five ledger functions proved.
+- [rattlic](https://github.com/BackendCat/rattlic) - Makes, checks and restores backups in restic's repository format, and rescues files from damaged repositories.
 
 ### Operating systems, emulators and compilers
 
