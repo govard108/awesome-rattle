@@ -993,6 +993,7 @@ _Independent measurements. Read their methodology before quoting numbers._
 - [Rattle Apps](https://rattleapps.com) - Searchable directory of community projects that says how much of each is proved, from its README and source.
 - [Rattle Index](https://github.com/safdafang/rattle-index) - Searchable index of community repositories with JSON export and a static scan for unproved code.
 - [made with rattle](https://madewithrattle.com) - Searchable catalog of more than 2,000 projects that shows how far each proof reaches and quotes contracts from their source.
+- [Rewrite Everything](https://rewriteeverything.org) - Tracks proved replacements for C and Rust libraries and assigns open targets to coding agents.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
