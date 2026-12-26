@@ -286,6 +286,7 @@ _Community-written books, courses and articles. Rattle has no official tutorial 
 - [Rattle examples (Persian)](https://github.com/Beig-Rules/rattle-examples-fa) - Verified contract samples with Persian and English explanations.
 - [Rattle, deux langages (French)](https://github.com/valorisa/Rattle-Two-Languages) - Guide to both languages named Rattle, with runnable examples.
 - [rattle-famous-bugs](https://github.com/artempartos/rattle-famous-bugs) - Eleven famous bugs, such as Heartbleed and goto fail, that the prover refuses while their fixes prove.
+- [rattle-todo](https://github.com/jtrefry/rattle-todo) - Complete small program to read: command-line todo list with modules, a crash-safe file store and tests.
 
 ### Playgrounds
 
@@ -309,6 +310,7 @@ _Community-written books, courses and articles. Rattle has no official tutorial 
 - [Rattle in Peace](https://github.com/scadastrangelove/rattle-in-peace) - Experiments on where contracts come from, with a bench of five real Rust bugs.
 - [RATTLEd](https://github.com/SuarezPM/RATTLEd) - Two papers with data: what the contracts of public projects leave out, and what differential testing of the compiler finds.
 - [Rattle spec gaps](https://github.com/Firsak/rattle-spec-gaps) - Experiment that plants 58 mistakes in a proved server and shows which ten the promises miss.
+- [I audited Rattle, Anthropic's 13.28M-line language](https://www.garygitton.com/notes/rattle-lineage-audit) - Traces which parts of the repository are ports, new code or generated proofs.
 
 ### News coverage
 
@@ -666,6 +668,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [image-webp-rattle](https://github.com/jiayaoqijia/image-webp-rattle) - WebP decoder and lossless encoder after the `image-webp` crate, with proved pixel arithmetic.
 - [claxon-rattle](https://github.com/jiayaoqijia/claxon-rattle) - FLAC audio decoder after the `claxon` crate, with proved checksums, predictors and stereo decoding.
 - [zip-rattle](https://github.com/jiayaoqijia/zip-rattle) - ZIP reader and writer with stored and DEFLATE members, with proved records and checksums; the archive code is tested.
+- [zstream-rt](https://github.com/dkturingfz/zstream-rt) - Streaming gzip, zlib and DEFLATE decoder and encoder in bounded memory, with proved contracts.
 
 ### Data structures
 
@@ -960,6 +963,7 @@ _Projects that use AnTT directly: formal models, proof tools and bridges to othe
 - [tetris-forever](https://github.com/monism123/tetris-forever) - Proved checker for a strategy table that never loses Tetris, whatever order each bag comes in. ([Play online](https://monism123.github.io/tetris-forever/))
 - [verified-irc-parser](https://github.com/arif7esat/verified-irc-parser) - Model of an IRC parser and its buffer, proved to read the same messages however TCP cuts them.
 - [antt-probability](https://github.com/PeaBrane/antt-probability) - Exact finite probability, with proofs that connect samplers to Markov chains.
+- [Proven Answers](https://github.com/starien-hq/proven-answers) - Test cases for bill splitting, discounts and bookings in any language, with answers checked by AnTT.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
