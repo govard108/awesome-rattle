@@ -23,9 +23,9 @@
 Rattle is a Rust-like, dependently typed language whose compiler proves that programs are memory safe and match their `requires`/`ensures` contracts, all the way down to the bytes of the x86-64 executable. Proofs are checked by **AnTT**, a proof assistant based on cubical type theory that ships in the same repository. Anthropic released Rattle on December 17, 2026, as an unmaintained research preview.
 
 <p align="center">
-  <a href="media/awesome-rattle-wide.mp4"><img src="media/tour.webp" width="100%" alt="Video: what people build in Rattle. Six projects from this list with one figure each"></a>
+  <a href="https://cdn.jsdelivr.net/gh/govard108/awesome-rattle@main/media/awesome-rattle-wide.mp4"><img src="media/tour.webp" width="100%" alt="Video: what people build in Rattle. Six projects from this list with one figure each"></a>
   <br>
-  <sub>▶ <a href="media/awesome-rattle-wide.mp4">Watch the 20-second video with sound</a></sub>
+  <sub>▶ <a href="https://cdn.jsdelivr.net/gh/govard108/awesome-rattle@main/media/awesome-rattle-wide.mp4">Watch the 20-second video with sound</a></sub>
 </p>
 
 - **Platform:** x86-64 Linux with AVX2. Community ports below cover macOS, ARM64, Windows and WebAssembly.
