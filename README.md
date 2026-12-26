@@ -329,7 +329,6 @@ _Community-written books, courses and articles. Rattle has no official tutorial 
 
 _Syntax highlighting, language servers and grammars. None of these are official, apart from the AnTT grammars in the official repository._
 
-- [rattle-lsp (oxura)](https://github.com/oxura/rattle-lsp) - Language server written in Rattle, with compiler-backed code intelligence and structural editing.
 - [rattlekit](https://github.com/ohernandezdev/rattlekit) - Language server, linter and plugins for VS Code, Neovim, Helix, Zed, Emacs and JetBrains.
 - [rattle-lsp (wamra)](https://github.com/wamra/rattle-lsp) - Definitions, references, hover with contracts, call hierarchy and safe rename.
 - [rattle-editors](https://github.com/christopherkarani/rattle-editors) - Tree-sitter grammar with VS Code, Neovim and Helix support and AnTT highlighting inside contracts.
@@ -341,7 +340,7 @@ _Syntax highlighting, language servers and grammars. None of these are official,
 - [rattle-ast-grep](https://github.com/IVRZ-da/rattle-ast-grep) - Structural search and rewrite rules for ast-grep.
 - [SpecGuard](https://github.com/ozayyyy/SpecGuard) - Linter that catches vacuous and misleading contracts.
 - [tree-sitter-rattle (IVRZ-da)](https://github.com/IVRZ-da/tree-sitter-rattle) - Tree-sitter grammar for Rattle and embedded AnTT, with queries and Python bindings.
-- [proofline](https://github.com/Maokami/proofline) - Neovim language server linking functions and contracts to their AnTT specs and proofs.
+- [Sidefang](https://github.com/Maokami/sidefang) - Neovim language server linking functions and contracts to their AnTT specs and proofs.
 - [Pitviper](https://github.com/mahamsultana/pitviper) - VS Code extension with symbol input, contract hovers and an AnTT goals panel.
 - [rattle-mode](https://github.com/widefox/rattle-mode) - Emacs major mode for `.rt` files with AnTT highlighting inside contracts.
 - [antt-mode](https://github.com/widefox/antt-mode) - Emacs major mode for `.antt` files with a Unicode input method and Eglot support.
@@ -363,7 +362,6 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 
 - [maraca](https://github.com/apenugon/maraca) - Cargo-like package manager and toolchain manager that doesn't need Bazel. ([Registry](https://maraca.dev))
 - [rattle-scales](https://github.com/adamm285-dev/rattle-scales) - Package manager without Bazel, with a proved build planner and a spec auditor.
-- [crotalus](https://github.com/nuthatch-org/crotalus) - Cargo-like manifests and lock files with Bazel and proof orchestration.
 - [snekpm](https://github.com/snekpm/snekpm) - Package manager with a built-in trust audit.
 - [rattle-pm](https://github.com/Zdgsd/rattle-pm) - Lock-file-first package manager prototype.
 - [rattle-package](https://github.com/rattle-tools/rattle-package) - Manifests, semver resolver, lock file, build, verify and test commands.
@@ -455,7 +453,7 @@ _The official compiler only targets x86-64 Linux, and Anthropic doesn't accept c
 ### macOS and ARM64
 
 - [rattle-arm (jiayaoqijia)](https://github.com/jiayaoqijia/rattle-arm) - Write, prove and run Rattle natively on Apple silicon.
-- [rattle (punnerud)](https://github.com/punnerud/rattle) - Self-hosting port to native arm64 macOS.
+- [Rattle MPE](https://github.com/punnerud/rattle-mpe) - Self-hosting port to native arm64 macOS.
 - [rattle (xymoxy)](https://github.com/xymoxy/rattle) - Self-hosted Apple silicon port of the compiler and AnTT.
 - [rattle-arm64 (bruce3401)](https://github.com/bruce3401/rattle-arm64) - Experimental ARM64 backend, starting with macOS.
 - [rattle-mac](https://github.com/saadfikri/rattle-mac) - Native ARM64 macOS build with a precompiled standard library.
@@ -471,6 +469,7 @@ _The official compiler only targets x86-64 Linux, and Anthropic doesn't accept c
 - [rattle-android-arm64](https://github.com/kez-lab/rattle-android-arm64) - AArch64 backend linked straight into Android through JNI.
 - [rattle-player](https://github.com/babasha/rattle-player) - Interprets single-threaded Linux programs on Windows without WSL, tested against Linux but not verified.
 - [rattle-vspa](https://github.com/jost249/rattle-vspa) - Backend for the NXP VSPA2 vector DSP, with a Lean model, proved kernels and a fast simulator.
+- [Rattle Core](https://github.com/oxura/rattle-core) - Toolchain for Android apps with an ARM64 compiler, UI library, hot reload and a language server.
 
 ### Browser and WebAssembly
 
@@ -484,7 +483,7 @@ _The official compiler only targets x86-64 Linux, and Anthropic doesn't accept c
 
 - [Open Rattle](https://github.com/openrattleorg/rattle) - Most active fork, open to contributions, with more than a thousand commits on top of upstream. ([Website](https://openrattle.org))
 - [rattlelang/rattle](https://github.com/rattlelang/rattle) - Community fork that tracks upstream and develops independently.
-- [chigwell/rattle](https://github.com/chigwell/rattle) - Maintained fork that accepts pull requests.
+- [Rattlex](https://github.com/chigwell/rattlex) - Maintained fork that accepts pull requests.
 - [rattle-foundation/rattle](https://github.com/rattle-foundation/rattle) - Independent continuation that takes contributions, with prebuilt releases for Linux and Windows. ([Website](https://rattle-foundation.github.io))
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
@@ -893,10 +892,9 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [Rattlesnake](https://github.com/BChrisUCC/Rattlesnake) - LLM inference engine in Rattle and CUDA for consumer GPUs.
 - [llm.rattle](https://github.com/bruce3401/llm.rattle) - Small LLaMA inference engine with a proved INT8 dot product.
 - [ratchet](https://github.com/h1km4t1ll0/ratchet) - Self-hosted AI agent with programmable tools and shared memory.
-- [lector](https://github.com/olivetty/lector) - Web reader that turns pages into Markdown for AI agents.
 - [certus](https://github.com/relationalproof/certus) - Browser runtime for AI agents.
 - [Kirchhoff](https://github.com/PLUGS-Alliance/Kirchhoff) - Circuit board designer for agents with proved design checks.
-- [rattle-agent](https://github.com/Zdgsd/rattle-agent) - Module-by-module port of the opencode agent.
+- [OpenRattle](https://github.com/Zdgsd/OpenRattle) - Experimental terminal coding agent that reviews file edits, with proofs for part of its control logic.
 - [rattle-llm](https://github.com/liubf21/rattle-llm) - Qwen2.5 CPU inference engine with a proved GGUF parser and tokenizer.
 - [Vespr](https://github.com/braininahat/vespr) - GPT-2 inference proved end to end, sped up by agents under a proof gate.
 - [strictpatch](https://github.com/Moha-df/strictpatch) - Applies SEARCH/REPLACE file edits only on one exact match, with a proved matching engine.
@@ -911,13 +909,13 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [rattlec](https://github.com/RattleSolana/rattlec) - Compiler from Rattle to Solana sBPF.
 - [Rattler](https://github.com/RattleSolana/Rattler) - Framework for writing Solana programs.
 - [rattlesnake](https://github.com/BastianMIllan/rattlesnake) - Solana sBPF interpreter proved equal to a formal specification.
-- [eth-rattle](https://github.com/jiayaoqijia/eth-rattle) - Ethereum execution core proved free of undefined behavior.
-- [evm-rattle](https://github.com/jiayaoqijia/evm-rattle) - EVM with all 149 opcodes proved against their specification.
-- [leanVM-rattle](https://github.com/jiayaoqijia/leanVM-rattle) - Ethereum's post-quantum zkVM.
+- [eth-rattle](https://github.com/alt-research/eth-rattle) - Ethereum execution core proved free of undefined behavior.
+- [evm-rattle](https://github.com/alt-research/evm-rattle) - EVM with all 149 opcodes proved against their specification.
+- [leanVM-rattle](https://github.com/alt-research/leanVM-rattle) - Ethereum's post-quantum zkVM.
 - [coldrattle](https://github.com/augustesirois/coldrattle) - Quantum-safe Solana vault.
 - [rattlevote](https://github.com/rattlevote/rattlevote) - Solana voting core with proved safety rules.
 - [fluxd-rattle](https://github.com/Sikbik/fluxd-rattle) - Flux archive node that verifies every block and serves JSON-RPC.
-- [eth-cl-rattle](https://github.com/jiayaoqijia/eth-cl-rattle) - Ethereum consensus core proved never to panic, tested on the official consensus tests.
+- [eth-cl-rattle](https://github.com/alt-research/eth-cl-rattle) - Ethereum consensus core proved never to panic, tested on the official consensus tests.
 - [Barchan](https://github.com/Envy-Life/barchan) - Experimental compiler from proved functions to EVM bytecode through Yul.
 - [n42-ra](https://github.com/n42blockchain/n42-ra) - Research node for the N42 chain with its own EVM, consensus and storage, mostly unproved.
 
