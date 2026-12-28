@@ -535,7 +535,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattly](https://github.com/boracomet/rattly) - Gin-style web framework with routing, middleware, sessions, JWT and RBAC on the standard library alone.
 - [keratine](https://github.com/benelog/keratine) - Web framework with HTTP/2, TLS 1.3, templates, an HTTP client, OpenTelemetry tracing, and SQLite, MySQL, PostgreSQL and libSQL drivers.
 - [rattle-api](https://github.com/umairhaider/rattle-api) - HTTP API framework with extractors, OpenAPI docs, TLS, HTTP/2 and WebSockets.
-- [cascabel](https://github.com/jsl/cascabel) - Web framework where contracts are the reviewed product and implementations are generated.
+- [cascabel](https://github.com/jsl/cascabel) - Experimental web framework with typed routes, forms, SQL and WebSockets, built around contracts written for people to review.
 - [rwf](https://github.com/vcombey/rwf) - Typed HTML, OpenAPI routes and PostgreSQL.
 - [hum](https://github.com/Hardt-LLC/hum) - One router for HTML and JSON APIs, with OpenAPI schemas derived from types.
 - [akashi](https://github.com/relationalproof/akashi) - HTTP framework with a verified radix router.
