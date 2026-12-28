@@ -379,7 +379,7 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [rattlebell](https://github.com/rattlebell/rattlebell) - Security-focused package manager and registry with the `bell` CLI. ([Registry](https://rattlebell.com))
 - [Rattlery](https://rattlery.dev) - Package hub with a public log of signed uploads, proof re-checks of each version and the rtly client.
 - [rattle-registry](https://github.com/papaonlegs/rattle-registry) - Unofficial Bazel module registry that resolves libraries by version and checks hashes and sources. ([Registry](https://rattle.onle.gs))
-- [rack](https://github.com/rattlerack/rack) - Package manager and build tool with a prebuilt toolchain for Linux and Macs (Apple silicon, macOS 27 or later), sandboxed builds and a signed registry that rechecks proofs. ([Registry](https://rattlerack.com))
+- [rack](https://github.com/rattlerack/rack) - Package manager with a prebuilt toolchain for Linux and Apple silicon, sandboxed builds and a signed registry that rechecks proofs. ([Registry](https://rattlerack.com))
 
 ### Verification and auditing
 
