@@ -399,6 +399,7 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [rattle-proof-viewer](https://github.com/E174-nakamura/rattle-proof-viewer) - Web viewer that colors each function by verification status.
 - [rattle-debug](https://github.com/MacHatter1/rattle-debug) - Local proof debugger that shows failed goals beside the source.
 - [rattle-mutate](https://github.com/MacHatter1/rattle-mutate) - Mutation testing: shows which edits slip past the verifier.
+- [contract-mutate-rt](https://github.com/Zdgsd/rattle-pm/tree/main/contract-mutate-rt) - Contract mutation harness: weakens each contract clause and asks the prover which mutants it rejects, so survivors name clauses that never pinned behaviour down.
 - [rattle-diff](https://github.com/MacHatter1/rattle-diff) - Reviews contract changes in a pull request.
 - [rattle-lens](https://github.com/MacHatter1/rattle-lens) - Map of functions, contracts, assumptions and proof dependencies.
 - [rattle-couplet](https://github.com/notrabbits/rattle-couplet) - Checks whether a contract pins down one result, with an AnTT proof or two verified results.
