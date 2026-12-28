@@ -293,6 +293,7 @@ _Community-written books, courses and articles. Rattle has no official tutorial 
 - [rattle-famous-bugs](https://github.com/artempartos/rattle-famous-bugs) - Eleven famous bugs, such as Heartbleed and goto fail, that the prover refuses while their fixes prove.
 - [rattle-todo](https://github.com/jtrefry/rattle-todo) - Complete small program to read: command-line todo list with modules, a crash-safe file store and tests.
 - [Rattle guide (Japanese)](https://github.com/t-keisuke-0/study_rattle) - Eight-step beginner course with diagrams, quizzes and fill-in exercises that run in the browser. ([Site](https://t-keisuke-0.github.io/study_rattle/))
+- [Rattle with Your AI](https://github.com/Phil-Lambda/rattle-with-your-ai) - Companion code of a book: three apps built in stages, exercises, and 55 packages the compiler refuses on purpose.
 
 ### Playgrounds
 
@@ -644,6 +645,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [forktongue](https://github.com/jowharshamshiri/forktongue) - International domain names (UTS #46) and Punycode, proved total and panic-free.
 - [globset-rattle](https://github.com/jiayaoqijia/globset-rattle) - Path globs after the `globset` crate, with a proved matcher; the glob parser is only tested.
 - [rattle-glob-matcher](https://github.com/martinshane/rattle-glob-matcher) - Glob matching over bytes, with a proof that escaped text matches only itself.
+- [rattle-words](https://github.com/papaonlegs/rattle-words) - Splits text and code identifiers into search terms with light English stemming, proved total and panic-free.
 
 ### Cryptography
 
@@ -743,6 +745,8 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rstar-rattle](https://github.com/jiayaoqijia/rstar-rattle) - R*-tree of points after the `rstar` crate, proved to return the nearest point and all points in a box.
 - [rattle-threads](https://github.com/alexvresearch/rattle-threads) - Reusable worker threads for loops, scoped jobs and reductions, with results proved to keep their order.
 - [rattle-intervals](https://github.com/telotonet/rattle-intervals) - Sets of `u64` intervals, proved to stay sorted, merged and exact.
+- [radix_trie-rattle](https://github.com/jiayaoqijia/radix_trie-rattle) - Radix trie after the `radix_trie` crate, with proved insertion, removal and longest-prefix lookup.
+- [itertools-rattle](https://github.com/jiayaoqijia/itertools-rattle) - Iterator adaptors after the `itertools` crate, with 23 methods proved against definitions on lists.
 
 ### Math and machine learning
 
@@ -775,6 +779,8 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [crypto-bigint-rattle](https://github.com/jiayaoqijia/crypto-bigint-rattle) - Fixed-size integers and Montgomery arithmetic after the `crypto-bigint` crate, proved exact; constant time is not proved.
 - [rattle-random](https://github.com/martinshane/rattle-random) - Unbiased integer ranges and resumable shuffles from random words you supply, with proved equal counts.
 - [RattleLearn](https://github.com/niloyir06/RattleLearn) - Machine learning in the style of scikit-learn, with contracts for the exact result of each library function.
+- [tdigest-rattle](https://github.com/jiayaoqijia/tdigest-rattle) - Streaming percentiles in bounded memory after the `tdigest` crate, with proved counts and extremes; estimates are only tested.
+- [rand_chacha-rattle](https://github.com/jiayaoqijia/rand_chacha-rattle) - ChaCha8, ChaCha12 and ChaCha20 random number generators after the `rand_chacha` crate, with every output proved.
 
 ### Databases
 
