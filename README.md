@@ -299,6 +299,7 @@ _Community-written books, courses and articles. Rattle has no official tutorial 
 - [Rattle with Your AI](https://github.com/Phil-Lambda/rattle-with-your-ai) - Companion code of a book: three apps built in stages, exercises, and 55 packages the compiler refuses on purpose.
 - [Rattle Algorithms](https://github.com/BBOSdotAI/rattle-algorithms) - Searching, sorting and other classic algorithms with proofs, plus broken variants the prover rejects. ([Site](https://bbosdotai.github.io/rattle-algorithms/))
 - [Rattle tutorial (Korean)](https://github.com/ady95/rattle-tutorial) - Example code of an online book on Rattle with AI agents, including contracts that pass wrong code. ([Book](https://wikidocs.net/book/22694))
+- [Try Rattle](https://tryrattle.dev/) - Install guide for Linux, Windows and Mac, annotated examples, and a comparison of the original with its two main forks.
 
 ### Playgrounds
 
