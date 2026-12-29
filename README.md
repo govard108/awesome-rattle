@@ -1084,6 +1084,7 @@ _Projects that use AnTT directly: formal models, proof tools and bridges to othe
 - [rattle-ptx](https://github.com/AjayCSE29/rattle-ptx) - Model of NVIDIA PTX kernels with proofs of memory bounds, barriers and the lowering of one kernel.
 - [Roadrunner](https://github.com/pestamichael-max/roadrunner) - Partial C++ checker of exported AnTT proofs that recomputes digests and lists what it could not judge.
 - [AnTT Numerics](https://github.com/PeaBrane/antt-numerics) - Lemmas on error bounds, rounding and thresholds for decisions made with approximate values.
+- [cpf-gemeo](https://github.com/Takeshi-mi/cpf-gemeo) - Proof that almost 1 in 6 valid Brazilian taxpayer numbers is one digit from another, with a finder program.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
