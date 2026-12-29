@@ -821,7 +821,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [RattleLearn](https://github.com/niloyir06/RattleLearn) - Machine learning in the style of scikit-learn, with contracts for the exact result of each library function.
 - [tdigest-rattle](https://github.com/jiayaoqijia/tdigest-rattle) - Streaming percentiles in bounded memory after the `tdigest` crate, with proved counts and extremes; estimates are only tested.
 - [rand_chacha-rattle](https://github.com/jiayaoqijia/rand_chacha-rattle) - ChaCha8, ChaCha12 and ChaCha20 random number generators after the `rand_chacha` crate, with every output proved.
-- [badger-math](https://github.com/rctejon/badger-math) - Fixed-point numbers, vectors, matrices, trigonometry and seeded random numbers for games, with proved contracts.
+- [badger-math](https://github.com/ouutsu/badger-math) - Fixed-point numbers, vectors, matrices, trigonometry and seeded random numbers for games, with proved contracts.
 - [fastrand-rattle](https://github.com/jiayaoqijia/fastrand-rattle) - Fast non-cryptographic random numbers after the `fastrand` crate, with proved integer ranges, shuffles and choices.
 - [modexp-rattle](https://github.com/jiayaoqijia/modexp-rattle) - Modular exponentiation for numbers of any size, proved correct; not constant time.
 
@@ -853,7 +853,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [Rattle Native](https://github.com/RattleNative/rattle-native) - Framework that compiles TSX screens to native Linux desktop apps, with a proved tree diff.
 - [ygg-animation-rattle](https://github.com/mozabes/ygg-animation-rattle) - Plays ygg-animation files in the browser with WebGPU, with proved bounds on every file read.
 - [RattleKit](https://github.com/KunPang1/RattleKit) - Native macOS windows, input and 2D drawing on Apple silicon through AppKit and Core Graphics, built without proofs.
-- [badger-softrender](https://github.com/rctejon/badger-softrender) - Software triangle rasterizer with a depth buffer, proved to stay inside the image.
+- [badger-softrender](https://github.com/ouutsu/badger-softrender) - Software triangle rasterizer with a depth buffer, proved to stay inside the image.
 
 ### Command line
 
