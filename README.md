@@ -977,6 +977,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [Rattlepack](https://github.com/ananjaemin/rattlepack) - React Native bundler and hot-reload server for Apple silicon, with proved module graph rules.
 - [safe-archive](https://github.com/Fusilladin/rattle-safe-archive) - Moves files into a dated archive folder, proved never to ask Linux to delete or replace one.
 - [rattle-blockdiag](https://github.com/JehadurRE/rattle-blockdiag) - Renders blockdiag diagrams to SVG with light and dark themes, without Python or Graphviz.
+- [ManyTop](https://github.com/intergrado/manytop) - Terminal monitor of CPU, memory and processes on up to 64 hosts over SSH, partly proved.
 
 ### Servers and storage
 
