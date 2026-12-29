@@ -433,6 +433,7 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [Rattle Replay](https://github.com/NabilcodHu7360/rattle-replay) - Records AnTT checks and holds the result when claims, definitions or axioms changed since the last review.
 - [RattleGate](https://github.com/seb4ez/rattlegate) - Scans repositories for misleading contracts, unchecked build flags and weakened specifications, with SARIF output and MCP.
 - [clad](https://github.com/louisglen1/clad) - Mutates specifications to find weak contracts, locks them by hash and audits the trusted base; includes MCP.
+- [PyAnTT](https://github.com/joaduo/pyantt) - Checks contracts on a subset of Python, including loops, recursion and floats, with AnTT.
 
 ### Migration and interop
 
@@ -677,6 +678,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [utf8proc.rt](https://github.com/eschnett/utf8proc.rt) - Unicode normalization, case folding and grapheme breaks ported from utf8proc, proved against the Unicode Standard.
 - [idna-rattle](https://github.com/jiayaoqijia/idna-rattle) - Punycode after the `idna` crate, proved against RFC 3492; whole domain names are not covered.
 - [textwrap-rattle](https://github.com/jiayaoqijia/textwrap-rattle) - Wraps text to a width after the `textwrap` crate, proved to lose only spaces and line endings.
+- [smallstr-rattle](https://github.com/jiayaoqijia/smallstr-rattle) - Strings that keep short text in place, after the `smallstr` crate, proved to stay valid UTF-8.
 
 ### Cryptography
 
@@ -727,6 +729,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [scrypt-rattle](https://github.com/jiayaoqijia/scrypt-rattle) - Key derivation with scrypt and PBKDF2, proved against RFC 7914 and RFC 8018; not constant time.
 - [tinseal](https://github.com/jowharshamshiri/tinseal) - Subresource Integrity strings, proved never to accept data when no hash is given; digests are only tested.
 - [ripemd-rattle](https://github.com/jiayaoqijia/ripemd-rattle) - RIPEMD-160 after the `ripemd` crate, proved equal to its authors' definition.
+- [sm3-rattle](https://github.com/jiayaoqijia/sm3-rattle) - SM3 hash function after the `sm3` crate, proved against GB/T 32905-2016.
 
 ### Compression and images
 
@@ -863,6 +866,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-process](https://github.com/papaonlegs/rattle-process) - Starts child processes through `posix_spawn`, with pipes, process groups, signals and deadlines.
 - [raisedot](https://github.com/BackendCat/raisedot) - Draws shapes, text, pictures and animations in the terminal with Braille dots, proved against a written specification.
 - [argsmith](https://github.com/freakynit/argsmith) - Argument parser with subcommands, typed values and generated help, without functional contracts.
+- [rattle-cli](https://github.com/MacHatter1/rattle-cli) - Schema-based argument parser with short flags, clusters and option values; only its token rules are proved.
 
 ### Finance and blockchain
 
@@ -876,6 +880,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [slashing-protection-rattle](https://github.com/jiayaoqijia/slashing-protection-rattle) - Slashing protection for Ethereum validators (EIP-3076), proved never to approve two conflicting messages.
 - [c-kzg-rattle](https://github.com/jiayaoqijia/c-kzg-rattle) - KZG commitments for Ethereum's blobs and cells, proved never to panic; the commitments themselves are tested.
 - [rattle-montants-prouves](https://github.com/z-korp/rattle-montants-prouves) - Instalments, prorata shares, transfers and overflow checks on integer cents, with faulty versions the prover refuses.
+- [verified-merit-clear](https://github.com/Blizzeq/verified-merit-clear) - Clears single-price energy auctions on integers, with proved fills, balance and price bounds.
 
 ### Library collections
 
@@ -1101,6 +1106,7 @@ _Projects that use AnTT directly: formal models, proof tools and bridges to othe
 - [cpf-gemeo](https://github.com/Takeshi-mi/cpf-gemeo) - Proof that almost 1 in 6 valid Brazilian taxpayer numbers is one digit from another, with a finder program.
 - [AnTT Traversal](https://github.com/PeaBrane/antt-traversal) - Lemmas for worklists and graph search, such as proofs that an exhausted search saw every reachable vertex.
 - [AnTT Algorithms](https://github.com/PeaBrane/antt-algorithms) - Lemmas for threshold search, sliding windows and dynamic programming that keep evidence for each optimum.
+- [Always on time](https://github.com/egehazar/always-on-time) - Finds and proves worst-case clock cycles of C functions on the Raspberry Pi Pico 2's RISC-V processor.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
@@ -1119,6 +1125,8 @@ _Independent measurements. Read their methodology before quoting numbers._
 - [rattle-zlib-energy](https://github.com/chakib-belgaid/rattle-zlib-energy) - CPU energy of the verified zlib and its proof checks against Rust and Python, with raw data.
 - [lang-bench](https://github.com/zifter/lang-bench) - Six algorithms in Rattle, C++, Rust, Go and Python, timed on cloud x86 and also written by an agent.
 - [blood-bench](https://github.com/raniellimontagna/blood-bench) - One HTTP and SQLite API in Blood, Rattle, Rust, Go and Node, with load and crash tests.
+- [agentic-lang-redis-bench](https://github.com/wonderbyte/agentic-lang-redis-bench) - Small key-value server in Blood, Rattle and Rust, measured against Redis and Valkey, without proofs.
+- [emery-cars](https://github.com/crmne/emery-cars) - Thirty voxel cars by AI agents in Emery, Rust, Rattle, Blood and Ruby, compared by tokens and speed.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
