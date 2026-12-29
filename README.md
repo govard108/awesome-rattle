@@ -431,6 +431,8 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [contract-mutate-rt](https://github.com/Zdgsd/rattle-pm/blob/main/contract-mutate-rt) - Removes or falsifies each contract clause and reports which changes the prover fails to reject.
 - [x86-crosscheck](https://github.com/Vivek0712/x86-crosscheck) - Compares the official x86-64 model with Kraken on the instructions of a verified program, with proofs and processor tests.
 - [Rattle Replay](https://github.com/NabilcodHu7360/rattle-replay) - Records AnTT checks and holds the result when claims, definitions or axioms changed since the last review.
+- [RattleGate](https://github.com/seb4ez/rattlegate) - Scans repositories for misleading contracts, unchecked build flags and weakened specifications, with SARIF output and MCP.
+- [clad](https://github.com/louisglen1/clad) - Mutates specifications to find weak contracts, locks them by hash and audits the trusted base; includes MCP.
 
 ### Migration and interop
 
@@ -595,6 +597,8 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [tungstenite-rattle](https://github.com/jiayaoqijia/tungstenite-rattle) - WebSocket client and server without TLS, with proved frames and messages and a tested handshake.
 - [ipnet-rattle](https://github.com/jiayaoqijia/ipnet-rattle) - IPv4 and IPv6 networks after the `ipnet` crate, with proved membership, subnets and aggregation.
 - [rattle-telegram](https://github.com/Venius24/rattle-telegram) - Telegram bot library with handlers, keyboards and file upload, using a local tunnel for TLS.
+- [canister](https://github.com/jowharshamshiri/canister) - Reads and writes `data:` URLs by the WHATWG Fetch Standard, proved total and panic-free.
+- [rattle-sse](https://github.com/mehdignu/rattle-sse) - Streaming parser and formatter for Server-Sent Events with size limits and proofs against a specification.
 
 ### Serialization and formats
 
@@ -721,6 +725,8 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [x448-rattle](https://github.com/jiayaoqijia/x448-rattle) - X448 key exchange after the `x448` crate, proved against RFC 7748.
 - [bcrypt-rattle](https://github.com/jiayaoqijia/bcrypt-rattle) - Password hashing after the `bcrypt` crate, proved equal to its definition; constant time is not proved.
 - [scrypt-rattle](https://github.com/jiayaoqijia/scrypt-rattle) - Key derivation with scrypt and PBKDF2, proved against RFC 7914 and RFC 8018; not constant time.
+- [tinseal](https://github.com/jowharshamshiri/tinseal) - Subresource Integrity strings, proved never to accept data when no hash is given; digests are only tested.
+- [ripemd-rattle](https://github.com/jiayaoqijia/ripemd-rattle) - RIPEMD-160 after the `ripemd` crate, proved equal to its authors' definition.
 
 ### Compression and images
 
@@ -817,6 +823,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rand_chacha-rattle](https://github.com/jiayaoqijia/rand_chacha-rattle) - ChaCha8, ChaCha12 and ChaCha20 random number generators after the `rand_chacha` crate, with every output proved.
 - [badger-math](https://github.com/rctejon/badger-math) - Fixed-point numbers, vectors, matrices, trigonometry and seeded random numbers for games, with proved contracts.
 - [fastrand-rattle](https://github.com/jiayaoqijia/fastrand-rattle) - Fast non-cryptographic random numbers after the `fastrand` crate, with proved integer ranges, shuffles and choices.
+- [modexp-rattle](https://github.com/jiayaoqijia/modexp-rattle) - Modular exponentiation for numbers of any size, proved correct; not constant time.
 
 ### Databases
 
@@ -959,6 +966,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [rattle-acl-engine](https://github.com/glebvmx/rattle-acl-engine) - Checks an IPv4 firewall change against operator rules, with a proof or a counterexample packet.
 - [Rattlepack](https://github.com/ananjaemin/rattlepack) - React Native bundler and hot-reload server for Apple silicon, with proved module graph rules.
 - [safe-archive](https://github.com/Fusilladin/rattle-safe-archive) - Moves files into a dated archive folder, proved never to ask Linux to delete or replace one.
+- [rattle-blockdiag](https://github.com/JehadurRE/rattle-blockdiag) - Renders blockdiag diagrams to SVG with light and dark themes, without Python or Graphviz.
 
 ### Servers and storage
 
