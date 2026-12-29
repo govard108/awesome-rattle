@@ -679,6 +679,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [idna-rattle](https://github.com/jiayaoqijia/idna-rattle) - Punycode after the `idna` crate, proved against RFC 3492; whole domain names are not covered.
 - [textwrap-rattle](https://github.com/jiayaoqijia/textwrap-rattle) - Wraps text to a width after the `textwrap` crate, proved to lose only spaces and line endings.
 - [smallstr-rattle](https://github.com/jiayaoqijia/smallstr-rattle) - Strings that keep short text in place, after the `smallstr` crate, proved to stay valid UTF-8.
+- [pathdiff-rattle](https://github.com/jiayaoqijia/pathdiff-rattle) - Relative path from one Linux path to another after the `pathdiff` crate, proved for every pair.
 
 ### Cryptography
 
@@ -730,6 +731,8 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [tinseal](https://github.com/jowharshamshiri/tinseal) - Subresource Integrity strings, proved never to accept data when no hash is given; digests are only tested.
 - [ripemd-rattle](https://github.com/jiayaoqijia/ripemd-rattle) - RIPEMD-160 after the `ripemd` crate, proved equal to its authors' definition.
 - [sm3-rattle](https://github.com/jiayaoqijia/sm3-rattle) - SM3 hash function after the `sm3` crate, proved against GB/T 32905-2016.
+- [siphasher-rattle](https://github.com/jiayaoqijia/siphasher-rattle) - SipHash-1-3 and SipHash-2-4 keyed hashes after the `siphasher` crate, proved against the paper.
+- [sm4-rattle](https://github.com/jiayaoqijia/sm4-rattle) - SM4 block cipher after the `sm4` crate, proved against GB/T 32907-2016; not constant time.
 
 ### Compression and images
 
@@ -790,6 +793,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [itertools-rattle](https://github.com/jiayaoqijia/itertools-rattle) - Iterator adaptors after the `itertools` crate, with 23 methods proved against definitions on lists.
 - [reed-solomon-erasure-rattle](https://github.com/jiayaoqijia/reed-solomon-erasure-rattle) - Reed-Solomon storage shards after the `reed-solomon-erasure` crate, proved to recover from known losses.
 - [rattle-graph](https://github.com/0xR3da/rattle-graph) - Compressed sparse row graphs with proved validation, row queries and breadth-first search.
+- [rattle-ringbuf](https://github.com/telotonet/rattle-ringbuf) - Fixed-capacity ring buffer that refuses or overwrites when full, proved against a list model.
 
 ### Math and machine learning
 
@@ -993,6 +997,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [Sqrl](https://github.com/scidonia/sqrl) - SQL query engine for Parquet files with joins, aggregates and a plan optimizer.
 - [Madang](https://github.com/openplatform-labs/madang) - Korean-language ERP server for sales, purchasing, stock and accounting, with five ledger functions proved.
 - [rattlic](https://github.com/BackendCat/rattlic) - Makes, checks and restores backups in restic's repository format, and rescues files from damaged repositories.
+- [dines](https://github.com/MathieuBordere/dines) - Recursive DNS resolver with DNSSEC validation, proved never to panic or mark unsigned answers as secure.
 
 ### Operating systems, emulators and compilers
 
@@ -1034,6 +1039,8 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [ds41-fast-rattle](https://github.com/christopherowen/ds41-fast-rattle) - Port of an engine that runs DeepSeek-V4.1-Flash on four DGX Sparks, with proved scheduling and memory paging.
 - [Moult](https://github.com/papaonlegs/moult) - Context store for AI agents, with proved rules for which notes may be changed or forgotten.
 - [Rattleboard](https://github.com/doflip/rattleboard) - Local task board for people and coding agents, with a GTK app, CLI, MCP server and proved claim rules.
+- [MoteR](https://github.com/davidtai/MoteR) - Port of the mote engine that runs Qwen4-35B-A3B on NVIDIA GPUs, proved memory safe apart from CUDA kernels.
+- [Walter-engine](https://github.com/jayharr2005/Walter-engine) - Runs the Muse Glimmer 1.5 30B model through Vulkan, with memory safety proved for most of the code.
 
 ### Finance and blockchain apps
 
@@ -1107,6 +1114,7 @@ _Projects that use AnTT directly: formal models, proof tools and bridges to othe
 - [AnTT Traversal](https://github.com/PeaBrane/antt-traversal) - Lemmas for worklists and graph search, such as proofs that an exhausted search saw every reachable vertex.
 - [AnTT Algorithms](https://github.com/PeaBrane/antt-algorithms) - Lemmas for threshold search, sliding windows and dynamic programming that keep evidence for each optimum.
 - [Always on time](https://github.com/egehazar/always-on-time) - Finds and proves worst-case clock cycles of C functions on the Raspberry Pi Pico 2's RISC-V processor.
+- [AnTT Systems](https://github.com/PeaBrane/antt-systems) - Lemmas for resource accounting, shared ownership, bounded work and rejecting stale events in stateful services.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
