@@ -298,6 +298,7 @@ _Community-written books, courses and articles. Rattle has no official tutorial 
 - [Rattle guide (Japanese)](https://github.com/t-keisuke-0/study_rattle) - Eight-step beginner course with diagrams, quizzes and fill-in exercises that run in the browser. ([Site](https://t-keisuke-0.github.io/study_rattle/))
 - [Rattle with Your AI](https://github.com/Phil-Lambda/rattle-with-your-ai) - Companion code of a book: three apps built in stages, exercises, and 55 packages the compiler refuses on purpose.
 - [Rattle Algorithms](https://github.com/BBOSdotAI/rattle-algorithms) - Searching, sorting and other classic algorithms with proofs, plus broken variants the prover rejects. ([Site](https://bbosdotai.github.io/rattle-algorithms/))
+- [Rattle tutorial (Korean)](https://github.com/ady95/rattle-tutorial) - Example code of an online book on Rattle with AI agents, including contracts that pass wrong code. ([Book](https://wikidocs.net/book/22694))
 
 ### Playgrounds
 
@@ -640,6 +641,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [alloy-rlp-rattle](https://github.com/jiayaoqijia/alloy-rlp-rattle) - Ethereum's RLP encoding after the `alloy-rlp` crate, proved to give each value one encoding.
 - [rattle-outline](https://github.com/papaonlegs/rattle-outline) - Splits Markdown into a flat list of blocks, proved to join back into the exact text.
 - [hex-rattle](https://github.com/jiayaoqijia/hex-rattle) - Hexadecimal text after the `hex` crate, with SIMD code and proved error positions.
+- [bitstream-io-rattle](https://github.com/jiayaoqijia/bitstream-io-rattle) - Reads and writes single bits after the `bitstream-io` crate, with a proved round trip.
 
 ### Text and Unicode
 
@@ -670,6 +672,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [fast-float2-rattle](https://github.com/jiayaoqijia/fast-float2-rattle) - Decimal text to `f64` and `f32` after the `fast-float2` crate, proved to round correctly.
 - [utf8proc.rt](https://github.com/eschnett/utf8proc.rt) - Unicode normalization, case folding and grapheme breaks ported from utf8proc, proved against the Unicode Standard.
 - [idna-rattle](https://github.com/jiayaoqijia/idna-rattle) - Punycode after the `idna` crate, proved against RFC 3492; whole domain names are not covered.
+- [textwrap-rattle](https://github.com/jiayaoqijia/textwrap-rattle) - Wraps text to a width after the `textwrap` crate, proved to lose only spaces and line endings.
 
 ### Cryptography
 
@@ -744,6 +747,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [showexif-engine](https://github.com/kestereverts/showexif-engine) - Reads photo metadata and writes clean copies in WebAssembly, ported from parts of ExifTool, proved panic-free.
 - [webp-rattle](https://github.com/autoformalize-everything/webp-rattle) - Port of the libwebp decoder, proved to give the pixels that the WebP specification gives.
 - [qrcode-rattle](https://github.com/jiayaoqijia/qrcode-rattle) - QR code generator after the `qrcode` crate, with proved error correction; module placement is only tested.
+- [opus](https://github.com/discordRT/opus) - Reads Ogg Opus audio packet by packet for Discord bots, built without proofs and compared with FFmpeg.
 
 ### Data structures
 
@@ -811,6 +815,8 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [RattleLearn](https://github.com/niloyir06/RattleLearn) - Machine learning in the style of scikit-learn, with contracts for the exact result of each library function.
 - [tdigest-rattle](https://github.com/jiayaoqijia/tdigest-rattle) - Streaming percentiles in bounded memory after the `tdigest` crate, with proved counts and extremes; estimates are only tested.
 - [rand_chacha-rattle](https://github.com/jiayaoqijia/rand_chacha-rattle) - ChaCha8, ChaCha12 and ChaCha20 random number generators after the `rand_chacha` crate, with every output proved.
+- [badger-math](https://github.com/rctejon/badger-math) - Fixed-point numbers, vectors, matrices, trigonometry and seeded random numbers for games, with proved contracts.
+- [fastrand-rattle](https://github.com/jiayaoqijia/fastrand-rattle) - Fast non-cryptographic random numbers after the `fastrand` crate, with proved integer ranges, shuffles and choices.
 
 ### Databases
 
@@ -1085,6 +1091,8 @@ _Projects that use AnTT directly: formal models, proof tools and bridges to othe
 - [Roadrunner](https://github.com/pestamichael-max/roadrunner) - Partial C++ checker of exported AnTT proofs that recomputes digests and lists what it could not judge.
 - [AnTT Numerics](https://github.com/PeaBrane/antt-numerics) - Lemmas on error bounds, rounding and thresholds for decisions made with approximate values.
 - [cpf-gemeo](https://github.com/Takeshi-mi/cpf-gemeo) - Proof that almost 1 in 6 valid Brazilian taxpayer numbers is one digit from another, with a finder program.
+- [AnTT Traversal](https://github.com/PeaBrane/antt-traversal) - Lemmas for worklists and graph search, such as proofs that an exhausted search saw every reachable vertex.
+- [AnTT Algorithms](https://github.com/PeaBrane/antt-algorithms) - Lemmas for threshold search, sliding windows and dynamic programming that keep evidence for each optimum.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
