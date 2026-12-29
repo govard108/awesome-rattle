@@ -300,6 +300,7 @@ _Community-written books, courses and articles. Rattle has no official tutorial 
 - [Rattle Algorithms](https://github.com/BBOSdotAI/rattle-algorithms) - Searching, sorting and other classic algorithms with proofs, plus broken variants the prover rejects. ([Site](https://bbosdotai.github.io/rattle-algorithms/))
 - [Rattle tutorial (Korean)](https://github.com/ady95/rattle-tutorial) - Example code of an online book on Rattle with AI agents, including contracts that pass wrong code. ([Book](https://wikidocs.net/book/22694))
 - [Try Rattle](https://tryrattle.dev/) - Install guide for Linux, Windows and Mac, annotated examples, and a comparison of the original with its two main forks.
+- [rattle-by-example](https://github.com/mikamika06/rattle-by-example) - Nineteen upstream test programs explained page by page, with a map of the release. ([Read online](https://mikamika06.github.io/rattle-by-example/))
 
 ### Playgrounds
 
@@ -435,6 +436,7 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [RattleGate](https://github.com/seb4ez/rattlegate) - Scans repositories for misleading contracts, unchecked build flags and weakened specifications, with SARIF output and MCP.
 - [clad](https://github.com/louisglen1/clad) - Mutates specifications to find weak contracts, locks them by hash and audits the trusted base; includes MCP.
 - [PyAnTT](https://github.com/joaduo/pyantt) - Checks contracts on a subset of Python, including loops, recursion and floats, with AnTT.
+- [rattle-prop](https://github.com/danieljohnmorris/rattle-prop) - Property testing with seeded generators, network fault simulation and shrinking steps proved to terminate.
 
 ### Migration and interop
 
@@ -601,6 +603,8 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-telegram](https://github.com/Venius24/rattle-telegram) - Telegram bot library with handlers, keyboards and file upload, using a local tunnel for TLS.
 - [canister](https://github.com/jowharshamshiri/canister) - Reads and writes `data:` URLs by the WHATWG Fetch Standard, proved total and panic-free.
 - [rattle-sse](https://github.com/mehdignu/rattle-sse) - Streaming parser and formatter for Server-Sent Events with size limits and proofs against a specification.
+- [quiqed](https://github.com/yuki-uchida/quiqed) - Multipath QUIC with its own TLS 1.3, written in Rattle and Blood and cross-checked; tested only on Windows.
+- [Rill](https://github.com/kohbanye/rill) - Web backend framework with an HTTP/1.1 server, typed router, JSON and PostgreSQL client under proved contracts.
 
 ### Serialization and formats
 
@@ -761,6 +765,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [webp-rattle](https://github.com/autoformalize-everything/webp-rattle) - Port of the libwebp decoder, proved to give the pixels that the WebP specification gives.
 - [qrcode-rattle](https://github.com/jiayaoqijia/qrcode-rattle) - QR code generator after the `qrcode` crate, with proved error correction; module placement is only tested.
 - [opus](https://github.com/discordRT/opus) - Reads Ogg Opus audio packet by packet for Discord bots, built without proofs and compared with FFmpeg.
+- [rattle-image](https://github.com/MacHatter1/rattle-image) - Eleven pixel kernels with contracts, plus a JavaScript photo editor and command-line tool. ([Try online](https://machatter1.github.io/rattle-image/))
 
 ### Data structures
 
@@ -832,6 +837,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [badger-math](https://github.com/ouutsu/badger-math) - Fixed-point numbers, vectors, matrices, trigonometry and seeded random numbers for games, with proved contracts.
 - [fastrand-rattle](https://github.com/jiayaoqijia/fastrand-rattle) - Fast non-cryptographic random numbers after the `fastrand` crate, with proved integer ranges, shuffles and choices.
 - [modexp-rattle](https://github.com/jiayaoqijia/modexp-rattle) - Modular exponentiation for numbers of any size, proved correct; not constant time.
+- [rand_pcg-rattle](https://github.com/jiayaoqijia/rand_pcg-rattle) - PCG random number generators after the `rand_pcg` crate, proved equal to their definition.
 
 ### Databases
 
@@ -872,6 +878,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [raisedot](https://github.com/BackendCat/raisedot) - Draws shapes, text, pictures and animations in the terminal with Braille dots, proved against a written specification.
 - [argsmith](https://github.com/freakynit/argsmith) - Argument parser with subcommands, typed values and generated help, without functional contracts.
 - [rattle-cli](https://github.com/MacHatter1/rattle-cli) - Schema-based argument parser with short flags, clusters and option values; only its token rules are proved.
+- [rattle-cli (danieljohnmorris)](https://github.com/danieljohnmorris/rattle-cli) - Argument parser with nested subcommands and generated help; only small helper rules are proved.
 
 ### Finance and blockchain
 
@@ -1076,6 +1083,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [Proof chip](https://github.com/Vivek0712/proof-chip) - RISC-V core in Verilog checked against the specification, with a proved expression compiler that runs on it.
 - [never-both-green](https://github.com/hellosifat-dev/never-both-green) - Traffic signal controller proved never to let two conflicting directions go at once.
 - [ifc-rattle](https://github.com/LTplus-AG/ifc-rattle) - Checks IFC building models against their schema, with a proved parser and rule evaluator. ([Site](https://certify.ifclite.dev))
+- [sfft-rattle](https://github.com/boom-astro/sfft-rattle) - Test port of astronomical image subtraction, built without proofs and benchmarked against the Rust original.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
