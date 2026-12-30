@@ -235,6 +235,7 @@ _The official bootstrap takes hours and needs 32 GiB of RAM. These projects get 
 - [ever-guild/rattle](https://github.com/ever-guild/rattle) - Prebuilt compiler for x86-64 Linux with SHA-256 checksums and GitHub artifact attestations.
 - [rattle-nix](https://github.com/tomasz-feliksik/rattle-nix) - Locked Nix flake that builds the compiler from source through the upstream bootstrap.
 - [rattleup](https://github.com/mikamika06/rattleup) - Installer, Docker image and GitHub Action for prebuilt compiler, AnTT and x86 model binaries with checksums.
+- [Toolchain (rattle-stack)](https://github.com/rattle-stack/toolchain) - Compiler for x86-64 Linux built from source in public CI, with GitHub artifact attestations.
 
 ### Containers and cloud
 
@@ -393,6 +394,7 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [rattle-registry](https://github.com/papaonlegs/rattle-registry) - Unofficial Bazel module registry that resolves libraries by version and checks hashes and sources. ([Registry](https://rattle.onle.gs))
 - [rack](https://github.com/rattlerack/rack) - Package manager with a prebuilt toolchain for Linux and Apple silicon, sandboxed builds and a signed registry that rechecks proofs. ([Registry](https://rattlerack.com))
 - [hiss](https://github.com/mikamika06/hiss) - Cargo-like build tool with crate manifests and workspaces that builds, proves and tests without Bazel.
+- [Maston](https://github.com/napes/maston) - Self-hosted Bazel registry prototype for crates and AnTT libraries, with theorem search. ([Registry](https://napes.github.io/maston/))
 
 ### Verification and auditing
 
@@ -854,6 +856,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [fastrand-rattle](https://github.com/jiayaoqijia/fastrand-rattle) - Fast non-cryptographic random numbers after the `fastrand` crate, with proved integer ranges, shuffles and choices.
 - [modexp-rattle](https://github.com/jiayaoqijia/modexp-rattle) - Modular exponentiation for numbers of any size, proved correct; not constant time.
 - [rand_pcg-rattle](https://github.com/jiayaoqijia/rand_pcg-rattle) - PCG random number generators after the `rand_pcg` crate, proved equal to their definition.
+- [Turquoise](https://github.com/mhogrefe/turquoise) - Arbitrary-precision integers, rationals, modular arithmetic and floats after Malachite, with every public function proved.
 
 ### Databases
 
@@ -910,6 +913,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [c-kzg-rattle](https://github.com/jiayaoqijia/c-kzg-rattle) - KZG commitments for Ethereum's blobs and cells, proved never to panic; the commitments themselves are tested.
 - [rattle-montants-prouves](https://github.com/z-korp/rattle-montants-prouves) - Instalments, prorata shares, transfers and overflow checks on integer cents, with faulty versions the prover refuses.
 - [verified-merit-clear](https://github.com/Blizzeq/verified-merit-clear) - Clears single-price energy auctions on integers, with proved fills, balance and price bounds.
+- [rattle-btc](https://github.com/Jainakin/rattle-btc) - Bitcoin transactions, blocks and PSBT signing, tested against Bitcoin Core; wallet parts are still planned.
 
 ### Library collections
 
@@ -961,6 +965,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [boom-bezier](https://github.com/dzer6/boom-bezier) - Path tracer that intersects rays with bicubic Bézier patches directly, without triangles.
 - [starfish-rattle](https://github.com/bwikbs/starfish-rattle) - Browser engine port that renders static HTML and CSS pages to PNG, tested but not proved.
 - [Rattle Windows Desktop](https://github.com/olekspa/rattle-windows-desktop) - Windows 11 workspace with window search, app launcher, file gallery and per-monitor taskbars, built without proofs.
+- [OpenTTD in Rattle](https://github.com/cpufreak/Experimental-OpenTTD-Rattle-Rewrite) - Playable OpenTTD with about 74,000 lines of C++ translated by Claude and nine small proved libraries.
 
 ### Developer tools
 
@@ -1003,6 +1008,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [safe-archive](https://github.com/Fusilladin/rattle-safe-archive) - Moves files into a dated archive folder, proved never to ask Linux to delete or replace one.
 - [rattle-blockdiag](https://github.com/JehadurRE/rattle-blockdiag) - Renders blockdiag diagrams to SVG with light and dark themes, without Python or Graphviz.
 - [ManyTop](https://github.com/intergrado/manytop) - Terminal monitor of CPU, memory and processes on up to 64 hosts over SSH, partly proved.
+- [template-audit](https://github.com/blairbbell/template-audit) - Read-only checker for risky settings in Unraid Docker templates, with proved risk scoring.
 
 ### Servers and storage
 
@@ -1070,6 +1076,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [Rattleboard](https://github.com/doflip/rattleboard) - Local task board for people and coding agents, with a GTK app, CLI, MCP server and proved claim rules.
 - [MoteR](https://github.com/davidtai/MoteR) - Port of the mote engine that runs Qwen4-35B-A3B on NVIDIA GPUs, proved memory safe apart from CUDA kernels.
 - [Walter-engine](https://github.com/jayharr2005/Walter-engine) - Runs the Muse Glimmer 1.5 30B model through Vulkan, with memory safety proved for most of the code.
+- [Exograph](https://github.com/bigthonk/exograph) - Shared Markdown and code memory for AI agents over MCP; releases use Rust, beside a partly proved native Rattle version.
 
 ### Finance and blockchain apps
 
@@ -1089,6 +1096,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [n42-ra](https://github.com/n42blockchain/n42-ra) - Research node for the N42 chain with its own EVM, consensus and storage, mostly unproved.
 - [celestia-rattle](https://github.com/celestiaorg/celestia-rattle) - Experimental Celestia full node and validator, with seven proved modules and tests against the Go releases.
 - [rattle-eth](https://github.com/ivanmetrikin/rattle-eth) - Ethereum execution client with JSON-RPC and peer sync, tested on official fixtures and mostly unproved.
+- [Challenger](https://github.com/LJ-XRPL/challenger) - XRP Ledger node and light clients in Rust, with 14 experimental proved Rattle crates outside the default build.
 
 ### Science and engineering
 
