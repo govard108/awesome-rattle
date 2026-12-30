@@ -895,6 +895,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [ygg-animation-rattle](https://github.com/mozabes/ygg-animation-rattle) - Plays ygg-animation files in the browser with WebGPU, with proved bounds on every file read.
 - [RattleKit](https://github.com/KunPang1/RattleKit) - Native macOS windows, input and 2D drawing on Apple silicon through AppKit and Core Graphics, built without proofs.
 - [badger-softrender](https://github.com/ouutsu/badger-softrender) - Software triangle rasterizer with a depth buffer, proved to stay inside the image.
+- [RattleView](https://github.com/lhassa8/rattleview) - Kit for native macOS apps on Apple silicon, with app logic proved by the official compiler and AppKit reached through a trusted Rust shell.
 
 ### Command line
 
