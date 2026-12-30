@@ -301,6 +301,7 @@ _Community-written books, courses and articles. Rattle has no official tutorial 
 - [Rattle tutorial (Korean)](https://github.com/ady95/rattle-tutorial) - Example code of an online book on Rattle with AI agents, including contracts that pass wrong code. ([Book](https://wikidocs.net/book/22694))
 - [Try Rattle](https://tryrattle.dev/) - Install guide for Linux, Windows and Mac, annotated examples, and a comparison of the original with its two main forks.
 - [rattle-by-example](https://github.com/mikamika06/rattle-by-example) - Nineteen upstream test programs explained page by page, with a map of the release. ([Read online](https://mikamika06.github.io/rattle-by-example/))
+- [Verified room rates](https://github.com/LukeLamb/verified-room-rates) - Small hotel price calculator with a plain-language contract, a build log and 36 planted bugs the compiler refuses.
 
 ### Playgrounds
 
@@ -442,6 +443,7 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [Goose AnTT](https://github.com/da-z/goose-antt) - Proves contracts on programs in the Goose language with AnTT and audits their foreign function calls.
 - [rattle-coverage](https://github.com/saromanov/rattle-coverage) - Draft JSON format and scripts that show which proved guarantees a change adds or loses.
 - [Stateright Frontends](https://github.com/ANRGUSC/stateright-frontends) - Model checks state machines written in Go, C, Java, Python and others, with an experimental, unproved Rattle frontend.
+- [rad2v](https://github.com/shanglai/rad2v) - Makes one page per project that shows, function by function, what was proved, assumed or never checked.
 
 ### Migration and interop
 
@@ -611,6 +613,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [quiqed](https://github.com/yuki-uchida/quiqed) - Multipath QUIC with its own TLS 1.3, written in Rattle and Blood and cross-checked; tested only on Windows.
 - [Rill](https://github.com/kohbanye/rill) - Web backend framework with an HTTP/1.1 server, typed router, JSON and PostgreSQL client under proved contracts.
 - [moq-dev/metrics](https://github.com/moq-dev/metrics) - Early metrics engine for Media over QUIC, with proved codecs, histograms, queries and alert rules; no server yet.
+- [Ironwire](https://github.com/chtouroudev-ui/Ironwire) - HTTP/1.1 parsers, router and response writers with proofs, plus an unproved Rust web framework around them.
 
 ### Serialization and formats
 
@@ -747,6 +750,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [sm4-rattle](https://github.com/jiayaoqijia/sm4-rattle) - SM4 block cipher after the `sm4` crate, proved against GB/T 32907-2016; not constant time.
 - [sha1-rattle](https://github.com/jiayaoqijia/sha1-rattle) - SHA-1 for old formats after the `sha1` crate, proved against FIPS 180-4; the algorithm itself is broken.
 - [md-5-rattle](https://github.com/jiayaoqijia/md-5-rattle) - MD5 for old formats after the `md-5` crate, proved against RFC 1321; the algorithm itself is broken.
+- [rattle-bip39](https://github.com/BuiltByGoat/rattle-bip39) - BIP-39 mnemonic encoder and checker with proved word packing; SHA-256 output is only tested.
 
 ### Compression and images
 
@@ -1101,6 +1105,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [ifc-rattle](https://github.com/LTplus-AG/ifc-rattle) - Checks IFC building models against their schema, with a proved parser and rule evaluator. ([Site](https://certify.ifclite.dev))
 - [sfft-rattle](https://github.com/boom-astro/sfft-rattle) - Test port of astronomical image subtraction, built without proofs and benchmarked against the Rust original.
 - [Proven testbench](https://github.com/bofadesium/proven-testbench) - AI agent that tests SystemVerilog circuits against function tables, with answer keys checked by AnTT.
+- [Caddle](https://github.com/KartikeyaGoel/caddle) - Proves size, clearance and other requirements on parts in STEP files, with AnTT checking each proof.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
@@ -1165,6 +1170,7 @@ _Independent measurements. Read their methodology before quoting numbers._
 - [emery-cars](https://github.com/crmne/emery-cars) - Thirty voxel cars by AI agents in Emery, Rust, Rattle, Blood and Ruby, compared by tokens and speed.
 - [launcher-duel-2](https://github.com/nick-friedrich/launcher-duel-2) - One macOS launcher in Rattle, Blood and Rust, with build times, latency, memory and raw data.
 - [rattle-lab](https://github.com/csa7mdm/rattle-lab) - Compiler build reproduced on Intel and AMD, with zlib and compile-speed measurements and raw data.
+- [rattle-bench (Maby0)](https://github.com/Maby0/rattle-bench) - Compares code by three Claude models with and without proof checks over 336 runs, with raw results.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
