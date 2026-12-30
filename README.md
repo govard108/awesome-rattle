@@ -327,6 +327,8 @@ _Community-written books, courses and articles. Rattle has no official tutorial 
 - [Rattle spec gaps](https://github.com/Firsak/rattle-spec-gaps) - Experiment that plants 58 mistakes in a proved server and shows which ten the promises miss.
 - [I audited Rattle, Anthropic's 13.28M-line language](https://www.garygitton.com/notes/rattle-lineage-audit) - Traces which parts of the repository are ports, new code or generated proofs.
 - [Bringing Anthropic's Rattle proof checker to Rust](https://gavinray97.github.io/blog/bringing-anthropics-rattle-proof-checker-rust) - How `cargo-antt` checks AnTT contracts on ordinary safe Rust through Charon and Aeneas.
+- [Building Rattle from source](https://dev.to/geekcoding101/building-anthropics-rattle-from-source-real-time-memory-and-cost-4l2) - Measured time, memory and cost of the full bootstrap on a rented 8-core cloud machine.
+- [Rattle Research](https://github.com/Zu67/rattle-research) - Paper draft and data on compiling Spark SQL to proved SIMD code, including the queries that failed to prove.
 
 ### News coverage
 
@@ -438,6 +440,8 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [PyAnTT](https://github.com/joaduo/pyantt) - Checks contracts on a subset of Python, including loops, recursion and floats, with AnTT.
 - [rattle-prop](https://github.com/danieljohnmorris/rattle-prop) - Property testing with seeded generators, network fault simulation and shrinking steps proved to terminate.
 - [Goose AnTT](https://github.com/da-z/goose-antt) - Proves contracts on programs in the Goose language with AnTT and audits their foreign function calls.
+- [rattle-coverage](https://github.com/saromanov/rattle-coverage) - Draft JSON format and scripts that show which proved guarantees a change adds or loses.
+- [Stateright Frontends](https://github.com/ANRGUSC/stateright-frontends) - Model checks state machines written in Go, C, Java, Python and others, with an experimental, unproved Rattle frontend.
 
 ### Migration and interop
 
@@ -806,6 +810,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-ringbuf](https://github.com/telotonet/rattle-ringbuf) - Fixed-capacity ring buffer that refuses or overwrites when full, proved against a list model.
 - [wyhash-rattle](https://github.com/jiayaoqijia/wyhash-rattle) - Non-cryptographic hash and random numbers after the `wyhash` crate, proved equal to a written definition.
 - [ahash-rattle](https://github.com/jiayaoqijia/ahash-rattle) - Fallback hasher of the `ahash` crate for hash maps, proved equal to a written definition.
+- [fnv-rattle](https://github.com/jiayaoqijia/fnv-rattle) - FNV-1a hasher, map and set after the `fnv` crate, proved equal to the definition of the hash.
 
 ### Math and machine learning
 
@@ -1132,6 +1137,7 @@ _Projects that use AnTT directly: formal models, proof tools and bridges to othe
 - [AnTT Algorithms](https://github.com/PeaBrane/antt-algorithms) - Lemmas for threshold search, sliding windows and dynamic programming that keep evidence for each optimum.
 - [Always on time](https://github.com/egehazar/always-on-time) - Finds and proves worst-case clock cycles of C functions on the Raspberry Pi Pico 2's RISC-V processor.
 - [AnTT Systems](https://github.com/PeaBrane/antt-systems) - Lemmas for resource accounting, shared ownership, bounded work and rejecting stale events in stateful services.
+- [AnTTPTX](https://github.com/sjsnowden/AnTTPTX) - Model of NVIDIA's PTX instructions with proved example kernels, compared with a real graphics card.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
@@ -1152,6 +1158,7 @@ _Independent measurements. Read their methodology before quoting numbers._
 - [blood-bench](https://github.com/raniellimontagna/blood-bench) - One HTTP and SQLite API in Blood, Rattle, Rust, Go and Node, with load and crash tests.
 - [agentic-lang-redis-bench](https://github.com/wonderbyte/agentic-lang-redis-bench) - Small key-value server in Blood, Rattle and Rust, measured against Redis and Valkey, without proofs.
 - [emery-cars](https://github.com/crmne/emery-cars) - Thirty voxel cars by AI agents in Emery, Rust, Rattle, Blood and Ruby, compared by tokens and speed.
+- [launcher-duel-2](https://github.com/nick-friedrich/launcher-duel-2) - One macOS launcher in Rattle, Blood and Rust, with build times, latency, memory and raw data.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
