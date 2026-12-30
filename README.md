@@ -658,6 +658,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-outline](https://github.com/papaonlegs/rattle-outline) - Splits Markdown into a flat list of blocks, proved to join back into the exact text.
 - [hex-rattle](https://github.com/jiayaoqijia/hex-rattle) - Hexadecimal text after the `hex` crate, with SIMD code and proved error positions.
 - [bitstream-io-rattle](https://github.com/jiayaoqijia/bitstream-io-rattle) - Reads and writes single bits after the `bitstream-io` crate, with a proved round trip.
+- [rattle-bytes](https://github.com/MacHatter1/rattle-bytes) - Bounded byte-slice reader for integers and payloads, proved to keep its position after failed reads. ([Demo](https://machatter1.github.io/rattle-bytes/))
 
 ### Text and Unicode
 
@@ -866,6 +867,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-query](https://github.com/alexvresearch/rattle-query) - SQL `SELECT` engine for in-memory tables with joins, grouping and subqueries, compared with SQLite.
 - [rattle-framework-store](https://github.com/jtrefry/rattle-framework-store) - Record store that saves several changes together or not at all, in memory, files or PostgreSQL.
 - [rattle-pg](https://github.com/danieljohnmorris/rattle-pg) - Async PostgreSQL driver with SCRAM, TLS 1.3 and pooling; the connection state machine is proved.
+- [Rattle-Spark](https://github.com/Zu67/rattle-spark) - Experimental compiler from a small set of Spark SQL expressions to kernels with proved contracts.
 
 ### Graphics, UI and physics
 
@@ -1020,6 +1022,8 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [rattlic](https://github.com/BackendCat/rattlic) - Makes, checks and restores backups in restic's repository format, and rescues files from damaged repositories.
 - [dines](https://github.com/MathieuBordere/dines) - Recursive DNS resolver with DNSSEC validation, proved never to panic or mark unsigned answers as secure.
 - [Fang-Atuin](https://github.com/hvckfy/Fang-Atuin) - Experimental sync server for the Atuin shell history client, storing records in PostgreSQL.
+- [jm-map](https://github.com/by77er/jm-map) - Live web map of a Minecraft server with waypoints and MCP, without functional contracts.
+- [rattle-keep](https://github.com/davesanvil/rattle-keep) - SSH forced-command gate that accepts four exact words, proved from environment lookup to exit status.
 
 ### Operating systems, emulators and compilers
 
@@ -1096,6 +1100,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [never-both-green](https://github.com/hellosifat-dev/never-both-green) - Traffic signal controller proved never to let two conflicting directions go at once.
 - [ifc-rattle](https://github.com/LTplus-AG/ifc-rattle) - Checks IFC building models against their schema, with a proved parser and rule evaluator. ([Site](https://certify.ifclite.dev))
 - [sfft-rattle](https://github.com/boom-astro/sfft-rattle) - Test port of astronomical image subtraction, built without proofs and benchmarked against the Rust original.
+- [Proven testbench](https://github.com/bofadesium/proven-testbench) - AI agent that tests SystemVerilog circuits against function tables, with answer keys checked by AnTT.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
@@ -1159,6 +1164,7 @@ _Independent measurements. Read their methodology before quoting numbers._
 - [agentic-lang-redis-bench](https://github.com/wonderbyte/agentic-lang-redis-bench) - Small key-value server in Blood, Rattle and Rust, measured against Redis and Valkey, without proofs.
 - [emery-cars](https://github.com/crmne/emery-cars) - Thirty voxel cars by AI agents in Emery, Rust, Rattle, Blood and Ruby, compared by tokens and speed.
 - [launcher-duel-2](https://github.com/nick-friedrich/launcher-duel-2) - One macOS launcher in Rattle, Blood and Rust, with build times, latency, memory and raw data.
+- [rattle-lab](https://github.com/csa7mdm/rattle-lab) - Compiler build reproduced on Intel and AMD, with zlib and compile-speed measurements and raw data.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
