@@ -1038,7 +1038,6 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [rattle-os](https://github.com/agupta/rattle-os) - Operating system with its own desktop, TLS stack and web browser, partly proved, running under QEMU.
 - [kernel-rattle](https://github.com/jiayaoqijia/kernel-rattle) - Small x86-64 kernel that runs static Linux programs in QEMU, with proved memory isolation between them.
 - [Verne](https://github.com/crutcher/verne) - Interpreter for the core of the Julia language, proved against its specification and compared with Julia.
-- [Rattle Fitch](https://github.com/andrw-r/fol-proof-checker-rattle) - Checker for Fitch-style first-order logic proofs, with a partly proved core and 144 test cases.
 - [bytcraftvm](https://github.com/bytcraftdev/bytcraftvm) - Small bytecode VM for AI agent tool calls, with fixed memory and fuel limits and proved termination.
 
 ### AI and agents
