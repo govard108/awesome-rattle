@@ -437,6 +437,7 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [clad](https://github.com/louisglen1/clad) - Mutates specifications to find weak contracts, locks them by hash and audits the trusted base; includes MCP.
 - [PyAnTT](https://github.com/joaduo/pyantt) - Checks contracts on a subset of Python, including loops, recursion and floats, with AnTT.
 - [rattle-prop](https://github.com/danieljohnmorris/rattle-prop) - Property testing with seeded generators, network fault simulation and shrinking steps proved to terminate.
+- [Goose AnTT](https://github.com/da-z/goose-antt) - Proves contracts on programs in the Goose language with AnTT and audits their foreign function calls.
 
 ### Migration and interop
 
@@ -605,6 +606,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-sse](https://github.com/mehdignu/rattle-sse) - Streaming parser and formatter for Server-Sent Events with size limits and proofs against a specification.
 - [quiqed](https://github.com/yuki-uchida/quiqed) - Multipath QUIC with its own TLS 1.3, written in Rattle and Blood and cross-checked; tested only on Windows.
 - [Rill](https://github.com/kohbanye/rill) - Web backend framework with an HTTP/1.1 server, typed router, JSON and PostgreSQL client under proved contracts.
+- [moq-dev/metrics](https://github.com/moq-dev/metrics) - Early metrics engine for Media over QUIC, with proved codecs, histograms, queries and alert rules; no server yet.
 
 ### Serialization and formats
 
@@ -738,6 +740,8 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [sm3-rattle](https://github.com/jiayaoqijia/sm3-rattle) - SM3 hash function after the `sm3` crate, proved against GB/T 32905-2016.
 - [siphasher-rattle](https://github.com/jiayaoqijia/siphasher-rattle) - SipHash-1-3 and SipHash-2-4 keyed hashes after the `siphasher` crate, proved against the paper.
 - [sm4-rattle](https://github.com/jiayaoqijia/sm4-rattle) - SM4 block cipher after the `sm4` crate, proved against GB/T 32907-2016; not constant time.
+- [sha1-rattle](https://github.com/jiayaoqijia/sha1-rattle) - SHA-1 for old formats after the `sha1` crate, proved against FIPS 180-4; the algorithm itself is broken.
+- [md-5-rattle](https://github.com/jiayaoqijia/md-5-rattle) - MD5 for old formats after the `md-5` crate, proved against RFC 1321; the algorithm itself is broken.
 
 ### Compression and images
 
@@ -800,6 +804,8 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [reed-solomon-erasure-rattle](https://github.com/jiayaoqijia/reed-solomon-erasure-rattle) - Reed-Solomon storage shards after the `reed-solomon-erasure` crate, proved to recover from known losses.
 - [rattle-graph](https://github.com/0xR3da/rattle-graph) - Compressed sparse row graphs with proved validation, row queries and breadth-first search.
 - [rattle-ringbuf](https://github.com/telotonet/rattle-ringbuf) - Fixed-capacity ring buffer that refuses or overwrites when full, proved against a list model.
+- [wyhash-rattle](https://github.com/jiayaoqijia/wyhash-rattle) - Non-cryptographic hash and random numbers after the `wyhash` crate, proved equal to a written definition.
+- [ahash-rattle](https://github.com/jiayaoqijia/ahash-rattle) - Fallback hasher of the `ahash` crate for hash maps, proved equal to a written definition.
 
 ### Math and machine learning
 
@@ -943,6 +949,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [mp4-rescue](https://github.com/mangerik/mp4-rescue) - Recovers H.264 video from MP4 recordings that lost their index, with a proved scanner.
 - [boom-bezier](https://github.com/dzer6/boom-bezier) - Path tracer that intersects rays with bicubic Bézier patches directly, without triangles.
 - [starfish-rattle](https://github.com/bwikbs/starfish-rattle) - Browser engine port that renders static HTML and CSS pages to PNG, tested but not proved.
+- [Rattle Windows Desktop](https://github.com/olekspa/rattle-windows-desktop) - Windows 11 workspace with window search, app launcher, file gallery and per-monitor taskbars, built without proofs.
 
 ### Developer tools
 
@@ -1007,6 +1014,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [Madang](https://github.com/openplatform-labs/madang) - Korean-language ERP server for sales, purchasing, stock and accounting, with five ledger functions proved.
 - [rattlic](https://github.com/BackendCat/rattlic) - Makes, checks and restores backups in restic's repository format, and rescues files from damaged repositories.
 - [dines](https://github.com/MathieuBordere/dines) - Recursive DNS resolver with DNSSEC validation, proved never to panic or mark unsigned answers as secure.
+- [Fang-Atuin](https://github.com/hvckfy/Fang-Atuin) - Experimental sync server for the Atuin shell history client, storing records in PostgreSQL.
 
 ### Operating systems, emulators and compilers
 
