@@ -303,6 +303,8 @@ _Community-written books, courses and articles. Rattle has no official tutorial 
 - [Try Rattle](https://tryrattle.dev/) - Install guide for Linux, Windows and Mac, annotated examples, and a comparison of the original with its two main forks.
 - [rattle-by-example](https://github.com/mikamika06/rattle-by-example) - Nineteen upstream test programs explained page by page, with a map of the release. ([Read online](https://mikamika06.github.io/rattle-by-example/))
 - [Verified room rates](https://github.com/LukeLamb/verified-room-rates) - Small hotel price calculator with a plain-language contract, a build log and 36 planted bugs the compiler refuses.
+- [rattle-bank](https://github.com/krwg/rattle-bank) - Teaching bank ledger where a proved transfer never changes the total, with explanations in English and Russian.
+- [rle-compare](https://github.com/sadra-allahyari/rle-compare) - Run-length encoder written in Rust and Rattle, with six planted bugs and a contract that proved too weak.
 
 ### Playgrounds
 
@@ -373,6 +375,7 @@ _Syntax highlighting, language servers and grammars. None of these are official,
 - [vscode-rattle (rattle-foundation)](https://github.com/rattle-foundation/vscode-rattle) - VS Code extension that shows errors, open proof goals and counterexamples at their lines.
 - [Rattle Highlight](https://github.com/jsl/rattle-highlight) - Dependency-free JavaScript highlighter for web pages and mdBook, with a proof checker in WebAssembly. ([Playground](https://rattleshed.dev/playground/))
 - [Rattle IDE](https://github.com/markons/rattle-ide) - VS Code extension and language server that link functions to their AnTT proofs and prove packages from the editor.
+- [ANTLR grammar](https://github.com/antlr/grammars-v4/tree/master/rattle) - Lexer and parser grammar for `.rt` files, extending the Rust one with contracts and ghost members.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
@@ -468,6 +471,7 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [snek](https://github.com/kixel-ai/snek) - Translates proved MIR to Rust, and experimentally to LLVM, TypeScript and WebAssembly, for other platforms.
 - [PyRattle (QuicqDev)](https://github.com/QuicqDev/PyRattle) - Runs compiled programs from Python and exchanges text, bytes or JSON over standard I/O.
 - [rattle-it](https://github.com/emregundogdu0/Rattle_Anything) - Ports small Python functions with contracts that state everything the function computes.
+- [rattle-anything (gokulanand-art)](https://github.com/gokulanand-art/rattle-anything) - Replays recorded Python or TypeScript behavior against a hand-written port and proves its contract, with MCP.
 
 ### AI agents and skills
 
@@ -616,6 +620,9 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [Rill](https://github.com/kohbanye/rill) - Web backend framework with an HTTP/1.1 server, typed router, JSON and PostgreSQL client under proved contracts.
 - [moq-dev/metrics](https://github.com/moq-dev/metrics) - Early metrics engine for Media over QUIC, with proved codecs, histograms, queries and alert rules; no server yet.
 - [Ironwire](https://github.com/chtouroudev-ui/Ironwire) - HTTP/1.1 parsers, router and response writers with proofs, plus an unproved Rust web framework around them.
+- [rattler-ip](https://github.com/glebvmx/rattler-ip) - IPv4 and IPv6 addresses, prefixes, aggregation and longest-prefix lookup, proved and compared with Go.
+- [rattler-arp](https://github.com/glebvmx/rattler-arp) - ARP packets, cache and replies for Ethernet and VLANs as a proved state machine, without network access.
+- [rattler-stp](https://github.com/glebvmx/rattler-stp) - Research model of spanning tree elections and timers with proved steps; general convergence is not proved.
 
 ### Serialization and formats
 
@@ -921,6 +928,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-seeds](https://github.com/apenugon/rattle-seeds) - Verified base packages for maraca: HTTP, TLS 1.3, crypto, JSON, TOML and more.
 - [rattle-tf2](https://github.com/joekiller/rattle-tf2) - Ports of six Team Fortress 2 crates for prices, items, SKUs, colors and Steam codes.
 - [rattle-libraries (copyleftdev)](https://github.com/copyleftdev/rattle-libraries) - Typed errors, error context, scope guards and comment-preserving TOML edits, with contracts.
+- [rattle-crypto (mikekelly)](https://github.com/mikekelly/rattle-crypto) - Index of post-quantum TLS and X.509 libraries that lists which claims are proved and which are tested.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
