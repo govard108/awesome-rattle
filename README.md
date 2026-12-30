@@ -1061,7 +1061,6 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [AIS](https://github.com/tsigafoos/sccl-ais) - Bootable Linux system whose only program is a shell with a built-in Claude agent, partly proved panic-free.
 - [Glassbox](https://github.com/foggysteam/glassbox) - RISC-V emulator proved against its rulebook that runs Linux and Doom and can rewind to any moment.
 - [Rill](https://github.com/yablokolabs/rill) - Small scripting language with a parser and tree-walking interpreter, built without proofs.
-- [RattleN64](https://github.com/wharlewts/rattlen64) - Headless Nintendo 64 hardware model with proved crates, tested on hardware test ROMs; draws no picture yet.
 - [rattle-os](https://github.com/agupta/rattle-os) - Operating system with its own desktop, TLS stack and web browser, partly proved, running under QEMU.
 - [kernel-rattle](https://github.com/jiayaoqijia/kernel-rattle) - Small x86-64 kernel that runs static Linux programs in QEMU, with proved memory isolation between them.
 - [Verne](https://github.com/crutcher/verne) - Interpreter for the core of the Julia language, proved against its specification and compared with Julia.
