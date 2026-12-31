@@ -378,6 +378,7 @@ _Syntax highlighting, language servers and grammars. None of these are official,
 - [Rattle IDE](https://github.com/markons/rattle-ide) - VS Code extension and language server that link functions to their AnTT proofs and prove packages from the editor.
 - [ANTLR grammar](https://github.com/antlr/grammars-v4/tree/master/rattle) - Lexer and parser grammar for `.rt` files, extending the Rust one with contracts and ghost members.
 - [edom-antt](https://github.com/edom-editor/edom-antt) - AnTT mode for the edom editor, with goals, types and Agda-style keys.
+- [Rattlery editors](https://github.com/rattlery/editors) - VS Code and Zed extensions that show contracts and proof state of dependencies through the rtly language server.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
@@ -630,6 +631,8 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattler-arp](https://github.com/glebvmx/rattler-arp) - ARP packets, cache and replies for Ethernet and VLANs as a proved state machine, without network access.
 - [rattler-stp](https://github.com/glebvmx/rattler-stp) - Research model of spanning tree elections and timers with proved steps; general convergence is not proved.
 - [rattler-switch](https://github.com/glebvmx/rattler-switch) - Research Ethernet switch whose permitted outputs for each frame are proved in AnTT.
+- [Media over QUIC crates](https://github.com/moq-dev/moq/tree/main/rattle) 🔥 - Protocol codecs, routing and caching for live media relays, with proofs, translated to Rust and JavaScript.
+- [rattlex-httpx](https://github.com/chigwell/rattlex-httpx) - HTTP client for the Rattlex fork with async, HTTP/2 and JSON over libcurl; only byte-level helpers are proved.
 
 ### Serialization and formats
 
@@ -905,6 +908,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [badger-softrender](https://github.com/ouutsu/badger-softrender) - Software triangle rasterizer with a depth buffer, proved to stay inside the image.
 - [egui-rattle](https://github.com/khooeee/egui-rattle) - Port of egui for Apple silicon Macs, drawn with Metal, with 14 small functions proved.
 - [RattleView](https://github.com/lhassa8/rattleview) - Kit for native macOS apps with proved logic and an unproved Rust layer over AppKit.
+- [yeoul](https://github.com/midagedev/yeoul) - Embeddable terminal emulator engine for web, desktop and mobile apps, proved to terminate without panics. ([Website](https://yeoul.midagedev.com))
 
 ### Command line
 
@@ -985,6 +989,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [Rattle Windows Desktop](https://github.com/olekspa/rattle-windows-desktop) - Windows 11 workspace with window search, app launcher, file gallery and per-monitor taskbars, built without proofs.
 - [OpenTTD in Rattle](https://github.com/cpufreak/Experimental-OpenTTD-Rattle-Rewrite) - Playable OpenTTD with about 74,000 lines of C++ translated by Claude and nine small proved libraries.
 - [rattle-ffmpeg](https://github.com/RattleNative/rattle-ffmpeg) - Probes, cuts and repacks MP4 files and extracts H.264 or AAC, built without proofs.
+- [RattlePlayer](https://github.com/feiwell/RattlePlayer) - Windows media player with its own H.264, HEVC and audio decoders running in WSL2, partly proved.
 
 ### Developer tools
 
@@ -1117,6 +1122,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [rattle-eth](https://github.com/ivanmetrikin/rattle-eth) - Ethereum execution client with JSON-RPC and peer sync, tested on official fixtures and mostly unproved.
 - [Challenger](https://github.com/LJ-XRPL/challenger) - XRP Ledger node and light clients in Rust, with 14 experimental proved Rattle crates outside the default build.
 - [raBTC](https://github.com/n42blockchain/rabtc) - Experimental Bitcoin full node with mempool and JSON-RPC, tested against Bitcoin Core, without contracts.
+- [bitshares-core-rattle](https://github.com/grctest/bitshares-core-rattle) - BitShares node and wallet port from C++ with 48 crates; migration and proofs are unfinished.
 
 ### Science and engineering
 
@@ -1177,6 +1183,7 @@ _Projects that use AnTT directly: formal models, proof tools and bridges to othe
 - [Always on time](https://github.com/egehazar/always-on-time) - Finds and proves worst-case clock cycles of C functions on the Raspberry Pi Pico 2's RISC-V processor.
 - [AnTT Systems](https://github.com/PeaBrane/antt-systems) - Lemmas for resource accounting, shared ownership, bounded work and rejecting stale events in stateful services.
 - [AnTTPTX](https://github.com/sjsnowden/AnTTPTX) - Model of NVIDIA's PTX instructions with proved example kernels, compared with a real graphics card.
+- [rattler-lean](https://github.com/glebvmx/rattler-lean) - Spanning tree convergence bound proved in both AnTT and Lean 4, with checking times compared.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
