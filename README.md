@@ -472,6 +472,7 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [PyRattle (QuicqDev)](https://github.com/QuicqDev/PyRattle) - Runs compiled programs from Python and exchanges text, bytes or JSON over standard I/O.
 - [rattle-it](https://github.com/emregundogdu0/Rattle_Anything) - Ports small Python functions with contracts that state everything the function computes.
 - [rattle-anything (gokulanand-art)](https://github.com/gokulanand-art/rattle-anything) - Replays recorded Python or TypeScript behavior against a hand-written port and proves its contract, with MCP.
+- [rattle-anything (locflamedia)](https://github.com/locflamedia/rattle-anything) - Records what a function, command or server does and compares a port against it.
 
 ### AI agents and skills
 
@@ -490,6 +491,7 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [Rattle Playbook](https://github.com/umeramin-durrani/rattle-playbook) - Uncompiled contract sketches for payments, booking and permissions, with an agent skill that drafts contracts from specs.
 - [SVMini](https://github.com/kartsan03/svmini) - Local 4B model that writes AnTT proofs, with a hole-search prover that runs on a CPU.
 - [port-to-rattle-anything](https://github.com/NicolasBecasAzagra/port-to-rattle-anything) - Agent skill that ports programs, compares them with the original and then proves contracts.
+- [code-index-rattle](https://github.com/AleChief/code-index-rattle) - MCP server for searching 1C and other source code, with some tool promises proved.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
@@ -623,6 +625,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattler-ip](https://github.com/glebvmx/rattler-ip) - IPv4 and IPv6 addresses, prefixes, aggregation and longest-prefix lookup, proved and compared with Go.
 - [rattler-arp](https://github.com/glebvmx/rattler-arp) - ARP packets, cache and replies for Ethernet and VLANs as a proved state machine, without network access.
 - [rattler-stp](https://github.com/glebvmx/rattler-stp) - Research model of spanning tree elections and timers with proved steps; general convergence is not proved.
+- [rattler-switch](https://github.com/glebvmx/rattler-switch) - Research Ethernet switch whose permitted outputs for each frame are proved in AnTT.
 
 ### Serialization and formats
 
@@ -895,6 +898,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [ygg-animation-rattle](https://github.com/mozabes/ygg-animation-rattle) - Plays ygg-animation files in the browser with WebGPU, with proved bounds on every file read.
 - [RattleKit](https://github.com/KunPang1/RattleKit) - Native macOS windows, input and 2D drawing on Apple silicon through AppKit and Core Graphics, built without proofs.
 - [badger-softrender](https://github.com/ouutsu/badger-softrender) - Software triangle rasterizer with a depth buffer, proved to stay inside the image.
+- [egui-rattle](https://github.com/khooeee/egui-rattle) - Port of egui for Apple silicon Macs, drawn with Metal, with 14 small functions proved.
 - [RattleView](https://github.com/lhassa8/rattleview) - Kit for native macOS apps with proved logic and an unproved Rust layer over AppKit.
 
 ### Command line
@@ -975,6 +979,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [starfish-rattle](https://github.com/bwikbs/starfish-rattle) - Browser engine port that renders static HTML and CSS pages to PNG, tested but not proved.
 - [Rattle Windows Desktop](https://github.com/olekspa/rattle-windows-desktop) - Windows 11 workspace with window search, app launcher, file gallery and per-monitor taskbars, built without proofs.
 - [OpenTTD in Rattle](https://github.com/cpufreak/Experimental-OpenTTD-Rattle-Rewrite) - Playable OpenTTD with about 74,000 lines of C++ translated by Claude and nine small proved libraries.
+- [rattle-ffmpeg](https://github.com/RattleNative/rattle-ffmpeg) - Probes, cuts and repacks MP4 files and extracts H.264 or AAC, built without proofs.
 
 ### Developer tools
 
@@ -1043,6 +1048,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [Fang-Atuin](https://github.com/hvckfy/Fang-Atuin) - Experimental sync server for the Atuin shell history client, storing records in PostgreSQL.
 - [jm-map](https://github.com/by77er/jm-map) - Live web map of a Minecraft server with waypoints and MCP, without functional contracts.
 - [rattle-keep](https://github.com/davesanvil/rattle-keep) - SSH forced-command gate that accepts four exact words, proved from environment lookup to exit status.
+- [rattlex_static](https://github.com/chigwell/rattlex_static) - Static site and SPA server that can embed the site in a single executable.
 
 ### Operating systems, emulators and compilers
 
@@ -1105,6 +1111,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [celestia-rattle](https://github.com/celestiaorg/celestia-rattle) - Experimental Celestia full node and validator, with seven proved modules and tests against the Go releases.
 - [rattle-eth](https://github.com/ivanmetrikin/rattle-eth) - Ethereum execution client with JSON-RPC and peer sync, tested on official fixtures and mostly unproved.
 - [Challenger](https://github.com/LJ-XRPL/challenger) - XRP Ledger node and light clients in Rust, with 14 experimental proved Rattle crates outside the default build.
+- [raBTC](https://github.com/n42blockchain/rabtc) - Experimental Bitcoin full node with mempool and JSON-RPC, tested against Bitcoin Core, without contracts.
 
 ### Science and engineering
 
@@ -1122,6 +1129,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [sfft-rattle](https://github.com/boom-astro/sfft-rattle) - Test port of astronomical image subtraction, built without proofs and benchmarked against the Rust original.
 - [Proven testbench](https://github.com/bofadesium/proven-testbench) - AI agent that tests SystemVerilog circuits against function tables, with answer keys checked by AnTT.
 - [Caddle](https://github.com/KartikeyaGoel/caddle) - Proves size, clearance and other requirements on parts in STEP files, with AnTT checking each proof.
+- [clingo-rattle](https://github.com/andrewgoodchild/clingo-rattle) - Answer set solver that checks each solution with proved checkers before printing it.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
