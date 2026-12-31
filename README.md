@@ -899,6 +899,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [RattleKit](https://github.com/KunPang1/RattleKit) - Native macOS windows, input and 2D drawing on Apple silicon through AppKit and Core Graphics, built without proofs.
 - [badger-softrender](https://github.com/ouutsu/badger-softrender) - Software triangle rasterizer with a depth buffer, proved to stay inside the image.
 - [egui-rattle](https://github.com/khooeee/egui-rattle) - Port of egui for Apple silicon Macs, drawn with Metal, with 14 small functions proved.
+- [RattleView](https://github.com/lhassa8/rattleview) - Kit for native macOS apps with proved logic and an unproved Rust layer over AppKit.
 
 ### Command line
 
