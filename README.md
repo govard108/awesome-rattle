@@ -334,6 +334,7 @@ _Community-written books, courses and articles. Rattle has no official tutorial 
 - [Bringing Anthropic's Rattle proof checker to Rust](https://gavinray97.github.io/blog/bringing-anthropics-rattle-proof-checker-rust) - How `cargo-antt` checks AnTT contracts on ordinary safe Rust through Charon and Aeneas.
 - [Building Rattle from source](https://dev.to/geekcoding101/building-anthropics-rattle-from-source-real-time-memory-and-cost-4l2) - Measured time, memory and cost of the full bootstrap on a rented 8-core cloud machine.
 - [Rattle Research](https://github.com/Zu67/rattle-research) - Paper draft and data on compiling Spark SQL to proved SIMD code, including the queries that failed to prove.
+- [Rattle in enterprise systems](https://github.com/sideofmydesk/rattle-enterprise-study) - Study of eleven small business programs with proofs, planted bugs, timings and raw results. ([Paper](https://doi.org/10.5281/zenodo.25839641))
 
 ### News coverage
 
@@ -401,6 +402,7 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [rack](https://github.com/rattlerack/rack) - Package manager with a prebuilt toolchain for Linux and Apple silicon, sandboxed builds and a signed registry that rechecks proofs. ([Registry](https://rattlerack.com))
 - [hiss](https://github.com/mikamika06/hiss) - Cargo-like build tool with crate manifests and workspaces that builds, proves and tests without Bazel.
 - [Maston](https://github.com/napes/maston) - Self-hosted Bazel registry prototype for crates and AnTT libraries, with theorem search. ([Registry](https://napes.github.io/maston/))
+- [RattleStack Registry](https://github.com/rattle-stack/registry) - Bazel registry and searchable directory of packages with pinned hashes, downloaded from each author's releases. ([Browse](https://rattle-stack.github.io/registry/))
 
 ### Verification and auditing
 
@@ -516,6 +518,7 @@ _The official compiler only targets x86-64 Linux, and Anthropic doesn't accept c
 - [Mojave-Rattle](https://github.com/jsschrstrcks1/Mojave-Rattle) - AnTT proof checking natively on arm64 macOS.
 - [antt-macos](https://github.com/hehamalainen/antt-macos) - Both AnTT proof checkers on Apple silicon.
 - [rattle-arm64 (parasxos)](https://github.com/parasxos/rattle-arm64) - Port to Apple silicon and ARM64 Linux, with a Homebrew package and AnTT proofs about specific Linux executables.
+- [mast-rattle](https://github.com/metalsharp/mast-rattle) - Fork that compiles crates to arm64 macOS object files for C programs, with a tested model of the processor.
 
 ### Other platforms
 
@@ -1189,6 +1192,8 @@ _Projects that use AnTT directly: formal models, proof tools and bridges to othe
 - [AnTTPTX](https://github.com/sjsnowden/AnTTPTX) - Model of NVIDIA's PTX instructions with proved example kernels, compared with a real graphics card.
 - [rattler-lean](https://github.com/glebvmx/rattler-lean) - Spanning tree convergence bound proved in both AnTT and Lean 4, with checking times compared.
 - [Goose AnTT examples](https://github.com/da-z/goose-antt-examples) - Scientific and graphics programs in the Goose language with AnTT proofs about their core functions.
+- [Doppio on Rattle's x86 model](https://github.com/odysseus0/doppio-on-rattle) - Lean proof that a verified proof checker keeps its guarantee under Rattle's processor and Linux model.
+- [Rattleglow](https://github.com/RattleSolana/rattleglow) - Research prototype of post-quantum Solana consensus, with AnTT proofs of safety and liveness for models of the protocol.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
