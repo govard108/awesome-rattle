@@ -1046,6 +1046,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [rattle-blockdiag](https://github.com/JehadurRE/rattle-blockdiag) - Renders blockdiag diagrams to SVG with light and dark themes, without Python or Graphviz.
 - [ManyTop](https://github.com/intergrado/manytop) - Terminal monitor of CPU, memory and processes on up to 64 hosts over SSH, partly proved.
 - [template-audit](https://github.com/blairbbell/template-audit) - Read-only checker for risky settings in Unraid Docker templates, with proved risk scoring.
+- [clamp](https://github.com/mansoor-mamnoon/clamp) - Extracts untrusted zip and tar files, proved to keep every path inside the target folder and to stop at a size limit.
 
 ### Servers and storage
 
