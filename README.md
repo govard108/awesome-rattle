@@ -1108,6 +1108,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [MoteR](https://github.com/davidtai/MoteR) - Port of the mote engine that runs Qwen4-35B-A3B on NVIDIA GPUs, proved memory safe apart from CUDA kernels.
 - [Walter-engine](https://github.com/jayharr2005/Walter-engine) - Runs the Muse Glimmer 1.5 30B model through Vulkan, with memory safety proved for most of the code.
 - [Exograph](https://github.com/bigthonk/exograph) - Shared Markdown and code memory for AI agents over MCP; releases use Rust, beside a partly proved native Rattle version.
+- [ChronoVM](https://github.com/apenugon/chronovm) - Linux KVM microVM sandbox cloud for parallel AI agent swarms with an open-proof Rattle VMM (`rattle verdict -O3`, AnTT-checked syscall bounds & `O_NOFOLLOW` contracts in `proofs/VERDICT.txt`; closed-source VMM, standard-Rust control plane, public SDKs & MCP server).
 
 ### Finance and blockchain apps
 
