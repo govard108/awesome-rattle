@@ -236,6 +236,7 @@ _The official bootstrap takes hours and needs 32 GiB of RAM. These projects get 
 - [rattle-nix](https://github.com/tomasz-feliksik/rattle-nix) - Locked Nix flake that builds the compiler from source through the upstream bootstrap.
 - [rattleup](https://github.com/mikamika06/rattleup) - Installer, Docker image and GitHub Action for prebuilt compiler, AnTT and x86 model binaries with checksums.
 - [Toolchain (rattle-stack)](https://github.com/rattle-stack/toolchain) - Compiler for x86-64 Linux built from source in public CI, with GitHub artifact attestations.
+- [swl-rattle](https://github.com/Silent-Wolf-Labs/swl-rattle) - Signed compiler package and container image for x86-64 Linux, with the scripts that build them.
 
 ### Containers and cloud
 
@@ -806,6 +807,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [qrcode-rattle](https://github.com/jiayaoqijia/qrcode-rattle) - QR code generator after the `qrcode` crate, with proved error correction; module placement is only tested.
 - [opus](https://github.com/discordRT/opus) - Reads Ogg Opus audio packet by packet for Discord bots, built without proofs and compared with FFmpeg.
 - [rattle-image](https://github.com/MacHatter1/rattle-image) - Eleven pixel kernels with contracts, plus a JavaScript photo editor and command-line tool. ([Try online](https://machatter1.github.io/rattle-image/))
+- [rattle-lzfse](https://github.com/Muhammad-B-Sayed/rattle-lzfse-decoder) - LZFSE and LZVN decoder with scalar, AVX2 and AVX-512 versions proved against one definition.
 
 ### Data structures
 
@@ -997,6 +999,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [OpenTTD in Rattle](https://github.com/cpufreak/Experimental-OpenTTD-Rattle-Rewrite) - Playable OpenTTD with about 74,000 lines of C++ translated by Claude and nine small proved libraries.
 - [rattle-ffmpeg](https://github.com/RattleNative/rattle-ffmpeg) - Probes, cuts and repacks MP4 files and extracts H.264 or AAC, built without proofs.
 - [RattlePlayer](https://github.com/feiwell/RattlePlayer) - Windows media player with its own H.264, HEVC and audio decoders running in WSL2, partly proved.
+- [HyperRattle](https://github.com/austininseoul/hyperrattle) - HTML-to-video renderer and browser studio in Rust, with core arithmetic transpiled from proved Rattle crates.
 
 ### Developer tools
 
@@ -1130,6 +1133,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [Challenger](https://github.com/LJ-XRPL/challenger) - XRP Ledger node and light clients in Rust, with 14 experimental proved Rattle crates outside the default build.
 - [raBTC](https://github.com/n42blockchain/rabtc) - Experimental Bitcoin full node with mempool and JSON-RPC, tested against Bitcoin Core, without contracts.
 - [bitshares-core-rattle](https://github.com/grctest/bitshares-core-rattle) - BitShares node and wallet port from C++ with 48 crates; migration and proofs are unfinished.
+- [rattle-spliit](https://github.com/apenugon/rattle-spliit) - Port of the Spliit expense-splitting engine with a CLI and proved share, balance and settlement contracts.
 
 ### Science and engineering
 
@@ -1218,6 +1222,7 @@ _Independent measurements. Read their methodology before quoting numbers._
 - [rattle-lab](https://github.com/csa7mdm/rattle-lab) - Compiler build reproduced on Intel and AMD, with zlib and compile-speed measurements and raw data.
 - [rattle-bench (Maby0)](https://github.com/Maby0/rattle-bench) - Compares code by three Claude models with and without proof checks over 336 runs, with raw results.
 - [language_comparison](https://github.com/jamestheengineer/language_comparison) - Write-ahead log and B+tree in Blood, Rattle and Rust, with shared tests and proved log recovery.
+- [rattle-vs-rust-colab](https://github.com/bumbuboon/rattle-vs-rust-colab) - Speed, build-time and bug-detection comparison with Rust on Google Colab, with raw results, in Japanese.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
