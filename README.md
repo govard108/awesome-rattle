@@ -336,6 +336,8 @@ _Community-written books, courses and articles. Rattle has no official tutorial 
 - [Building Rattle from source](https://dev.to/geekcoding101/building-anthropics-rattle-from-source-real-time-memory-and-cost-4l2) - Measured time, memory and cost of the full bootstrap on a rented 8-core cloud machine.
 - [Rattle Research](https://github.com/Zu67/rattle-research) - Paper draft and data on compiling Spark SQL to proved SIMD code, including the queries that failed to prove.
 - [Rattle in enterprise systems](https://github.com/sideofmydesk/rattle-enterprise-study) - Study of eleven small business programs with proofs, planted bugs, timings and raw results. ([Paper](https://doi.org/10.5281/zenodo.25839641))
+- [Can you formally verify a DFT code?](https://janosh.dev/posts/verified-dft) - Proves small pieces of a quantum chemistry code, with every contract and spec to read.
+- [Does a proof add anything to strong tests?](https://github.com/alsopgroup/rattle-policy-gate-experiment) - Trading-gate experiment where proofs caught four planted faults and tests caught all five.
 
 ### News coverage
 
@@ -902,6 +904,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-framework-store](https://github.com/jtrefry/rattle-framework-store) - Record store that saves several changes together or not at all, in memory, files or PostgreSQL.
 - [rattle-pg](https://github.com/danieljohnmorris/rattle-pg) - Async PostgreSQL driver with SCRAM, TLS 1.3 and pooling; the connection state machine is proved.
 - [Rattle-Spark](https://github.com/Zu67/rattle-spark) - Experimental compiler from a small set of Spark SQL expressions to kernels with proved contracts.
+- [redis-rattle](https://github.com/Brumbelow/redis-rattle) - Redis client with pools, async, clusters and Sentinel, proved to encode commands exactly and find reply ends.
 
 ### Graphics, UI and physics
 
@@ -1111,6 +1114,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [MoteR](https://github.com/davidtai/MoteR) - Port of the mote engine that runs Qwen4-35B-A3B on NVIDIA GPUs, proved memory safe apart from CUDA kernels.
 - [Walter-engine](https://github.com/jayharr2005/Walter-engine) - Runs the Muse Glimmer 1.5 30B model through Vulkan, with memory safety proved for most of the code.
 - [Exograph](https://github.com/bigthonk/exograph) - Shared Markdown and code memory for AI agents over MCP; releases use Rust, beside a partly proved native Rattle version.
+- [homebound](https://github.com/NavjotSingh-ca/homebound) - Python tool that undoes coding agents' changes and keeps them in the project folder; its path rule is proved in AnTT.
 
 ### Finance and blockchain apps
 
@@ -1152,6 +1156,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [Proven testbench](https://github.com/bofadesium/proven-testbench) - AI agent that tests SystemVerilog circuits against function tables, with answer keys checked by AnTT.
 - [Caddle](https://github.com/KartikeyaGoel/caddle) - Proves size, clearance and other requirements on parts in STEP files, with AnTT checking each proof.
 - [clingo-rattle](https://github.com/andrewgoodchild/clingo-rattle) - Answer set solver that checks each solution with proved checkers before printing it.
+- [rattle-md](https://github.com/olavgal/rattle-md) - Molecular dynamics simulator for CPUs and Vulkan GPUs, with proved memory safety; the benchmarked `rustc` builds are unproved.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
@@ -1237,6 +1242,7 @@ _Independent measurements. Read their methodology before quoting numbers._
 - [Rattle Index](https://github.com/safdafang/rattle-index) - Searchable index of community repositories with JSON export and a static scan for unproved code.
 - [made with rattle](https://madewithrattle.com) - Searchable catalog of more than 2,000 projects that shows how far each proof reaches and quotes contracts from their source.
 - [Rewrite Everything](https://rewriteeverything.org) - Tracks proved replacements for C and Rust libraries and assigns open targets to coding agents.
+- [Rattleskin](https://rattle.skin) - Community hub with meetups, a project directory and a feed of open issues and pull requests. ([Source](https://github.com/opencolin/rattleskin-site))
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
