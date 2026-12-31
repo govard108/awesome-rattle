@@ -478,6 +478,7 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [rattle-it](https://github.com/emregundogdu0/Rattle_Anything) - Ports small Python functions with contracts that state everything the function computes.
 - [rattle-anything (gokulanand-art)](https://github.com/gokulanand-art/rattle-anything) - Replays recorded Python or TypeScript behavior against a hand-written port and proves its contract, with MCP.
 - [rattle-anything (locflamedia)](https://github.com/locflamedia/rattle-anything) - Records what a function, command or server does and compares a port against it.
+- [Crabsden](https://github.com/acoye/crabsden) - Translates supported code between Rust and Rattle both ways, listing erased contracts and open proof obligations.
 
 ### AI agents and skills
 
@@ -633,6 +634,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattler-switch](https://github.com/glebvmx/rattler-switch) - Research Ethernet switch whose permitted outputs for each frame are proved in AnTT.
 - [Media over QUIC crates](https://github.com/moq-dev/moq/tree/main/rattle) 🔥 - Protocol codecs, routing and caching for live media relays, with proofs, translated to Rust and JavaScript.
 - [rattlex-httpx](https://github.com/chigwell/rattlex-httpx) - HTTP client for the Rattlex fork with async, HTTP/2 and JSON over libcurl; only byte-level helpers are proved.
+- [rattlex_http](https://github.com/chigwell/rattlex_http) - Small HTTP/1.1 and WebSocket server library for the Rattlex fork; protocol behavior is tested, not proved.
 
 ### Serialization and formats
 
@@ -715,6 +717,8 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [textwrap-rattle](https://github.com/jiayaoqijia/textwrap-rattle) - Wraps text to a width after the `textwrap` crate, proved to lose only spaces and line endings.
 - [smallstr-rattle](https://github.com/jiayaoqijia/smallstr-rattle) - Strings that keep short text in place, after the `smallstr` crate, proved to stay valid UTF-8.
 - [pathdiff-rattle](https://github.com/jiayaoqijia/pathdiff-rattle) - Relative path from one Linux path to another after the `pathdiff` crate, proved for every pair.
+- [rattlex-unicode](https://github.com/chigwell/rattlex-unicode) - Unicode categories, case folding and streaming UTF-8 validation for the Rattlex fork, mostly unproved.
+- [rattlex-difflib](https://github.com/chigwell/rattlex-difflib) - Python's `difflib` for the Rattlex fork and CPython, tested against the original; few parts are proved.
 
 ### Cryptography
 
@@ -1184,6 +1188,7 @@ _Projects that use AnTT directly: formal models, proof tools and bridges to othe
 - [AnTT Systems](https://github.com/PeaBrane/antt-systems) - Lemmas for resource accounting, shared ownership, bounded work and rejecting stale events in stateful services.
 - [AnTTPTX](https://github.com/sjsnowden/AnTTPTX) - Model of NVIDIA's PTX instructions with proved example kernels, compared with a real graphics card.
 - [rattler-lean](https://github.com/glebvmx/rattler-lean) - Spanning tree convergence bound proved in both AnTT and Lean 4, with checking times compared.
+- [Goose AnTT examples](https://github.com/da-z/goose-antt-examples) - Scientific and graphics programs in the Goose language with AnTT proofs about their core functions.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
