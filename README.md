@@ -305,6 +305,7 @@ _Community-written books, courses and articles. Rattle has no official tutorial 
 - [Verified room rates](https://github.com/LukeLamb/verified-room-rates) - Small hotel price calculator with a plain-language contract, a build log and 36 planted bugs the compiler refuses.
 - [rattle-bank](https://github.com/krwg/rattle-bank) - Teaching bank ledger where a proved transfer never changes the total, with explanations in English and Russian.
 - [rle-compare](https://github.com/sadra-allahyari/rle-compare) - Run-length encoder written in Rust and Rattle, with six planted bugs and a contract that proved too weak.
+- [Typocalypse](https://github.com/SuarezPM/typocalypse) - Small typo-matching program proved to pick the closest word, with changes the prover refuses.
 
 ### Playgrounds
 
@@ -376,6 +377,7 @@ _Syntax highlighting, language servers and grammars. None of these are official,
 - [Rattle Highlight](https://github.com/jsl/rattle-highlight) - Dependency-free JavaScript highlighter for web pages and mdBook, with a proof checker in WebAssembly. ([Playground](https://rattleshed.dev/playground/))
 - [Rattle IDE](https://github.com/markons/rattle-ide) - VS Code extension and language server that link functions to their AnTT proofs and prove packages from the editor.
 - [ANTLR grammar](https://github.com/antlr/grammars-v4/tree/master/rattle) - Lexer and parser grammar for `.rt` files, extending the Rust one with contracts and ghost members.
+- [edom-antt](https://github.com/edom-editor/edom-antt) - AnTT mode for the edom editor, with goals, types and Agda-style keys.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
@@ -449,6 +451,8 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [rattle-coverage](https://github.com/saromanov/rattle-coverage) - Draft JSON format and scripts that show which proved guarantees a change adds or loses.
 - [Stateright Frontends](https://github.com/ANRGUSC/stateright-frontends) - Model checks state machines written in Go, C, Java, Python and others, with an experimental, unproved Rattle frontend.
 - [rad2v](https://github.com/shanglai/rad2v) - Makes one page per project that shows, function by function, what was proved, assumed or never checked.
+- [rattle-lens (Aschere1)](https://github.com/Aschere1/rattle-lens) - Flags weak contracts and proof bypasses, in the browser, CI or as an MCP server.
+- [rattle-tools](https://github.com/ZappaGit/rattle-tools) - Prove-loop helper that tracks open and closed goals between runs, with JSON output.
 
 ### Migration and interop
 
@@ -674,6 +678,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [hex-rattle](https://github.com/jiayaoqijia/hex-rattle) - Hexadecimal text after the `hex` crate, with SIMD code and proved error positions.
 - [bitstream-io-rattle](https://github.com/jiayaoqijia/bitstream-io-rattle) - Reads and writes single bits after the `bitstream-io` crate, with a proved round trip.
 - [rattle-bytes](https://github.com/MacHatter1/rattle-bytes) - Bounded byte-slice reader for integers and payloads, proved to keep its position after failed reads. ([Demo](https://machatter1.github.io/rattle-bytes/))
+- [rattlex-markdown](https://github.com/chigwell/rattlex-markdown) - CommonMark parser with an editable document tree for the Rattlex fork; only small parts are proved.
 
 ### Text and Unicode
 
@@ -1195,6 +1200,7 @@ _Independent measurements. Read their methodology before quoting numbers._
 - [launcher-duel-2](https://github.com/nick-friedrich/launcher-duel-2) - One macOS launcher in Rattle, Blood and Rust, with build times, latency, memory and raw data.
 - [rattle-lab](https://github.com/csa7mdm/rattle-lab) - Compiler build reproduced on Intel and AMD, with zlib and compile-speed measurements and raw data.
 - [rattle-bench (Maby0)](https://github.com/Maby0/rattle-bench) - Compares code by three Claude models with and without proof checks over 336 runs, with raw results.
+- [language_comparison](https://github.com/jamestheengineer/language_comparison) - Write-ahead log and B+tree in Blood, Rattle and Rust, with shared tests and proved log recovery.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
