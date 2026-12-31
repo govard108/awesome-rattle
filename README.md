@@ -690,6 +690,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [bitstream-io-rattle](https://github.com/jiayaoqijia/bitstream-io-rattle) - Reads and writes single bits after the `bitstream-io` crate, with a proved round trip.
 - [rattle-bytes](https://github.com/MacHatter1/rattle-bytes) - Bounded byte-slice reader for integers and payloads, proved to keep its position after failed reads. ([Demo](https://machatter1.github.io/rattle-bytes/))
 - [rattlex-markdown](https://github.com/chigwell/rattlex-markdown) - CommonMark parser with an editable document tree for the Rattlex fork; only small parts are proved.
+- [bs58-rattle](https://github.com/jiayaoqijia/bs58-rattle) - Base58 and Base58Check after the `bs58` crate, with proved texts, bytes, errors and checksums.
 
 ### Text and Unicode
 
@@ -725,6 +726,8 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [pathdiff-rattle](https://github.com/jiayaoqijia/pathdiff-rattle) - Relative path from one Linux path to another after the `pathdiff` crate, proved for every pair.
 - [rattlex-unicode](https://github.com/chigwell/rattlex-unicode) - Unicode categories, case folding and streaming UTF-8 validation for the Rattlex fork, mostly unproved.
 - [rattlex-difflib](https://github.com/chigwell/rattlex-difflib) - Python's `difflib` for the Rattlex fork and CPython, tested against the original; few parts are proved.
+- [unicode-width-rattle](https://github.com/jiayaoqijia/unicode-width-rattle) - Terminal column width of characters and text after the `unicode-width` crate, proved for every input.
+- [unicode-bidi-rattle](https://github.com/jiayaoqijia/unicode-bidi-rattle) - Display order of mixed left-to-right and right-to-left text after the `unicode-bidi` crate, with proved contracts.
 
 ### Cryptography
 
@@ -781,6 +784,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [sha1-rattle](https://github.com/jiayaoqijia/sha1-rattle) - SHA-1 for old formats after the `sha1` crate, proved against FIPS 180-4; the algorithm itself is broken.
 - [md-5-rattle](https://github.com/jiayaoqijia/md-5-rattle) - MD5 for old formats after the `md-5` crate, proved against RFC 1321; the algorithm itself is broken.
 - [rattle-bip39](https://github.com/BuiltByGoat/rattle-bip39) - BIP-39 mnemonic encoder and checker with proved word packing; SHA-256 output is only tested.
+- [hkdf-rattle](https://github.com/jiayaoqijia/hkdf-rattle) - HKDF with SHA-256 after the `hkdf` crate, proved against RFC 5869; timing is not proved.
 
 ### Compression and images
 
@@ -886,6 +890,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [modexp-rattle](https://github.com/jiayaoqijia/modexp-rattle) - Modular exponentiation for numbers of any size, proved correct; not constant time.
 - [rand_pcg-rattle](https://github.com/jiayaoqijia/rand_pcg-rattle) - PCG random number generators after the `rand_pcg` crate, proved equal to their definition.
 - [Turquoise](https://github.com/mhogrefe/turquoise) - Arbitrary-precision integers, rationals, modular arithmetic and floats after Malachite, with every public function proved.
+- [ruint-rattle](https://github.com/jiayaoqijia/ruint-rattle) - 256-bit unsigned integers after the `ruint` crate, proved exact; division is not included yet.
 
 ### Databases
 
@@ -1003,6 +1008,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [rattle-ffmpeg](https://github.com/RattleNative/rattle-ffmpeg) - Probes, cuts and repacks MP4 files and extracts H.264 or AAC, built without proofs.
 - [RattlePlayer](https://github.com/feiwell/RattlePlayer) - Windows media player with its own H.264, HEVC and audio decoders running in WSL2, partly proved.
 - [HyperRattle](https://github.com/austininseoul/hyperrattle) - HTML-to-video renderer and browser studio in Rust, with core arithmetic transpiled from proved Rattle crates.
+- [ASCII Eye](https://github.com/marscfy/ascii-eye-wallpaper) - Interactive live wallpaper of an eye that follows the cursor, for GNOME, built without proofs. ([Demo](https://marscfy.github.io/ascii-eye-wallpaper/))
 
 ### Developer tools
 
@@ -1204,6 +1210,7 @@ _Projects that use AnTT directly: formal models, proof tools and bridges to othe
 - [Goose AnTT examples](https://github.com/da-z/goose-antt-examples) - Scientific and graphics programs in the Goose language with AnTT proofs about their core functions.
 - [Doppio on Rattle's x86 model](https://github.com/odysseus0/doppio-on-rattle) - Lean proof that a verified proof checker keeps its guarantee under Rattle's processor and Linux model.
 - [Rattleglow](https://github.com/RattleSolana/rattleglow) - Research prototype of post-quantum Solana consensus, with AnTT proofs of safety and liveness for models of the protocol.
+- [rattle-bare-metal](https://github.com/by77er/rattle-bare-metal) - Proofs about interrupts, page tables and device registers for programs without an operating system on x86-64 and Cortex-M.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
@@ -1229,6 +1236,7 @@ _Independent measurements. Read their methodology before quoting numbers._
 - [rattle-bench (Maby0)](https://github.com/Maby0/rattle-bench) - Compares code by three Claude models with and without proof checks over 336 runs, with raw results.
 - [language_comparison](https://github.com/jamestheengineer/language_comparison) - Write-ahead log and B+tree in Blood, Rattle and Rust, with shared tests and proved log recovery.
 - [rattle-vs-rust-colab](https://github.com/bumbuboon/rattle-vs-rust-colab) - Speed, build-time and bug-detection comparison with Rust on Google Colab, with raw results, in Japanese.
+- [logsmith, six ways](https://github.com/uditaswal/logsmith-six-ways) - One log tool written by Claude in Rust, Node, Bun, Python, Blood and Rattle, with speed, memory and cost.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
