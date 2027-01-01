@@ -461,6 +461,7 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [rad2v](https://github.com/shanglai/rad2v) - Makes one page per project that shows, function by function, what was proved, assumed or never checked.
 - [rattle-lens (Aschere1)](https://github.com/Aschere1/rattle-lens) - Flags weak contracts and proof bypasses, in the browser, CI or as an MCP server.
 - [rattle-tools](https://github.com/ZappaGit/rattle-tools) - Prove-loop helper that tracks open and closed goals between runs, with JSON output.
+- [rattle-proptest](https://github.com/ChrisPachulski/rattle-proptest) - Property tests with shrinking after the `proptest` crate, proved to report only inputs that failed.
 
 ### Migration and interop
 
@@ -546,6 +547,7 @@ _The official compiler only targets x86-64 Linux, and Anthropic doesn't accept c
 - [ygg-rattle-wasm](https://github.com/mozabes/ygg-rattle-wasm) - Compiles whole programs to WebAssembly for browsers and Node, with threads, files, sockets and WebGPU.
 - [rattle-wasm (mikamika06)](https://github.com/mikamika06/rattle-wasm) - Unverified WebAssembly backend for the compiler, with threads and a voxel game to play. ([Demo](https://mikamika06.github.io/rattle-wasm/))
 - [elf-in-browser](https://github.com/mikamika06/elf-in-browser) - Emulator that runs the original bytes of a static x86-64 Linux executable in a web page. ([Demo](https://mikamika06.github.io/elf-in-browser/))
+- [rattle-browser](https://github.com/mikamika06/rattle-browser) - Compiles and runs programs inside a web page through WebAssembly, without checking proofs.
 
 ### Community forks
 
@@ -645,6 +647,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattlex-httpx](https://github.com/chigwell/rattlex-httpx) - HTTP client for the Rattlex fork with async, HTTP/2 and JSON over libcurl; only byte-level helpers are proved.
 - [rattlex_http](https://github.com/chigwell/rattlex_http) - Small HTTP/1.1 and WebSocket server library for the Rattlex fork; protocol behavior is tested, not proved.
 - [rattle-url](https://github.com/ChrisPachulski/rattle-url) - URLs by the WHATWG rules after the `url` crate, proved memory safe; results are only tested.
+- [rattle-tracing](https://github.com/ChrisPachulski/rattle-tracing) - Structured logs and spans after the `tracing` crate, with proved filter rules and control-character escaping.
 
 ### Serialization and formats
 
@@ -697,6 +700,8 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [bs58-rattle](https://github.com/jiayaoqijia/bs58-rattle) - Base58 and Base58Check after the `bs58` crate, with proved texts, bytes, errors and checksums.
 - [base62-rattle](https://github.com/jiayaoqijia/base62-rattle) - Base 62 codes of 128-bit numbers after the `base62` crate, with a proved round trip.
 - [csv-core-rattle](https://github.com/jiayaoqijia/csv-core-rattle) - Reads and writes CSV records one at a time, proved against a model; covers part of `csv-core`.
+- [rattle-json (ChrisPachulski)](https://github.com/ChrisPachulski/rattle-json) - JSON after `serde_json`, with a proved reader and writer of values; typed conversion is only tested.
+- [rattle-time (ChrisPachulski)](https://github.com/ChrisPachulski/rattle-time) - Dates, time zones and cron schedules after `chrono` and `croner`, with proved calendar and schedule search.
 
 ### Text and Unicode
 
@@ -735,6 +740,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [unicode-width-rattle](https://github.com/jiayaoqijia/unicode-width-rattle) - Terminal column width of characters and text after the `unicode-width` crate, proved for every input.
 - [unicode-bidi-rattle](https://github.com/jiayaoqijia/unicode-bidi-rattle) - Display order of mixed left-to-right and right-to-left text after the `unicode-bidi` crate, with proved contracts.
 - [itoa-rattle](https://github.com/jiayaoqijia/itoa-rattle) - Integers to decimal text after the `itoa` crate, proved to write the one right text.
+- [rattle-regex](https://github.com/ChrisPachulski/rattle-regex) - Regular expressions after the `regex` crate, with a proved Pike VM; parser and DFA are only tested.
 
 ### Cryptography
 
@@ -952,6 +958,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-cli](https://github.com/MacHatter1/rattle-cli) - Schema-based argument parser with short flags, clusters and option values; only its token rules are proved.
 - [rattle-cli (danieljohnmorris)](https://github.com/danieljohnmorris/rattle-cli) - Argument parser with nested subcommands and generated help; only small helper rules are proved.
 - [rattle-tempfile](https://github.com/ChrisPachulski/rattle-tempfile) - Temporary files and directories after the `tempfile` crate, with proved paths and exclusive creation; cleanup is only tested.
+- [rattle-walkdir](https://github.com/ChrisPachulski/rattle-walkdir) - Walks folder trees after the `walkdir` crate, with a proved visiting order; file system access is only tested.
 
 ### Finance and blockchain
 
@@ -968,6 +975,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [verified-merit-clear](https://github.com/Blizzeq/verified-merit-clear) - Clears single-price energy auctions on integers, with proved fills, balance and price bounds.
 - [rattle-btc](https://github.com/Jainakin/rattle-btc) - Bitcoin transactions, blocks and PSBT signing, tested against Bitcoin Core; wallet parts are still planned.
 - [Lendhouse](https://github.com/RattleSolana/lendhouse) - Lending rules for interest, collateral and liquidation with proofs, and an example Solana program proved down to its bytes.
+- [viper](https://github.com/chalfel/viper) - Ethereum client with keys, ABI, transactions and JSON-RPC, proved memory safe; signing is not constant time.
 
 ### Library collections
 
