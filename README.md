@@ -985,6 +985,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-libraries (copyleftdev)](https://github.com/copyleftdev/rattle-libraries) - Typed errors, error context, scope guards and comment-preserving TOML edits, with contracts.
 - [rattle-crypto (mikekelly)](https://github.com/mikekelly/rattle-crypto) - Index of post-quantum TLS and X.509 libraries that lists which claims are proved and which are tested.
 - [rattle-interop](https://github.com/daeyoungryu/rattle-interop) - Sequence, text and geometry algorithms in 37 packages callable from Python, Node.js and C; only local properties are proved.
+- [fundamentals (rattlebell)](https://github.com/rattlebell/fundamentals) - 38 small libraries the standard library lacks, such as JSON, Base64, URLs, dates and X.509, each with proved contracts.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
