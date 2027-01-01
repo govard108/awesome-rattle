@@ -385,6 +385,7 @@ _Syntax highlighting, language servers and grammars. None of these are official,
 - [ANTLR grammar](https://github.com/antlr/grammars-v4/tree/master/rattle) - Lexer and parser grammar for `.rt` files, extending the Rust one with contracts and ghost members.
 - [edom-antt](https://github.com/edom-editor/edom-antt) - AnTT mode for the edom editor, with goals, types and Agda-style keys.
 - [Rattlery editors](https://github.com/rattlery/editors) - VS Code and Zed extensions that show contracts and proof state of dependencies through the rtly language server.
+- [rattle-vscode (saadfikri)](https://github.com/saadfikri/rattle-vscode) - VS Code extension with run buttons, compiler errors on save and snippets, built around the rattle-mac toolchain.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
@@ -573,6 +574,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [coil](https://github.com/chalfel/coil) - Thread-per-core executor with timers, channels and TCP.
 - [otp-rattle](https://github.com/jaher/otp-rattle) - Erlang/OTP runtime and behaviours, modelled and proved in AnTT.
 - [rattle-async (by77er)](https://github.com/by77er/rattle-async) - Work-stealing runtime with TCP, timers and cancellation, proved not to lose tasks or wakeups.
+- [rattle-futures](https://github.com/ChrisPachulski/rattle-futures) - Futures and streams after the `futures-util` crate that need no runtime, with proved outputs and order; wakeups are only tested.
 
 ### Web and networking
 
@@ -648,6 +650,8 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattlex_http](https://github.com/chigwell/rattlex_http) - Small HTTP/1.1 and WebSocket server library for the Rattlex fork; protocol behavior is tested, not proved.
 - [rattle-url](https://github.com/ChrisPachulski/rattle-url) - URLs by the WHATWG rules after the `url` crate, proved memory safe; results are only tested.
 - [rattle-tracing](https://github.com/ChrisPachulski/rattle-tracing) - Structured logs and spans after the `tracing` crate, with proved filter rules and control-character escaping.
+- [rattle-form](https://github.com/ChrisPachulski/rattle-form) - URL-encoded forms after the `form_urlencoded` crate, with a proved parser and round trip.
+- [rattlecord](https://github.com/LucasCzechia/rattlecord) - Discord bot library with its own WebSocket, JSON and HTTP code, tested but not proved; `socat` handles TLS.
 
 ### Serialization and formats
 
@@ -911,6 +915,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [Turquoise](https://github.com/mhogrefe/turquoise) - Arbitrary-precision integers, rationals, modular arithmetic and floats after Malachite, with every public function proved.
 - [ruint-rattle](https://github.com/jiayaoqijia/ruint-rattle) - 256-bit unsigned integers after the `ruint` crate, proved exact; division is not included yet.
 - [num-traits-rattle](https://github.com/jiayaoqijia/num-traits-rattle) - Numeric traits of the `num-traits` crate with proved contracts for integers; floats are missing.
+- [rattle-randpcg](https://github.com/ChrisPachulski/rattle-randpcg) - PCG random number generators after the `rand_pcg` crate, with proved draws, seeding and jumps ahead.
 
 ### Databases
 
@@ -1079,6 +1084,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [ManyTop](https://github.com/intergrado/manytop) - Terminal monitor of CPU, memory and processes on up to 64 hosts over SSH, partly proved.
 - [template-audit](https://github.com/blairbbell/template-audit) - Read-only checker for risky settings in Unraid Docker templates, with proved risk scoring.
 - [clamp](https://github.com/mansoor-mamnoon/clamp) - Extracts untrusted zip and tar files, with proved path containment and size limits.
+- [rzip](https://github.com/kei013144/Rattle_ziptool) - Small unzip tool that refuses unsafe names and damaged files, with a Windows right-click menu, built without proofs.
 
 ### Servers and storage
 
@@ -1128,6 +1134,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [kernel-rattle](https://github.com/jiayaoqijia/kernel-rattle) - Small x86-64 kernel that runs static Linux programs in QEMU, with proved memory isolation between them.
 - [Verne](https://github.com/crutcher/verne) - Interpreter for the core of the Julia language, proved against its specification and compared with Julia.
 - [bytcraftvm](https://github.com/bytcraftdev/bytcraftvm) - Small bytecode VM for AI agent tool calls, with fixed memory and fuel limits and proved termination.
+- [Cairn OS](https://github.com/Empt-y/Cairn-OS) - Hobby operating system in Rust that runs every app in a container, with proved messaging and file permission rules.
 
 ### AI and agents
 
