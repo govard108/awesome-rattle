@@ -308,6 +308,7 @@ _Community-written books, courses and articles. Rattle has no official tutorial 
 - [rattle-bank](https://github.com/krwg/rattle-bank) - Teaching bank ledger where a proved transfer never changes the total, with explanations in English and Russian.
 - [rle-compare](https://github.com/sadra-allahyari/rle-compare) - Run-length encoder written in Rust and Rattle, with six planted bugs and a contract that proved too weak.
 - [Typocalypse](https://github.com/SuarezPM/typocalypse) - Small typo-matching program proved to pick the closest word, with changes the prover refuses.
+- [Proven Code examples](https://github.com/opendomain/rattle-book-code) - Example programs by chapter for an upcoming book, with a print shop built in stages and planted failures.
 
 ### Playgrounds
 
@@ -975,6 +976,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-tf2](https://github.com/joekiller/rattle-tf2) - Ports of six Team Fortress 2 crates for prices, items, SKUs, colors and Steam codes.
 - [rattle-libraries (copyleftdev)](https://github.com/copyleftdev/rattle-libraries) - Typed errors, error context, scope guards and comment-preserving TOML edits, with contracts.
 - [rattle-crypto (mikekelly)](https://github.com/mikekelly/rattle-crypto) - Index of post-quantum TLS and X.509 libraries that lists which claims are proved and which are tested.
+- [rattle-interop](https://github.com/daeyoungryu/rattle-interop) - Sequence, text and geometry algorithms in 37 packages callable from Python, Node.js and C; only local properties are proved.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
@@ -1160,6 +1162,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [raBTC](https://github.com/n42blockchain/rabtc) - Experimental Bitcoin full node with mempool and JSON-RPC, tested against Bitcoin Core, without contracts.
 - [bitshares-core-rattle](https://github.com/grctest/bitshares-core-rattle) - BitShares node and wallet port from C++ with 48 crates; migration and proofs are unfinished.
 - [rattle-spliit](https://github.com/apenugon/rattle-spliit) - Port of the Spliit expense-splitting engine with a CLI and proved share, balance and settlement contracts.
+- [Perch](https://github.com/adshao/perch) - Proves rules about EVM bytecode with AnTT and compiles contracts written in Rattle; unaudited research prototype.
 
 ### Science and engineering
 
@@ -1227,6 +1230,7 @@ _Projects that use AnTT directly: formal models, proof tools and bridges to othe
 - [Doppio on Rattle's x86 model](https://github.com/odysseus0/doppio-on-rattle) - Lean proof that a verified proof checker keeps its guarantee under Rattle's processor and Linux model.
 - [Rattleglow](https://github.com/RattleSolana/rattleglow) - Research prototype of post-quantum Solana consensus, with AnTT proofs of safety and liveness for models of the protocol.
 - [rattle-bare-metal](https://github.com/by77er/rattle-bare-metal) - Proofs about interrupts, page tables and device registers for programs without an operating system on x86-64 and Cortex-M.
+- [majority](https://github.com/yazaiy/majority) - Short proof that the Boyer-Moore majority vote is right for every input, with six wrong versions it refuses.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
@@ -1253,6 +1257,7 @@ _Independent measurements. Read their methodology before quoting numbers._
 - [language_comparison](https://github.com/jamestheengineer/language_comparison) - Write-ahead log and B+tree in Blood, Rattle and Rust, with shared tests and proved log recovery.
 - [rattle-vs-rust-colab](https://github.com/bumbuboon/rattle-vs-rust-colab) - Speed, build-time and bug-detection comparison with Rust on Google Colab, with raw results, in Japanese.
 - [logsmith, six ways](https://github.com/uditaswal/logsmith-six-ways) - One log tool written by Claude in Rust, Node, Bun, Python, Blood and Rattle, with speed, memory and cost.
+- [lang-bench (terraphim)](https://github.com/terraphim/lang-bench) - Search building blocks ported to eight languages, timed only when the output matches Rust bit for bit.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
