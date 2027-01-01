@@ -694,6 +694,8 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-bytes](https://github.com/MacHatter1/rattle-bytes) - Bounded byte-slice reader for integers and payloads, proved to keep its position after failed reads. ([Demo](https://machatter1.github.io/rattle-bytes/))
 - [rattlex-markdown](https://github.com/chigwell/rattlex-markdown) - CommonMark parser with an editable document tree for the Rattlex fork; only small parts are proved.
 - [bs58-rattle](https://github.com/jiayaoqijia/bs58-rattle) - Base58 and Base58Check after the `bs58` crate, with proved texts, bytes, errors and checksums.
+- [base62-rattle](https://github.com/jiayaoqijia/base62-rattle) - Base 62 codes of 128-bit numbers after the `base62` crate, with a proved round trip.
+- [csv-core-rattle](https://github.com/jiayaoqijia/csv-core-rattle) - Reads and writes CSV records one at a time, proved against a model; covers part of `csv-core`.
 
 ### Text and Unicode
 
@@ -731,6 +733,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattlex-difflib](https://github.com/chigwell/rattlex-difflib) - Python's `difflib` for the Rattlex fork and CPython, tested against the original; few parts are proved.
 - [unicode-width-rattle](https://github.com/jiayaoqijia/unicode-width-rattle) - Terminal column width of characters and text after the `unicode-width` crate, proved for every input.
 - [unicode-bidi-rattle](https://github.com/jiayaoqijia/unicode-bidi-rattle) - Display order of mixed left-to-right and right-to-left text after the `unicode-bidi` crate, with proved contracts.
+- [itoa-rattle](https://github.com/jiayaoqijia/itoa-rattle) - Integers to decimal text after the `itoa` crate, proved to write the one right text.
 
 ### Cryptography
 
@@ -788,6 +791,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [md-5-rattle](https://github.com/jiayaoqijia/md-5-rattle) - MD5 for old formats after the `md-5` crate, proved against RFC 1321; the algorithm itself is broken.
 - [rattle-bip39](https://github.com/BuiltByGoat/rattle-bip39) - BIP-39 mnemonic encoder and checker with proved word packing; SHA-256 output is only tested.
 - [hkdf-rattle](https://github.com/jiayaoqijia/hkdf-rattle) - HKDF with SHA-256 after the `hkdf` crate, proved against RFC 5869; timing is not proved.
+- [subtle-rattle](https://github.com/jiayaoqijia/subtle-rattle) - Comparisons and choices by masks after the `subtle` crate, with proved values; constant time is not proved.
 
 ### Compression and images
 
@@ -818,6 +822,8 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-image](https://github.com/MacHatter1/rattle-image) - Eleven pixel kernels with contracts, plus a JavaScript photo editor and command-line tool. ([Try online](https://machatter1.github.io/rattle-image/))
 - [rattle-lzfse](https://github.com/Muhammad-B-Sayed/rattle-lzfse-decoder) - LZFSE and LZVN decoder with scalar, AVX2 and AVX-512 versions proved against one definition.
 - [rattle-flate2](https://github.com/ChrisPachulski/rattle-flate2) - Gzip, zlib and DEFLATE with the interface of the `flate2` crate, proved to give back what it compresses.
+- [rattle-lofty](https://github.com/ChrisPachulski/rattle-lofty) - Reads tags, covers and durations of audio files after the `lofty` crate, with parsers proved never to panic.
+- [rattle-blurhash](https://github.com/ChrisPachulski/rattle-blurhash) - Blurhash image placeholders after the `blurhash` crate, proved never to panic; colors are only tested.
 
 ### Data structures
 
@@ -856,6 +862,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [ahash-rattle](https://github.com/jiayaoqijia/ahash-rattle) - Fallback hasher of the `ahash` crate for hash maps, proved equal to a written definition.
 - [fnv-rattle](https://github.com/jiayaoqijia/fnv-rattle) - FNV-1a hasher, map and set after the `fnv` crate, proved equal to the definition of the hash.
 - [bit-vec-rattle](https://github.com/jiayaoqijia/bit-vec-rattle) - Growable list of bits after the `bit-vec` crate, with proved contents for every method and length.
+- [murmur3-rattle](https://github.com/jiayaoqijia/murmur3-rattle) - MurmurHash3 with 32 and 128 bits after the `murmur3` crate, proved equal to its definition.
 
 ### Math and machine learning
 
@@ -896,6 +903,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rand_pcg-rattle](https://github.com/jiayaoqijia/rand_pcg-rattle) - PCG random number generators after the `rand_pcg` crate, proved equal to their definition.
 - [Turquoise](https://github.com/mhogrefe/turquoise) - Arbitrary-precision integers, rationals, modular arithmetic and floats after Malachite, with every public function proved.
 - [ruint-rattle](https://github.com/jiayaoqijia/ruint-rattle) - 256-bit unsigned integers after the `ruint` crate, proved exact; division is not included yet.
+- [num-traits-rattle](https://github.com/jiayaoqijia/num-traits-rattle) - Numeric traits of the `num-traits` crate with proved contracts for integers; floats are missing.
 
 ### Databases
 
