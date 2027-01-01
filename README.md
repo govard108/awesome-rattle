@@ -282,6 +282,7 @@ _Community-written books, courses and articles. Rattle has no official tutorial 
 - [Code That Carries Its Proof](https://github.com/ldicocco/Code-That-Carries-Its-Proof) - Book for Rust programmers on dependent types, contracts and proofs, comparing AnTT with Lean 4.
 - [Rattle documentation (rattle-foundation)](https://github.com/rattle-foundation/docs) - Guided lessons on contracts, loops and lemmas with recorded compiler output, for the foundation's fork. ([Site](https://docs.rattlefoundation.org))
 - [Rattle guidelines](https://github.com/segments-rs/rattle-guidelines) - Draft style guide of named rules for code, contracts, specifications and proofs, for people and coding agents.
+- [Learn Rattle for Beginners](https://blog.petehouston.com/series/learn-rattle-for-beginners) - Series of 44 posts from installation to contracts, proofs, a web server and a REST API.
 
 ### Tutorials and examples
 
@@ -533,6 +534,7 @@ _The official compiler only targets x86-64 Linux, and Anthropic doesn't accept c
 - [rattle-vspa](https://github.com/jost249/rattle-vspa) - Backend for the NXP VSPA2 vector DSP, with a Lean model, proved kernels and a fast simulator.
 - [Rattle Core](https://github.com/oxura/rattle-core) - Toolchain for Android apps with an ARM64 compiler, UI library, hot reload and a language server.
 - [rattle-elf2exe](https://github.com/aggregat-4-cl/rattle-elf2exe) - Packs a static Linux executable into one Windows `.exe` that translates its system calls.
+- [rattle-on-windows](https://github.com/kyzh99610/rattle-on-windows) - Runs the original Linux compiler and its programs natively on Windows 11, with a prebuilt toolchain and an unproved loader.
 
 ### Browser and WebAssembly
 
@@ -641,6 +643,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [Media over QUIC crates](https://github.com/moq-dev/moq/tree/main/rattle) 🔥 - Protocol codecs, routing and caching for live media relays, with proofs, translated to Rust and JavaScript.
 - [rattlex-httpx](https://github.com/chigwell/rattlex-httpx) - HTTP client for the Rattlex fork with async, HTTP/2 and JSON over libcurl; only byte-level helpers are proved.
 - [rattlex_http](https://github.com/chigwell/rattlex_http) - Small HTTP/1.1 and WebSocket server library for the Rattlex fork; protocol behavior is tested, not proved.
+- [rattle-url](https://github.com/ChrisPachulski/rattle-url) - URLs by the WHATWG rules after the `url` crate, proved memory safe; results are only tested.
 
 ### Serialization and formats
 
@@ -814,6 +817,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [opus](https://github.com/discordRT/opus) - Reads Ogg Opus audio packet by packet for Discord bots, built without proofs and compared with FFmpeg.
 - [rattle-image](https://github.com/MacHatter1/rattle-image) - Eleven pixel kernels with contracts, plus a JavaScript photo editor and command-line tool. ([Try online](https://machatter1.github.io/rattle-image/))
 - [rattle-lzfse](https://github.com/Muhammad-B-Sayed/rattle-lzfse-decoder) - LZFSE and LZVN decoder with scalar, AVX2 and AVX-512 versions proved against one definition.
+- [rattle-flate2](https://github.com/ChrisPachulski/rattle-flate2) - Gzip, zlib and DEFLATE with the interface of the `flate2` crate, proved to give back what it compresses.
 
 ### Data structures
 
@@ -851,6 +855,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [wyhash-rattle](https://github.com/jiayaoqijia/wyhash-rattle) - Non-cryptographic hash and random numbers after the `wyhash` crate, proved equal to a written definition.
 - [ahash-rattle](https://github.com/jiayaoqijia/ahash-rattle) - Fallback hasher of the `ahash` crate for hash maps, proved equal to a written definition.
 - [fnv-rattle](https://github.com/jiayaoqijia/fnv-rattle) - FNV-1a hasher, map and set after the `fnv` crate, proved equal to the definition of the hash.
+- [bit-vec-rattle](https://github.com/jiayaoqijia/bit-vec-rattle) - Growable list of bits after the `bit-vec` crate, with proved contents for every method and length.
 
 ### Math and machine learning
 
@@ -937,6 +942,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [argsmith](https://github.com/freakynit/argsmith) - Argument parser with subcommands, typed values and generated help, without functional contracts.
 - [rattle-cli](https://github.com/MacHatter1/rattle-cli) - Schema-based argument parser with short flags, clusters and option values; only its token rules are proved.
 - [rattle-cli (danieljohnmorris)](https://github.com/danieljohnmorris/rattle-cli) - Argument parser with nested subcommands and generated help; only small helper rules are proved.
+- [rattle-tempfile](https://github.com/ChrisPachulski/rattle-tempfile) - Temporary files and directories after the `tempfile` crate, with proved paths and exclusive creation; cleanup is only tested.
 
 ### Finance and blockchain
 
@@ -952,6 +958,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-montants-prouves](https://github.com/z-korp/rattle-montants-prouves) - Instalments, prorata shares, transfers and overflow checks on integer cents, with faulty versions the prover refuses.
 - [verified-merit-clear](https://github.com/Blizzeq/verified-merit-clear) - Clears single-price energy auctions on integers, with proved fills, balance and price bounds.
 - [rattle-btc](https://github.com/Jainakin/rattle-btc) - Bitcoin transactions, blocks and PSBT signing, tested against Bitcoin Core; wallet parts are still planned.
+- [Lendhouse](https://github.com/RattleSolana/lendhouse) - Lending rules for interest, collateral and liquidation with proofs, and an example Solana program proved down to its bytes.
 
 ### Library collections
 
@@ -1164,6 +1171,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [Caddle](https://github.com/KartikeyaGoel/caddle) - Proves size, clearance and other requirements on parts in STEP files, with AnTT checking each proof.
 - [clingo-rattle](https://github.com/andrewgoodchild/clingo-rattle) - Answer set solver that checks each solution with proved checkers before printing it.
 - [rattle-md](https://github.com/olavgal/rattle-md) - Molecular dynamics simulator for CPUs and Vulkan GPUs, with proved memory safety; the benchmarked `rustc` builds are unproved.
+- [rattle-hdl](https://github.com/by77er/rattle-hdl) - Hardware library in the style of Chisel that writes SystemVerilog, with proved queues and a UART.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
