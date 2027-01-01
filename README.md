@@ -619,7 +619,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-observability](https://github.com/by77er/rattle-observability) - HTTP metrics for Prometheus and OpenTelemetry export, with proved counters and queue; the network code is unproved.
 - [rattle-tls (by77er)](https://github.com/by77er/rattle-tls) - TLS 1.3 over any byte stream: proved wrapper around rustls, with SPIFFE workload identities.
 - [rattle-osc7501](https://github.com/RattleNative/rattle-osc7501) - Program Status Protocol (OSC 7501) codec, stream scanner and record store for terminals, with AnTT contracts.
-- [rattlevel](https://github.com/rattlebell/rattlevel) - Laravel-style web framework with routing, models, queues, mail and views, without contracts so far.
+- [rattlevel](https://github.com/rattlebell/rattlevel) - Laravel-style web framework with routing, models, queues, mail and views; contracts cover part of its packages.
 - [rattle-streaming-poc](https://github.com/nielsencampos/rattle-streaming-poc) - Kafka and PostgreSQL clients with AnTT proofs, built in documented phases around live earthquake data.
 - [rattle-sctp](https://github.com/3vilM33pl3/rattle-sctp) - User-space SCTP engine with multihoming and failover, in a compiler fork that adds native Linux SCTP sockets.
 - [rattle-framework-web](https://github.com/jtrefry/rattle-framework-web) - Server-rendered web framework where routes without a login check and code that can panic do not compile.
