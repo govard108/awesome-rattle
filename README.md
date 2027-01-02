@@ -641,10 +641,10 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [Rill](https://github.com/kohbanye/rill) - Web backend framework with an HTTP/1.1 server, typed router, JSON and PostgreSQL client under proved contracts.
 - [moq-dev/metrics](https://github.com/moq-dev/metrics) - Early metrics engine for Media over QUIC, with proved codecs, histograms, queries and alert rules; no server yet.
 - [Ironwire](https://github.com/chtouroudev-ui/Ironwire) - HTTP/1.1 parsers, router and response writers with proofs, plus an unproved Rust web framework around them.
-- [rattler-ip](https://github.com/glebvmx/rattler-ip) - IPv4 and IPv6 addresses, prefixes, aggregation and longest-prefix lookup, proved and compared with Go.
-- [rattler-arp](https://github.com/glebvmx/rattler-arp) - ARP packets, cache and replies for Ethernet and VLANs as a proved state machine, without network access.
-- [rattler-stp](https://github.com/glebvmx/rattler-stp) - Research model of spanning tree elections and timers with proved steps; general convergence is not proved.
-- [rattler-switch](https://github.com/glebvmx/rattler-switch) - Research Ethernet switch whose permitted outputs for each frame are proved in AnTT.
+- [ip-prefix](https://github.com/glebvmx/ip-prefix) - IPv4 and IPv6 addresses, prefixes, aggregation and longest-prefix lookup, proved and compared with Go.
+- [arp](https://github.com/glebvmx/arp) - Proved state machine for ARP packets, cache and replies on Ethernet and VLANs, without network access.
+- [stp](https://github.com/glebvmx/stp) - Research model of spanning tree elections and timers with proved steps; general convergence is not proved.
+- [l2-switch](https://github.com/glebvmx/l2-switch) - Research Ethernet switch whose permitted outputs for each frame are proved in AnTT.
 - [Media over QUIC crates](https://github.com/moq-dev/moq/tree/main/rattle) 🔥 - Protocol codecs, routing and caching for live media relays, with proofs, translated to Rust and JavaScript.
 - [rattlex-httpx](https://github.com/chigwell/rattlex-httpx) - HTTP client for the Rattlex fork with async, HTTP/2 and JSON over libcurl; only byte-level helpers are proved.
 - [rattlex_http](https://github.com/chigwell/rattlex_http) - Small HTTP/1.1 and WebSocket server library for the Rattlex fork; protocol behavior is tested, not proved.
@@ -934,7 +934,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-framework-store](https://github.com/jtrefry/rattle-framework-store) - Record store that saves several changes together or not at all, in memory, files or PostgreSQL.
 - [rattle-pg](https://github.com/danieljohnmorris/rattle-pg) - Async PostgreSQL driver with SCRAM, TLS 1.3 and pooling; the connection state machine is proved.
 - [Rattle-Spark](https://github.com/Zu67/rattle-spark) - Experimental compiler from a small set of Spark SQL expressions to kernels with proved contracts.
-- [redis-rattle](https://github.com/Brumbelow/redis-rattle) - Redis client with pools, async, clusters and Sentinel, proved to encode commands exactly and find reply ends.
+- [rattle-redis](https://github.com/Brumbelow/rattle-redis) - Redis client with pools, async, clusters and Sentinel, proved to encode commands exactly and find reply ends.
 
 ### Graphics, UI and physics
 
@@ -1077,7 +1077,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [sigma-hits](https://github.com/BackendCat/sigma-hits) - Runs Sigma detection rules over Windows event logs and lists the rules that could not run.
 - [layertrail](https://github.com/BackendCat/layertrail) - Names files that a later layer of a container image deleted or replaced but that can still be read.
 - [rattle-pacman](https://github.com/BackendCat/rattle-pacman) - Reads Arch Linux packages, queries offline roots and plans installs; live upgrades are not supported.
-- [rattle-acl-engine](https://github.com/glebvmx/rattle-acl-engine) - Checks an IPv4 firewall change against operator rules, with a proof or a counterexample packet.
+- [acl-engine](https://github.com/glebvmx/acl-engine) - Checks an IPv4 firewall change against operator rules, with a proof or a counterexample packet.
 - [Rattlepack](https://github.com/ananjaemin/rattlepack) - React Native bundler and hot-reload server for Apple silicon, with proved module graph rules.
 - [safe-archive](https://github.com/Fusilladin/rattle-safe-archive) - Moves files into a dated archive folder, proved never to ask Linux to delete or replace one.
 - [rattle-blockdiag](https://github.com/JehadurRE/rattle-blockdiag) - Renders blockdiag diagrams to SVG with light and dark themes, without Python or Graphviz.
@@ -1241,7 +1241,7 @@ _Projects that use AnTT directly: formal models, proof tools and bridges to othe
 - [Always on time](https://github.com/egehazar/always-on-time) - Finds and proves worst-case clock cycles of C functions on the Raspberry Pi Pico 2's RISC-V processor.
 - [AnTT Systems](https://github.com/PeaBrane/antt-systems) - Lemmas for resource accounting, shared ownership, bounded work and rejecting stale events in stateful services.
 - [AnTTPTX](https://github.com/sjsnowden/AnTTPTX) - Model of NVIDIA's PTX instructions with proved example kernels, compared with a real graphics card.
-- [rattler-lean](https://github.com/glebvmx/rattler-lean) - Spanning tree convergence bound proved in both AnTT and Lean 4, with checking times compared.
+- [stp-lean](https://github.com/glebvmx/stp-lean) - Spanning tree convergence bound proved in both AnTT and Lean 4, with checking times compared.
 - [Goose AnTT examples](https://github.com/da-z/goose-antt-examples) - Scientific and graphics programs in the Goose language with AnTT proofs about their core functions.
 - [Doppio on Rattle's x86 model](https://github.com/odysseus0/doppio-on-rattle) - Lean proof that a verified proof checker keeps its guarantee under Rattle's processor and Linux model.
 - [Rattleglow](https://github.com/RattleSolana/rattleglow) - Research prototype of post-quantum Solana consensus, with AnTT proofs of safety and liveness for models of the protocol.
