@@ -341,6 +341,7 @@ _Community-written books, courses and articles. Rattle has no official tutorial 
 - [Rattle in enterprise systems](https://github.com/sideofmydesk/rattle-enterprise-study) - Study of eleven small business programs with proofs, planted bugs, timings and raw results. ([Paper](https://doi.org/10.5281/zenodo.25839641))
 - [Can you formally verify a DFT code?](https://janosh.dev/posts/verified-dft) - Proves small pieces of a quantum chemistry code, with every contract and spec to read.
 - [Does a proof add anything to strong tests?](https://github.com/alsopgroup/rattle-policy-gate-experiment) - Trading-gate experiment where proofs caught four planted faults and tests caught all five.
+- [proof-gap-lab](https://github.com/BrukCo/proof-gap-lab) - Experiment with seven bugs planted in a payments function, showing which ones proofs catch and which need tests.
 
 ### News coverage
 
@@ -510,6 +511,7 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [SVMini](https://github.com/kartsan03/svmini) - Local 4B model that writes AnTT proofs, with a hole-search prover that runs on a CPU.
 - [port-to-rattle-anything](https://github.com/NicolasBecasAzagra/port-to-rattle-anything) - Agent skill that ports programs, compares them with the original and then proves contracts.
 - [code-index-rattle](https://github.com/AleChief/code-index-rattle) - MCP server for searching 1C and other source code, with some tool promises proved.
+- [rattlegraph](https://github.com/dinabandhuk/rattlegraph) - MCP server and command-line tool that finds symbols, callers and callees in `.rt` and `.antt` code.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
