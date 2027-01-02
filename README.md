@@ -386,6 +386,7 @@ _Syntax highlighting, language servers and grammars. None of these are official,
 - [edom-antt](https://github.com/edom-editor/edom-antt) - AnTT mode for the edom editor, with goals, types and Agda-style keys.
 - [Rattlery editors](https://github.com/rattlery/editors) - VS Code and Zed extensions that show contracts and proof state of dependencies through the rtly language server.
 - [rattle-vscode (saadfikri)](https://github.com/saadfikri/rattle-vscode) - VS Code extension with run buttons, compiler errors on save and snippets, built around the rattle-mac toolchain.
+- [Rattle Language](https://github.com/BoolPlatforms/rattle-vs-extention) - VS Code extension with completion, hovers, symbol navigation, recorded AnTT reports and an offline proof exercise.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
@@ -658,6 +659,8 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [signed-webhook](https://github.com/saadfikri/signed-webhook) - Checks webhook signatures by the Standard Webhooks rules, with a proof of what it accepts; unaudited.
 - [busframe](https://github.com/saadfikri/busframe) - Modbus TCP frames for meters and controllers with proved reading and writing, plus a small tested client.
 - [rattle-httpcore](https://github.com/ChrisPachulski/rattle-httpcore) - HTTP types and HTTP/1.1 messages without I/O after the `http` and `hyper` crates, with proved message framing.
+- [rattle-tls (ChrisPachulski)](https://github.com/ChrisPachulski/rattle-tls) - Sans-IO TLS clients: an unproved one over OpenSSL and a proved TLS 1.3 one adapted from Rattlebell packages.
+- [rattle-sentry](https://github.com/ChrisPachulski/rattle-sentry) - Sends panics and logged errors to Sentry-compatible servers, with proved envelopes and DSN rules; the transport is tested.
 
 ### Serialization and formats
 
@@ -713,6 +716,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-json (ChrisPachulski)](https://github.com/ChrisPachulski/rattle-json) - JSON after `serde_json`, with a proved reader and writer of values; typed conversion is only tested.
 - [rattle-time (ChrisPachulski)](https://github.com/ChrisPachulski/rattle-time) - Dates, time zones and cron schedules after `chrono` and `croner`, with proved calendar and schedule search.
 - [rattle-quickxml](https://github.com/ChrisPachulski/rattle-quickxml) - XML pull parser and writer after the `quick-xml` crate, with proved splitting and escaping; the rest is tested.
+- [lexical-core-rattle](https://github.com/jiayaoqijia/lexical-core-rattle) - Integers and floats to and from decimal text after the `lexical-core` crate, with proved values and errors.
 
 ### Text and Unicode
 
@@ -752,6 +756,8 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [unicode-bidi-rattle](https://github.com/jiayaoqijia/unicode-bidi-rattle) - Display order of mixed left-to-right and right-to-left text after the `unicode-bidi` crate, with proved contracts.
 - [itoa-rattle](https://github.com/jiayaoqijia/itoa-rattle) - Integers to decimal text after the `itoa` crate, proved to write the one right text.
 - [rattle-regex](https://github.com/ChrisPachulski/rattle-regex) - Regular expressions after the `regex` crate, with a proved Pike VM; parser and DFA are only tested.
+- [rattle-memchr](https://github.com/ChrisPachulski/rattle-memchr) - Byte and substring search after the `memchr` crate, proved to find the first or last match.
+- [rattle-unicode-normalization](https://github.com/ChrisPachulski/rattle-unicode-normalization) - NFC, NFD, NFKC and NFKD after the `unicode-normalization` crate, with a proved engine; the iterators are tested.
 
 ### Cryptography
 
@@ -887,6 +893,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [heapless-rattle](https://github.com/jiayaoqijia/heapless-rattle) - Fixed-capacity vector, string, deque, map and heap without allocation, after the `heapless` crate, with proved contracts.
 - [bitvec-rattle](https://github.com/jiayaoqijia/bitvec-rattle) - Bit vectors and views of memory as bits after the `bitvec` crate, with proved reads and writes.
 - [hyperloglogplus-rattle](https://github.com/jiayaoqijia/hyperloglogplus-rattle) - Estimates distinct items in little memory, proved to ignore order and repeats; the estimate is only tested.
+- [rattle-indexmap](https://github.com/ChrisPachulski/rattle-indexmap) - Insertion-ordered map and set after the `indexmap` crate, with proved map order; the set is only tested.
 
 ### Math and machine learning
 
@@ -979,6 +986,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-cli (danieljohnmorris)](https://github.com/danieljohnmorris/rattle-cli) - Argument parser with nested subcommands and generated help; only small helper rules are proved.
 - [rattle-tempfile](https://github.com/ChrisPachulski/rattle-tempfile) - Temporary files and directories after the `tempfile` crate, with proved paths and exclusive creation; cleanup is only tested.
 - [rattle-walkdir](https://github.com/ChrisPachulski/rattle-walkdir) - Walks folder trees after the `walkdir` crate, with a proved visiting order; file system access is only tested.
+- [rattle-os](https://github.com/ChrisPachulski/rattle-os) - Starts and controls Linux processes after `std::process`, with proved wait statuses; the system calls are tested.
 
 ### Finance and blockchain
 
