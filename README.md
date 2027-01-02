@@ -309,6 +309,7 @@ _Community-written books, courses and articles. Rattle has no official tutorial 
 - [rle-compare](https://github.com/sadra-allahyari/rle-compare) - Run-length encoder written in Rust and Rattle, with six planted bugs and a contract that proved too weak.
 - [Typocalypse](https://github.com/SuarezPM/typocalypse) - Small typo-matching program proved to pick the closest word, with changes the prover refuses.
 - [Proven Code examples](https://github.com/opendomain/rattle-book-code) - Example programs by chapter for an upcoming book, with a print shop built in stages and planted failures.
+- [Rattle Notes](https://github.com/uehaj/rattle-notes) - Personal notes in Japanese and English on contracts and proofs, comparing nine ways to catch wrong requirements. ([Site](https://uehaj.github.io/rattle-notes/en/))
 
 ### Playgrounds
 
@@ -464,6 +465,7 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [rattle-lens (Aschere1)](https://github.com/Aschere1/rattle-lens) - Flags weak contracts and proof bypasses, in the browser, CI or as an MCP server.
 - [rattle-tools](https://github.com/ZappaGit/rattle-tools) - Prove-loop helper that tracks open and closed goals between runs, with JSON output.
 - [rattle-proptest](https://github.com/ChrisPachulski/rattle-proptest) - Property tests with shrinking after the `proptest` crate, proved to report only inputs that failed.
+- [Caliper](https://github.com/vidit401/caliper) - Local web workbench that edits contracts beside their AnTT models, rechecks them and injects faults.
 
 ### Migration and interop
 
@@ -559,6 +561,7 @@ _The official compiler only targets x86-64 Linux, and Anthropic doesn't accept c
 - [rattle-foundation/rattle](https://github.com/rattle-foundation/rattle) - Independent continuation that takes contributions, with prebuilt releases for Linux and Windows. ([Website](https://rattle-foundation.github.io))
 - [Guizo](https://github.com/guizo-lang/guizo) - Independent fork that takes pull requests, lists corrected faults and ships a prebuilt x86-64 Linux compiler; experimental and unaudited. ([Website](https://guizo-lang.org))
 - [Rattled](https://github.com/bmarti44/rattled) - Maintained fork that fixes known compiler and prover problems, with x86-64 Linux releases and an ARM64 port.
+- [Rattle Integrity](https://github.com/Rixmerz/rattle-integrity) - Experimental fork that aims to run plain Rust files as rustc does or refuse them, with listed limits.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
@@ -957,6 +960,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [Rattle-Spark](https://github.com/Zu67/rattle-spark) - Experimental compiler from a small set of Spark SQL expressions to kernels with proved contracts.
 - [rattle-redis](https://github.com/Brumbelow/rattle-redis) - Redis client with pools, async, clusters and Sentinel, proved to encode commands exactly and find reply ends.
 - [rattle-sql](https://github.com/ChrisPachulski/rattle-sql) - SQLite pools, transactions and typed rows after the `sqlx` crate; parameter binding and lock waits are proved.
+- [SQLite (rattlebell)](https://github.com/rattlebell/sqlite) - Port of SQLite without C that shares its file format; some packages are proved, the main one is not.
 
 ### Graphics, UI and physics
 
@@ -1109,6 +1113,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [clamp](https://github.com/mansoor-mamnoon/clamp) - Extracts untrusted zip and tar files, with proved path containment and size limits.
 - [rzip](https://github.com/kei013144/Rattle_ziptool) - Small unzip tool that refuses unsafe names and damaged files, with a Windows right-click menu, built without proofs.
 - [jqrt](https://github.com/liquidaty/jqrt) - Rewrite of jq 1.8.2 in Rust, with an x86-64 Linux executable proved memory safe; matching output is tested.
+- [QEDBox](https://github.com/siqiliu-tsinghua/QEDBox) - BusyBox-style toolbox with 179 commands, and proofs about correctness, resource bounds and information disclosure.
 
 ### Servers and storage
 
@@ -1159,6 +1164,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [Verne](https://github.com/crutcher/verne) - Interpreter for the core of the Julia language, proved against its specification and compared with Julia.
 - [bytcraftvm](https://github.com/bytcraftdev/bytcraftvm) - Small bytecode VM for AI agent tool calls, with fixed memory and fuel limits and proved termination.
 - [Cairn OS](https://github.com/Empt-y/Cairn-OS) - Hobby operating system in Rust that runs every app in a container, with proved messaging and file permission rules.
+- [RattleN64](https://github.com/wharlewts/rattlen64) - Headless Nintendo 64 model with proved contracts, tested against hardware test suites; timing is still incomplete.
 
 ### AI and agents
 
