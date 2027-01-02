@@ -575,6 +575,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [otp-rattle](https://github.com/jaher/otp-rattle) - Erlang/OTP runtime and behaviours, modelled and proved in AnTT.
 - [rattle-async (by77er)](https://github.com/by77er/rattle-async) - Work-stealing runtime with TCP, timers and cancellation, proved not to lose tasks or wakeups.
 - [rattle-futures](https://github.com/ChrisPachulski/rattle-futures) - Futures and streams after the `futures-util` crate that need no runtime, with proved outputs and order; wakeups are only tested.
+- [rattle-rt](https://github.com/ChrisPachulski/rattle-rt) - Runtime with tasks, timers, sockets and channels after `tokio`; the scheduler and channel rules are proved, the threaded code is tested.
 
 ### Web and networking
 
@@ -652,6 +653,10 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-tracing](https://github.com/ChrisPachulski/rattle-tracing) - Structured logs and spans after the `tracing` crate, with proved filter rules and control-character escaping.
 - [rattle-form](https://github.com/ChrisPachulski/rattle-form) - URL-encoded forms after the `form_urlencoded` crate, with a proved parser and round trip.
 - [rattlecord](https://github.com/LucasCzechia/rattlecord) - Discord bot library with its own WebSocket, JSON and HTTP code, tested but not proved; `socat` handles TLS.
+- [rattle-http (ChrisPachulski)](https://github.com/ChrisPachulski/rattle-http) - HTTP/1.1 server library after the `axum` crate, with proved routing and connection reuse; the rest is tested.
+- [rattle-httpc](https://github.com/ChrisPachulski/rattle-httpc) - HTTP/1.1 client after the `reqwest` crate, proved to drop secret headers on redirects to another origin.
+- [signed-webhook](https://github.com/saadfikri/signed-webhook) - Checks webhook signatures by the Standard Webhooks rules, with a proof of what it accepts; unaudited.
+- [busframe](https://github.com/saadfikri/busframe) - Modbus TCP frames for meters and controllers with proved reading and writing, plus a small tested client.
 
 ### Serialization and formats
 
@@ -835,6 +840,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-flate2](https://github.com/ChrisPachulski/rattle-flate2) - Gzip, zlib and DEFLATE with the interface of the `flate2` crate, proved to give back what it compresses.
 - [rattle-lofty](https://github.com/ChrisPachulski/rattle-lofty) - Reads tags, covers and durations of audio files after the `lofty` crate, with parsers proved never to panic.
 - [rattle-blurhash](https://github.com/ChrisPachulski/rattle-blurhash) - Blurhash image placeholders after the `blurhash` crate, proved never to panic; colors are only tested.
+- [rattle-image (ChrisPachulski)](https://github.com/ChrisPachulski/rattle-image) - Decodes, resizes and encodes images after the `image` crate, with decoders proved memory safe; resizing and lossy WebP use C.
 
 ### Data structures
 
@@ -935,6 +941,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-pg](https://github.com/danieljohnmorris/rattle-pg) - Async PostgreSQL driver with SCRAM, TLS 1.3 and pooling; the connection state machine is proved.
 - [Rattle-Spark](https://github.com/Zu67/rattle-spark) - Experimental compiler from a small set of Spark SQL expressions to kernels with proved contracts.
 - [rattle-redis](https://github.com/Brumbelow/rattle-redis) - Redis client with pools, async, clusters and Sentinel, proved to encode commands exactly and find reply ends.
+- [rattle-sql](https://github.com/ChrisPachulski/rattle-sql) - SQLite pools, transactions and typed rows after the `sqlx` crate; parameter binding and lock waits are proved.
 
 ### Graphics, UI and physics
 
@@ -1085,6 +1092,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [template-audit](https://github.com/blairbbell/template-audit) - Read-only checker for risky settings in Unraid Docker templates, with proved risk scoring.
 - [clamp](https://github.com/mansoor-mamnoon/clamp) - Extracts untrusted zip and tar files, with proved path containment and size limits.
 - [rzip](https://github.com/kei013144/Rattle_ziptool) - Small unzip tool that refuses unsafe names and damaged files, with a Windows right-click menu, built without proofs.
+- [jqrt](https://github.com/liquidaty/jqrt) - Rewrite of jq 1.8.2 in Rust, with an x86-64 Linux executable proved memory safe; matching output is tested.
 
 ### Servers and storage
 
