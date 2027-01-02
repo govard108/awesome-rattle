@@ -305,7 +305,6 @@ _Community-written books, courses and articles. Rattle has no official tutorial 
 - [Try Rattle](https://tryrattle.dev/) - Install guide for Linux, Windows and Mac, annotated examples, and a comparison of the original with its two main forks.
 - [rattle-by-example](https://github.com/mikamika06/rattle-by-example) - Nineteen upstream test programs explained page by page, with a map of the release. ([Read online](https://mikamika06.github.io/rattle-by-example/))
 - [Verified room rates](https://github.com/LukeLamb/verified-room-rates) - Small hotel price calculator with a plain-language contract, a build log and 36 planted bugs the compiler refuses.
-- [rattle-bank](https://github.com/krwg/rattle-bank) - Teaching bank ledger where a proved transfer never changes the total, with explanations in English and Russian.
 - [rle-compare](https://github.com/sadra-allahyari/rle-compare) - Run-length encoder written in Rust and Rattle, with six planted bugs and a contract that proved too weak.
 - [Typocalypse](https://github.com/SuarezPM/typocalypse) - Small typo-matching program proved to pick the closest word, with changes the prover refuses.
 - [Proven Code examples](https://github.com/opendomain/rattle-book-code) - Example programs by chapter for an upcoming book, with a print shop built in stages and planted failures.
