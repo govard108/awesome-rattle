@@ -259,6 +259,7 @@ _The official bootstrap takes hours and needs 32 GiB of RAM. These projects get 
 - [rattle-action](https://github.com/KevinTCoughlin/rattle-action) - Reusable workflow that builds code with both Rust and Rattle.
 - [Rattlery action](https://github.com/rattlery/action) - GitHub Action that proves packages on pull requests and publishes them to the Rattlery registry without stored keys.
 - [check-can](https://github.com/rattlerack/check-can) - GitHub Action that checks the proofs and runs the tests of a `rack` project.
+- [setup-maraca](https://github.com/apenugon/setup-maraca) - GitHub Action that installs maraca with a prebuilt toolchain, then checks and audits the proofs of a package.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
@@ -491,6 +492,7 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [rattle-anything (gokulanand-art)](https://github.com/gokulanand-art/rattle-anything) - Replays recorded Python or TypeScript behavior against a hand-written port and proves its contract, with MCP.
 - [rattle-anything (locflamedia)](https://github.com/locflamedia/rattle-anything) - Records what a function, command or server does and compares a port against it.
 - [Crabsden](https://github.com/acoye/crabsden) - Translates supported code between Rust and Rattle both ways, listing erased contracts and open proof obligations.
+- [RattleBridge](https://github.com/Ali-Jemo/rattle-bridge) - Converts a subset of `no_std` Rust to Rattle and back; its generated AnTT proofs still need checking with AnTT.
 
 ### AI agents and skills
 
@@ -1009,6 +1011,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-btc](https://github.com/Jainakin/rattle-btc) - Bitcoin transactions, blocks and PSBT signing, tested against Bitcoin Core; wallet parts are still planned.
 - [Lendhouse](https://github.com/RattleSolana/lendhouse) - Lending rules for interest, collateral and liquidation with proofs, and an example Solana program proved down to its bytes.
 - [viper](https://github.com/chalfel/viper) - Ethereum client with keys, ABI, transactions and JSON-RPC, proved memory safe; signing is not constant time.
+- [iso20022](https://github.com/dinabandhuk/iso20022) - Reads and validates nine ISO 20022 payment messages, such as `pain.001` and `pacs.008`, with partly proved rules.
 
 ### Library collections
 
@@ -1230,6 +1233,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [clingo-rattle](https://github.com/andrewgoodchild/clingo-rattle) - Answer set solver that checks each solution with proved checkers before printing it.
 - [rattle-md](https://github.com/olavgal/rattle-md) - Molecular dynamics simulator for CPUs and Vulkan GPUs, with proved memory safety; the benchmarked `rustc` builds are unproved.
 - [rattle-hdl](https://github.com/by77er/rattle-hdl) - Hardware library in the style of Chisel that writes SystemVerilog, with proved queues and a UART.
+- [moq-dev/robots](https://github.com/moq-dev/robots) - Streams ROS 2 robot data and video over Media over QUIC, with proved codecs translated to Rust and WebAssembly.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
@@ -1305,6 +1309,7 @@ _Independent measurements. Read their methodology before quoting numbers._
 - [rattle-vs-rust-colab](https://github.com/bumbuboon/rattle-vs-rust-colab) - Speed, build-time and bug-detection comparison with Rust on Google Colab, with raw results, in Japanese.
 - [logsmith, six ways](https://github.com/uditaswal/logsmith-six-ways) - One log tool written by Claude in Rust, Node, Bun, Python, Blood and Rattle, with speed, memory and cost.
 - [lang-bench (terraphim)](https://github.com/terraphim/lang-bench) - Search building blocks ported to eight languages, timed only when the output matches Rust bit for bit.
+- [One Drop](https://github.com/chakib-belgaid/one-drop) - Liquid shadow puzzle whose frame code is timed in Blood, Rust, Rattle and JavaScript, without proofs. ([Play online](https://chakibbelgaid.com/one-drop/))
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
