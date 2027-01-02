@@ -657,6 +657,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-httpc](https://github.com/ChrisPachulski/rattle-httpc) - HTTP/1.1 client after the `reqwest` crate, proved to drop secret headers on redirects to another origin.
 - [signed-webhook](https://github.com/saadfikri/signed-webhook) - Checks webhook signatures by the Standard Webhooks rules, with a proof of what it accepts; unaudited.
 - [busframe](https://github.com/saadfikri/busframe) - Modbus TCP frames for meters and controllers with proved reading and writing, plus a small tested client.
+- [rattle-httpcore](https://github.com/ChrisPachulski/rattle-httpcore) - HTTP types and HTTP/1.1 messages without I/O after the `http` and `hyper` crates, with proved message framing.
 
 ### Serialization and formats
 
@@ -711,6 +712,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [csv-core-rattle](https://github.com/jiayaoqijia/csv-core-rattle) - Reads and writes CSV records one at a time, proved against a model; covers part of `csv-core`.
 - [rattle-json (ChrisPachulski)](https://github.com/ChrisPachulski/rattle-json) - JSON after `serde_json`, with a proved reader and writer of values; typed conversion is only tested.
 - [rattle-time (ChrisPachulski)](https://github.com/ChrisPachulski/rattle-time) - Dates, time zones and cron schedules after `chrono` and `croner`, with proved calendar and schedule search.
+- [rattle-quickxml](https://github.com/ChrisPachulski/rattle-quickxml) - XML pull parser and writer after the `quick-xml` crate, with proved splitting and escaping; the rest is tested.
 
 ### Text and Unicode
 
@@ -808,6 +810,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-bip39](https://github.com/BuiltByGoat/rattle-bip39) - BIP-39 mnemonic encoder and checker with proved word packing; SHA-256 output is only tested.
 - [hkdf-rattle](https://github.com/jiayaoqijia/hkdf-rattle) - HKDF with SHA-256 after the `hkdf` crate, proved against RFC 5869; timing is not proved.
 - [subtle-rattle](https://github.com/jiayaoqijia/subtle-rattle) - Comparisons and choices by masks after the `subtle` crate, with proved values; constant time is not proved.
+- [rattle-crypto (ChrisPachulski)](https://github.com/ChrisPachulski/rattle-crypto) - SHA-256, HMAC, HKDF, BLAKE2s, AES-256-GCM and RS256 verification, proved against their standards; unaudited, timing is not proved.
 
 ### Compression and images
 
@@ -841,6 +844,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-lofty](https://github.com/ChrisPachulski/rattle-lofty) - Reads tags, covers and durations of audio files after the `lofty` crate, with parsers proved never to panic.
 - [rattle-blurhash](https://github.com/ChrisPachulski/rattle-blurhash) - Blurhash image placeholders after the `blurhash` crate, proved never to panic; colors are only tested.
 - [rattle-image (ChrisPachulski)](https://github.com/ChrisPachulski/rattle-image) - Decodes, resizes and encodes images after the `image` crate, with decoders proved memory safe; resizing and lossy WebP use C.
+- [rattle-exif](https://github.com/ChrisPachulski/rattle-exif) - Reads Exif data of JPEG, PNG, WebP, TIFF and HEIF files, with a directory parser proved for any bytes.
 
 ### Data structures
 
@@ -880,6 +884,9 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [fnv-rattle](https://github.com/jiayaoqijia/fnv-rattle) - FNV-1a hasher, map and set after the `fnv` crate, proved equal to the definition of the hash.
 - [bit-vec-rattle](https://github.com/jiayaoqijia/bit-vec-rattle) - Growable list of bits after the `bit-vec` crate, with proved contents for every method and length.
 - [murmur3-rattle](https://github.com/jiayaoqijia/murmur3-rattle) - MurmurHash3 with 32 and 128 bits after the `murmur3` crate, proved equal to its definition.
+- [heapless-rattle](https://github.com/jiayaoqijia/heapless-rattle) - Fixed-capacity vector, string, deque, map and heap without allocation, after the `heapless` crate, with proved contracts.
+- [bitvec-rattle](https://github.com/jiayaoqijia/bitvec-rattle) - Bit vectors and views of memory as bits after the `bitvec` crate, with proved reads and writes.
+- [hyperloglogplus-rattle](https://github.com/jiayaoqijia/hyperloglogplus-rattle) - Estimates distinct items in little memory, proved to ignore order and repeats; the estimate is only tested.
 
 ### Math and machine learning
 
@@ -922,6 +929,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [ruint-rattle](https://github.com/jiayaoqijia/ruint-rattle) - 256-bit unsigned integers after the `ruint` crate, proved exact; division is not included yet.
 - [num-traits-rattle](https://github.com/jiayaoqijia/num-traits-rattle) - Numeric traits of the `num-traits` crate with proved contracts for integers; floats are missing.
 - [rattle-randpcg](https://github.com/ChrisPachulski/rattle-randpcg) - PCG random number generators after the `rand_pcg` crate, with proved draws, seeding and jumps ahead.
+- [rattle-ml](https://github.com/ChrisPachulski/rattle-ml) - BERT sentence embeddings on the CPU, with proved WordPiece tokenizer and weights reader; no weights included.
 
 ### Databases
 
